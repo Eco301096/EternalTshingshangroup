@@ -1,60 +1,42 @@
-I印尼永青集团 Eternal Tsingshan Group (PELATIHAN MANDARIN)
-======================================================================
+# Tsingshan Mandarin · 青山集团
 
-IDENTITAS PROGRAM
-- Sasaran: karyawan Eternal Tsingshan Group Indonesia yang mengikuti pelatihan Bahasa Mandarin.
-- Lokasi konteks program: PT Indonesia Morowali Industrial Park.
-- Pembuat: EKO PALANGDA 义德达
-- Email: ekopalangda30@gmail.com
-- Aplikasi disediakan gratis untuk pembelajaran.
+Situs belajar Mandarin ini diterbitkan dari cabang `main` repositori `Eco301096/EternalTshingshangroup`. Buka Menu untuk berpindah kegiatan. Tamu bisa belajar tanpa akun.
 
-STATUS
-- Siap diunggah ke GitHub Pages.
-- Responsif untuk HP Android, iPhone/iPad, tablet, laptop, dan komputer.
-- Tidak memerlukan backend atau database server.
-- Seluruh audio HSK 3, HSK 4, HSK 5, dan HSK 6 tersedia secara lokal.
-- Tidak ada ketergantungan rekaman ujian dari situs eksternal.
+## Materi
 
-CARA MENJALANKAN
-1. Ekstrak seluruh ZIP.
-2. Buka folder hasil ekstrak.
-3. Pertahankan folder audio, pdf, assets, dan data.
-4. Buka index.html menggunakan Chrome, Edge, Safari, atau Firefox.
+- **Kosakata HSK 1–6** memuat 5.001 entri. Setiap entri memiliki kelas kata, contoh penggunaan dan kolokasi dengan pinyin serta terjemahan Indonesia. Lihat STATUS_AUDIT_KOSAKATA.md untuk cakupan sinonim dan antonim.
+- **Grammar HSK 1–5** mencakup 150 pola dan 334 contoh. Setiap pola mempunyai minimal dua contoh beserta penjelasan. Pemetaan 108 topik ada di scripts/test_grammar.js. Topik 1.4 dan 1.12 dipetakan berdasarkan judul.
+- **Radikal** memuat 214 radikal Kangxi. Kegiatan lain meliputi kartu kosakata, flashcard, kuis, pencocokan dan revisi.
+- **Ujian** memuat 23 paket HSK 2–5 dan enam paket lama pada Arsip Ujian HSK 6.
 
-CARA UNGGAH KE GITHUB PAGES
-1. Unggah ISI folder ini ke repository GitHub.
-2. Pastikan index.html langsung berada di root repository, bukan di dalam folder tambahan.
-3. Aktifkan Settings > Pages > Deploy from a branch > main > /(root).
-4. Jangan mengunggah file ZIP sebagai satu-satunya isi repository.
+## Format simulasi terarah
 
-MODUL
-- 词卡 · Kartu Kosakata HSK 1–6: 5.001 entri.
-- 词汇测验 · Kuis Mandarin–Indonesia dan Indonesia–Mandarin.
-- 配对练习 · Pencocokan Hanzi–Indonesia dan Hanzi–Pinyin.
-- 错题复习 · Bank kesalahan lokal.
-- 听力 / 阅读 / 书写 · Simulasi Menyimak, Membaca, dan Menulis HSK 3–6.
-- 24 paket ujian dengan 2.286 butir.
+| Tingkat | Menyimak mengikuti rekaman | Membaca | Menulis |
+| --- | ---: | ---: | ---: |
+| HSK 2 | 25 soal | 25 soal · 25 menit | 10 soal · 10 menit |
+| HSK 3 | 30 soal | 30 soal · 30 menit | 10 soal · 20 menit |
+| HSK 4 | 32 soal | 32 soal · 30 menit | 6 soal · 25 menit |
+| HSK 5 | 35 soal | 35 soal · 35 menit | 2 soal · 40 menit |
 
-HSK 6
-- Paket: H61003, H61004, H61005, H61327, H61328, H61329.
-- Setiap paket: 50 Menyimak, 50 Membaca, 1 Menulis.
-- Seluruh enam rekaman HSK 6 tersedia di folder audio.
-- Kunci pilihan nomor 1–100 telah dicocokkan dengan PDF jawaban.
-- Nomor 101 adalah tugas menulis dan dinilai manual oleh pengajar.
+HSK 2 dan 3 menggunakan pilihan atau susun kata. HSK 4 dan 5 meminta jawaban ketik. Mode paket asli tetap tersedia dengan jumlah soal dari berkas sumber. Soal tambahan untuk latihan menulis HSK 2 terpisah dari paket asli.
 
-PELAFALAN
-- Mode Guru memilih suara zh-CN terbaik yang tersedia pada perangkat.
-- Mode perlahan membaca dua kali dengan jeda pembelajaran.
-- Mode normal menggunakan tempo Mandarin standar.
-- Kualitas suara mengikuti suara Mandarin yang tersedia pada Android, iOS, Windows, macOS, atau browser.
+## Pemakaian dan pemeliharaan
 
-PENYIMPANAN
-- Progres tersimpan pada localStorage browser masing-masing pengguna.
-- Progres setiap pengguna dan perangkat terpisah.
-- Progres tidak otomatis berpindah antarperangkat.
-- Gunakan fitur ekspor progres untuk cadangan.
+Gunakan Menu → Akun Google untuk menyinkronkan progres. Progres tamu tersimpan di perangkat. Unduh paket saat terhubung internet jika ingin berlatih tanpa jaringan. Lihat PANDUAN_GITHUB_DAN_LOGIN.md untuk panduan pemeliharaan dan batas sinkronisasi.
 
-CATATAN AKSES JANGKA PANJANG
-- Kode aplikasi dapat tetap digunakan tanpa batas waktu selama berkas disimpan.
-- Link publik akan tetap berfungsi selama repository dan GitHub Pages tidak dihapus atau dinonaktifkan.
-- Materi ujian, audio, logo, dan dokumen sumber tetap mengikuti hak penggunaan pemilik masing-masing.
+CSV kosakata dan contoh di dalam aplikasi memuat versi terbaru. Excel V9 dan catatan analisis serta validasi bernomor versi dipertahankan sebagai arsip.
+
+## Pemeriksaan sebelum publikasi
+
+Jalankan dari akar proyek dengan Python 3 dan Node.js.
+
+```sh
+python3 scripts/validate_v10.py
+node scripts/test_grammar.js
+node scripts/audit_usage_coverage.js
+node scripts/test_target.js
+node scripts/test_profiles_and_matching.js
+node scripts/test_sync.js
+```
+
+Validator dasar mengunci 18 paket HSK 3–5, 46 pola dasar dan data kosakata. Tes lanjutan memeriksa seluruh paket aktif, tambahan materi, dan perilaku aplikasi.

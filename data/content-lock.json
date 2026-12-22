@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "policy": "HSK3-5 exam package files are immutable unless the content lock is intentionally regenerated. HSK1-6 vocabulary membership, order, ID, level, number, Hanzi, and sourcePage must remain identical to the first V4 ZIP master; reviewed pinyin, English, and Indonesian corrections may change intentionally.",
+  "exams": {
+    "H31003": {
+      "file": "data/exams/H31003.js",
+      "questions": 80,
+      "sha256": "6f8629dd2d4f9d40953b25365cf7729602b0bcb0425d818c5ff670431e5087b7"
+    },
+    "H31004": {
+      "file": "data/exams/H31004.js",
+      "questions": 80,
+      "sha256": "86782d97e3757037379076900a836410650e37bdcb47e76c54d6a101452b173e"
+    },
+    "H31005": {
+      "file": "data/exams/H31005.js",
+      "questions": 80,
+      "sha256": "58496b335ec5f0c2f96c45a74da381f482d2bf332c67ed1f6cfb293f3f502f08"
+    },
+    "H31329": {
+      "file": "data/exams/H31329.js",
+      "questions": 80,
+      "sha256": "12a12cff0f40475f7171e1b63a6c0a9e712685a8b1d7aa4170b9c48dd6e6fc75"
+    },
+    "H31330": {
+      "file": "data/exams/H31330.js",
+      "questions": 80,
+      "sha256": "892b385619ff9927cf6186eeda9c864706141ea5f7942c40695cfcafb29f0044"
+    },
+    "H31332": {
+      "file": "data/exams/H31332.js",
+      "questions": 80,
+      "sha256": "8afdd09cb88b4dd0084a4e1bde0832aadbd13948b7d16395d5ed24038c17321d"
+    },
+    "H41003": {
+      "file": "data/exams/H41003.js",
+      "questions": 100,
+      "sha256": "13e9fb57acd691ae02889bb067ffba66072683fd05a4b008de7d3fca68d6a126"
+    },
+    "H41004": {
+      "file": "data/exams/H41004.js",
+      "questions": 100,
+      "sha256": "6a7c8ee1af745b12fc923bd861d8aaf7bc2e6c0d25106be1074b9356a5294acd"
+    },
+    "H41005": {
+      "file": "data/exams/H41005.js",
+      "questions": 100,
+      "sha256": "8e8be7654f5181b9eafa7c0e0544403998abf31229be91a72037be6c48937f5b"
+    },
+    "H41327": {
+      "file": "data/exams/H41327.js",
+      "questions": 100,
+      "sha256": "c2482a37b055acd5942e1b836d53f0c29ad5e9721b010830555d323ee87ae1a1"
+    },
+    "H41328": {
+      "file": "data/exams/H41328.js",
+      "questions": 100,
+      "sha256": "e2fa8148dfc958f39cc16b9fd72c90d1d0d2b77bf4d8bfb6a74143db46d4cdd8"
+    },
+    "H41329": {
+      "file": "data/exams/H41329.js",
+      "questions": 100,
+      "sha256": "e2713e1a15ca54d3389d821f377062e79ef053ea9b14fe5111e04b8369335435"
+    },
+    "H51003": {
+      "file": "data/exams/H51003.js",
+      "questions": 100,
+      "sha256": "f89abbbc3e4b3c0a04cce545835ddc11b3a3a0f2825867b1461a74b812942ea8"
+    },
+    "H51004": {
+      "file": "data/exams/H51004.js",
+      "questions": 100,
+      "sha256": "06d0b3fb54eda1f9d73eb8d42112d860b5b28b3817ea492dec914889ac3bd935"
+    },
+    "H51005": {
+      "file": "data/exams/H51005.js",
+      "questions": 100,
+      "sha256": "2cca351c9a19cdf4b75bb5518243872e58a78b312e611bde8d13bbce74921f72"
+    },
+    "H51327": {
+      "file": "data/exams/H51327.js",
+      "questions": 100,
+      "sha256": "dc016eec0cceda96708cb2cf2c9cdc763d4736edc465121dba0bb678cced841d"
+    },
+    "H51328": {
+      "file": "data/exams/H51328.js",
+      "questions": 100,
+      "sha256": "9fbe0b549cd65861336cd01d70693ff47061ceee0d07325d2abd06a5c3c3675e"
+    },
+    "H51329": {
+      "file": "data/exams/H51329.js",
+      "questions": 100,
+      "sha256": "52d57eee8eac467cef4c35f174c5084625d869105b954fb9e2bba72bdf88497c"
+    }
+  },
+  "examTotalQuestions": 1680,
+  "vocabulary": {
+    "file": "data/hsk1_hsk6_vocabulary.json",
+    "runtimeFile": "data/vocabulary-data.js",
+    "total": 5001,
+    "counts": {
+      "HSK1": 150,
+      "HSK2": 151,
+      "HSK3": 300,
+      "HSK4": 600,
+      "HSK5": 1300,
+      "HSK6": 2500
+    },
+    "sha256": "32f8b539a0843ce1347a73cb32eec43e0a50757c16d0156704dd9248402dbc85",
+    "runtimeSha256": "d4d26da39fd6d78d2b0b8b68b0d222fe04142bacc20d13cc5bfb513f8d13c81e"
+  },
+  "grammar": {
+    "file": "data/grammar-data.json",
+    "runtimeFile": "data/grammar-data.js",
+    "patterns": 46,
+    "examples": 92,
+    "sha256": "da35b5c951ae91e2b034b9945f5097a68c20b3b56bda889a4c9a789f4afbee58",
+    "runtimeSha256": "e7704825c809210b237961624079519f3eb21aaaab18d78838294a5072af4b08"
+  }
+}

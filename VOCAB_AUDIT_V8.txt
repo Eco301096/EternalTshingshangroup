@@ -1,0 +1,31 @@
+AUDIT KOSAKATA V8
+=================
+
+Metode:
+1. Dataset asli V7 dipertahankan sebagai baseline audit.
+2. Semua 5.001 entri diperiksa secara struktural: tanda kurung, pemisah makna, metadata Kangxi yang masuk ke terjemahan, duplikasi gloss, dan residu terjemahan mesin.
+3. Seluruh 150 kosakata HSK1 dikurasi ulang ke Bahasa Indonesia pembelajaran yang lebih natural.
+4. Anomali semantik yang jelas pada HSK2-HSK6 dikoreksi secara high-confidence; makna polisemi yang ambigu dipertahankan daripada ditebak.
+5. Typo pinyin berkeyakinan tinggi diperbaiki tanpa mengubah keanggotaan daftar kosakata.
+6. File runtime, JSON, dan CSV diregenerasi dari sumber audit yang sama.
+
+Hasil:
+- Total: 5.001 entri (tidak berubah)
+- HSK1: 150
+- HSK2: 151
+- HSK3: 300
+- HSK4: 600
+- HSK5: 1.300
+- HSK6: 2.500
+- Entri berubah: 1.097
+- Unbalanced parentheses tersisa: 0
+- Metadata “Kangxi radical/radikal” dalam arti Indonesia: 0
+- Separator pipe mentah dalam arti Indonesia: 0
+
+Catatan kualitas:
+Audit ini tidak mengklaim semua polisemi Mandarin dapat direduksi menjadi satu terjemahan Indonesia. Untuk kata berpolisemi, aplikasi mempertahankan beberapa gloss yang relevan. CC-CEDICT digunakan sebagai rujukan leksikal/editorial, tetapi arti Bahasa Indonesia tetap disusun sebagai materi belajar, bukan salinan kamus.
+
+Rujukan:
+- https://cc-cedict.org/wiki/
+- https://cc-cedict.org/editor/editor.php?handler=Download
+- PDF kosakata HSK 1-6 yang sudah ada di paket proyek

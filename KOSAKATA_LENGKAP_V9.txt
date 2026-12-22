@@ -1,0 +1,34 @@
+TSINGSHAN MANDARIN V9 — KOSAKATA HSK 1–6 LENGKAP
+
+SUMBER MASTER
+- ZIP pertama: TSINGSHAN_MANDARIN_HSK1_6_SIAP_GITHUB_V4.zip
+- Dataset master: data/hsk1_hsk6_vocabulary.json
+- SHA-256 master V4: f9c8256a438d4c3d058f3611a3bcf6bb0062a1292dd0a6b627b0164266ffa3b0
+
+JUMLAH ENTRI YANG DIPERTAHANKAN
+- HSK1: 150
+- HSK2: 151
+- HSK3: 300
+- HSK4: 600
+- HSK5: 1300
+- HSK6: 2500
+- Total: 5001
+
+INTEGRITAS
+- ID, urutan, level, nomor, Hanzi, dan halaman sumber sama dengan master V4.
+- Tidak ada ID V4 yang hilang atau ditambahkan.
+- 1056 entri memiliki koreksi pinyin dan/atau arti Indonesia dari audit V8.
+- Soal ujian HSK3-5 tetap 18 paket / 1.680 soal dan tidak diubah.
+
+PENCARIAN V9
+- Hanzi: pencarian khusus karakter Mandarin.
+- Pinyin: mendukung pinyin bertanda nada maupun tanpa tanda nada (contoh: ài / ai).
+- Indonesia: pencarian arti Bahasa Indonesia.
+- Semua bidang: mencari Hanzi, pinyin, dan Indonesia sekaligus.
+- Dapat mencari pada satu tingkat atau seluruh HSK1-6.
+
+LAMPIRAN DATA
+- data/kosakata_hsk1_6_lengkap_v9.csv
+- documents/Kosakata_HSK1-6_Lengkap_V9.xlsx
+- audit/hsk1_hsk6_vocabulary.V4_MASTER.json
+- audit/kosakata_hsk1_6.V4_MASTER.csv

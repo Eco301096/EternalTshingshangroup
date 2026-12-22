@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="#0b5d3b" name="theme-color"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="black-translucent" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Tsingshan Mandarin" name="apple-mobile-web-app-title"/>
+<title>青山集团普通话培训 · Kosakata HSK 1-6, Radikal, Grammar &amp; Simulasi Ujian HSK 2-5</title>
+<link href="assets/tsingshang-logo.png" rel="icon"/>
+<link href="assets/icons/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<meta content="Aplikasi belajar Mandarin Tsingshan: kosakata HSK 1-6 berbentuk grid, pembelajaran radikal Kangxi, grammar praktis, kuis, revisi, dan simulasi ujian HSK 2-5 menggunakan soal paket asli yang dioptimalkan untuk HP." name="description"/><link href="manifest.webmanifest" rel="manifest"/><link href="assets/css/app.css" rel="stylesheet"/></head>
+<body>
+<header class="app-header">
+<div class="header-inner">
+<button aria-controls="mobileNavPanel" aria-expanded="false" aria-haspopup="dialog" class="mobile-menu-btn" id="mobileMenuBtn" type="button">☰ <span>Menu</span></button>
+<div class="brand">
+<img alt="青山集团普通话培训标志 · Logo Program Mandarin Tsingshan" class="brand-logo" src="assets/tsingshang-logo.png"/>
+<div class="brand-copy"><strong>青山集团 · TSINGSHAN GROUP</strong><span>普通话培训计划 · Kosakata HSK 1-6, Radikal, Grammar &amp; Simulasi Ujian HSK 2-5</span></div>
+</div>
+<div class="header-actions"><button class="install-app-btn" id="installAppBtn" type="button">⬇ Install App</button><div class="package-select"><label for="packageSelect">试卷 · Paket</label><select aria-label="Pilih paket ujian" id="packageSelect"></select></div></div></div>
+</header><div aria-hidden="true" class="mobile-nav-backdrop" id="mobileNavBackdrop"><aside aria-labelledby="menuTitle" aria-modal="true" role="dialog" id="mobileNavPanel" class="mobile-nav-panel"><div class="mobile-nav-head"><div><span class="menu-kicker">TSINGSHAN MANDARIN</span><h2 id="menuTitle">Menu Belajar</h2><p>Pilih kegiatan yang ingin dibuka.</p></div><button aria-label="Tutup menu" class="mobile-nav-close" id="mobileNavClose" type="button">×</button></div><nav aria-label="Menu aplikasi" class="mobile-nav-list" id="mobileNavList"></nav></aside></div>
+<main class="shell">
+<nav aria-label="Navigasi aplikasi" class="tabs">
+<button class="tab-btn active" data-view="dashboard">学习概览 · Ringkasan</button>
+<button class="tab-btn" data-view="simulation">模拟考试 · Simulasi Ujian</button>
+<button class="tab-btn" data-view="vocab">词卡 · Kartu Kosakata</button>
+<button class="tab-btn" data-view="flashcards">🎴 Flash Card · Kosa Kata</button>
+<button class="tab-btn" data-view="grammar">语法 · Grammar</button>
+<button class="tab-btn" data-view="radical">偏旁 · Radikal</button>
+<button class="tab-btn" data-view="vocabQuiz">词汇测验 · Kuis Kosakata</button>
+<button class="tab-btn" data-view="matching">配对练习 · Pencocokan</button>
+<button class="tab-btn" data-view="vocabReview">错题复习 · Revisi</button>
+<button class="tab-btn" data-view="listening">听力 · Menyimak</button>
+<button class="tab-btn" data-view="reading">阅读 · Membaca</button>
+<button class="tab-btn" data-view="writing">书写 · Menulis</button>
+<button class="tab-btn" data-view="results">成绩 · Hasil</button>
+<button class="tab-btn" data-view="sources">资料 · Sumber Berkas</button>
+<button class="tab-btn" data-view="archive">六级 · Arsip Ujian HSK 6</button>
+<button class="tab-btn" data-view="account">账号 · Akun Google</button>
+</nav>
+<section class="view active" id="dashboardView">
+<div class="hero">
+<article class="card hero-card">
+<span class="eyebrow" id="heroEyebrow">HSK 2-5 · 23 Paket Ujian</span>
+<h1 id="heroTitle">HSK 3 - H31003</h1>
+<p>Aplikasi memuat 5.001 kosakata HSK 1-6, pembelajaran radikal Kangxi, dan 23 paket ujian HSK 2-5. Untuk HSK 2, halaman soal asli dan audio resmi dipakai langsung agar alur latihan tetap sama seperti ujian. Masuk dengan akun Google untuk menyinkronkan progres.</p>
+<div class="source-map">
+<div class="source-row"><strong>试题 · Soal</strong><code id="heroQuestionFile"></code></div>
+<div class="source-row"><strong>答案 · Kunci</strong><code id="heroAnswerFile"></code></div>
+<div class="source-row"><strong>音频 · Rekaman</strong><code id="heroAudioFile"></code></div>
+</div>
+<div class="btn-row" style="margin-top:16px">
+<button class="btn btn-simulation" data-start="simulation">模拟考试 · Simulasi Ujian Lengkap</button>
+<button class="btn" data-start="listening">开始听力 · Mulai Menyimak</button>
+<button class="btn btn-outline" data-start="reading">开始阅读 · Mulai Membaca</button>
+<button class="btn btn-secondary" data-start="writing">开始书写 · Mulai Menulis</button>
+</div>
+</article>
+<aside class="card status-card">
+<div><h3>试卷状态 · Status Paket</h3><div class="status-list" id="packageStatus"></div></div>
+<p class="status-note">Kunci jawaban dipetakan berdasarkan kode paket yang sama. Soal terbuka tetap memerlukan penilaian pengajar.</p>
+</aside>
+</div><section aria-label="Alur belajar cepat" class="learning-shortcuts"><div class="shortcut-heading"><h2>Mulai Belajar</h2><p>Pilih aktivitas sesuai kebutuhan. Progres kosakata dan hasil latihan disimpan otomatis di perangkat.</p></div><div class="shortcut-grid"><button class="shortcut-card" data-go="vocab" type="button"><span class="shortcut-number">1</span><span class="shortcut-copy"><strong>词卡 · Kartu Kosakata</strong><small>Ketuk Hanzi untuk membuka pinyin dan artinya.</small></span></button><button class="shortcut-card" data-go="flashcards" type="button"><span class="shortcut-number">2</span><span class="shortcut-copy"><strong>🎴 Flash Card · Kosa Kata</strong><small>Balik kartu dan nilai hafalan Anda.</small></span></button><button class="shortcut-card" data-go="radical" type="button"><span class="shortcut-number">3</span><span class="shortcut-copy"><strong>偏旁 · Radikal</strong><small>Kenali komponen Hanzi, contoh, dan maknanya.</small></span></button><button class="shortcut-card" data-go="vocabQuiz" type="button"><span class="shortcut-number">4</span><span class="shortcut-copy"><strong>词汇测验 · Kuis Kosakata</strong><small>Uji pemahaman dua arah Mandarin–Indonesia.</small></span></button><button class="shortcut-card" data-go="matching" type="button"><span class="shortcut-number">5</span><span class="shortcut-copy"><strong>配对练习 · Pencocokan</strong><small>Latihan cepat untuk memperkuat ingatan.</small></span></button><button class="shortcut-card" data-go="vocabReview" type="button"><span class="shortcut-number">6</span><span class="shortcut-copy"><strong>错题复习 · Revisi Kesalahan</strong><small>Ulangi kosakata yang masih sering salah.</small></span></button><button class="shortcut-card" data-go="grammar" type="button"><span class="shortcut-number">7</span><span class="shortcut-copy"><strong>语法 · Grammar</strong><small>Pelajari pola kalimat umum dengan contoh dan audio.</small></span></button></div></section>
+<section aria-label="Panduan penggunaan cepat" class="quick-guide card"><div class="quick-guide-head"><div><span class="eyebrow">2 MENIT · CARA PAKAI</span><h2>Mulai tanpa bingung</h2><p id="quickGuideFormat">Pilih Simulasi untuk mengerjakan seluruh bagian sesuai urutan resmi.</p></div><button class="btn btn-outline" data-start="simulation" type="button">Mulai Simulasi →</button></div><div class="quick-guide-steps"><div><span>1</span><strong>Pilih paket</strong><small>Gunakan pilihan Paket di kanan atas; HSK 2 tersedia dari H21329 sampai H21334.</small></div><div><span>2</span><strong>Tentukan cara belajar</strong><small>Simulasi untuk paket penuh, atau pilih Menyimak/Membaca untuk latihan per bagian.</small></div><div><span>3</span><strong>Ikuti nomor soal</strong><small>Di HSK 2, tekan Putar sekali dari awal. Ketuk halaman soal bila ingin melihatnya lebih besar.</small></div><div><span>4</span><strong>Lihat hasil dan revisi</strong><small>Nilai, jawaban, dan soal yang salah tersimpan otomatis pada perangkat ini.</small></div></div></section>
+<section aria-label="PWA dan penyimpanan offline" class="pwa-center card">
+<div class="pwa-center-head"><div><span class="eyebrow">PWA · Offline Learning</span><h2>Pasang di HP dan simpan progres</h2><p>Install aplikasi ke layar utama. Progres, jawaban latihan, hasil ujian, dan bank kesalahan disimpan di perangkat menggunakan localStorage dengan backup IndexedDB.</p></div><button class="btn btn-simulation" id="installPwaCardBtn" type="button">⬇ Install Aplikasi</button></div>
+<div class="pwa-status-grid">
+<div class="pwa-status-item"><span>应用安装 · Instalasi</span><strong id="pwaInstallStatus">Memeriksa status...</strong><small id="serviceWorkerStatus">Menyiapkan offline engine...</small></div>
+<div class="pwa-status-item"><span>本地存储 · Penyimpanan</span><strong id="storageProtectionStatus">Memeriksa storage...</strong><small id="storageUsage">Menghitung penggunaan...</small></div>
+<div class="pwa-status-item"><span>网络 · Jaringan</span><strong id="networkStatus">Memeriksa jaringan...</strong><small>Core aplikasi dan kosakata dapat digunakan dari cache setelah kunjungan pertama.</small></div>
+</div>
+<div class="pwa-actions">
+<button class="btn btn-outline" id="protectStorageBtn" type="button">Lindungi Data di HP</button>
+<button class="btn" id="cachePackageBtn" type="button">Unduh Paket Terpilih untuk Offline</button>
+<button class="btn btn-secondary" id="clearOfflineBtn" type="button">Hapus Cache Paket Offline</button>
+</div>
+<p class="status-note" id="offlinePackageStatus">Pilih paket HSK, lalu unduh bila ingin soal dan audio paket tersebut tersedia saat tanpa internet. Menghapus cache offline tidak menghapus progres/revisi.</p>
+</section>
+<div class="section-grid" id="sectionStatsGrid">
+<article class="card section-card"><h3>听力 · Menyimak</h3><div class="metric" id="listeningCount">40</div><p class="muted" id="listeningMeta">Rekaman asli sesuai paket</p></article>
+<article class="card section-card"><h3>阅读 · Membaca</h3><div class="metric" id="readingCount">30</div><p class="muted" id="readingMeta">Soal membaca sesuai paket</p></article>
+<article class="card section-card" id="writingSectionCard"><h3>书写 · Menulis</h3><div class="metric" id="writingCount">10</div><p class="muted" id="writingMeta">Jawaban Hanzi dan ringkasan</p></article>
+</div>
+<section aria-label="Format HSK 2 sampai 5" class="card hsk-format-card"><div class="hsk-format-head"><div><span class="eyebrow">STRUKTUR HSK · FORMAT BELAJAR</span><h2>Jumlah soal dan waktu HSK 2-5</h2><p>Gunakan sebagai panduan pembagian waktu saat berlatih. Rekaman menyimak mengikuti durasi audio yang dipakai.</p></div></div><div class="hsk-format-grid"><article><h3>HSK 2</h3><p><strong>听力 · Menyimak</strong><span>25 soal · ikut rekaman</span></p><p><strong>阅读 · Membaca</strong><span>25 soal · 25 menit</span></p><p><strong>书写 · Menulis</strong><span>10 soal · 10 menit</span></p></article><article><h3>HSK 3</h3><p><strong>听力 · Menyimak</strong><span>30 soal · ikut rekaman</span></p><p><strong>阅读 · Membaca</strong><span>30 soal · 30 menit</span></p><p><strong>书写 · Menulis</strong><span>10 soal · 20 menit</span></p></article><article><h3>HSK 4</h3><p><strong>听力 · Menyimak</strong><span>32 soal · ikut rekaman</span></p><p><strong>阅读 · Membaca</strong><span>32 soal · 30 menit</span></p><p><strong>写作 · Menulis</strong><span>6 soal · 25 menit</span></p></article><article><h3>HSK 5</h3><p><strong>听力 · Menyimak</strong><span>35 soal · ikut rekaman</span></p><p><strong>阅读 · Membaca</strong><span>35 soal · 35 menit</span></p><p><strong>写作 · Menulis</strong><span>2 soal · 40 menit</span></p></article></div><p class="status-note">Format ini adalah panduan pembagian waktu HSK. Paket latihan yang tersedia mempertahankan nomor dan susunan dari berkas soal masing-masing.</p></section>
+</section>
+<section class="view" id="sectionView">
+<div class="card" id="sectionSetup">
+<div class="exam-header"><div><h2 id="setupTitle">听力 · Menyimak</h2><p class="muted" id="setupDescription"></p></div><span class="badge green" id="setupPackage"></span></div>
+<div class="setup">
+<div class="field" id="modeField"><label for="modeSelect">练习模式 · Cara Penilaian</label><select id="modeSelect"><option value="practice">练习 · Latihan - umpan balik langsung</option><option value="exam">考试 · Ujian - kunci tampil setelah selesai</option></select></div>
+<div class="field" id="partField"><label for="partSelect">试题部分 · Bagian Soal</label><select id="partSelect"></select></div>
+</div>
+<div class="simulation-summary hidden" id="simulationSummary"></div>
+<div class="btn-row" style="margin-top:16px"><button class="btn" id="beginSectionBtn">开始 · Mulai</button><button class="btn btn-outline hidden" id="resumeSectionBtn">继续进度 · Lanjutkan Progres</button></div>
+</div>
+<div class="hidden" id="examArea">
+<div class="audio-dock hidden" id="audioDock">
+<div class="audio-dock-row"><div class="audio-title"><strong>原版听力录音 · Rekaman Menyimak Asli</strong><span id="audioFileLabel"></span><small id="audioHint">Putar rekaman sesuai urutan nomor resmi.</small></div><audio controls="" id="examAudio" preload="none"></audio></div>
+</div>
+<div class="exam-layout">
+<aside class="card question-nav"><h3>题号导航 · Navigasi Soal</h3><p class="question-nav-hint">Gulir daftar nomor bila diperlukan.</p><div class="nav-grid" id="questionNavGrid"></div><div class="btn-row" style="margin-top:14px"><button class="btn btn-secondary" id="submitSectionBtn" style="width:100%">完成本部分 · Selesaikan Bagian</button></div></aside>
+<div>
+<article class="card question-card" id="questionCard"></article>
+</div>
+</div>
+</div>
+</section>
+<section class="view" id="resultsView">
+<article class="card" id="resultsContainer"><div class="empty">暂无本试卷成绩。· Belum ada hasil untuk paket ini.</div></article>
+</section>
+
+<section class="view" id="grammarView">
+<div class="page-heading"><div><h2>语法学习 · Grammar Mandarin HSK 1-5</h2><p>Pelajari pola grammar untuk HSK 1-5 dari materi PDF yang diberikan, dilengkapi ringkasan Bahasa Indonesia, contoh Hanzi, pinyin, dan audio.</p></div></div>
+<article class="card vocab-toolbar grammar-toolbar">
+<div class="vocab-controls">
+<label>级别 · Tahap<select id="grammarLevel"><option value="all">Semua HSK 1-5</option><option value="HSK1">HSK 1 · Dasar</option><option value="HSK2">HSK 2</option><option value="HSK3">HSK 3</option><option value="HSK4">HSK 4</option><option value="HSK5">HSK 5</option></select></label>
+<label>搜索 · Cari<input id="grammarSearch" type="search" placeholder="Cari pola, Hanzi, pinyin, atau arti Indonesia"/></label>
+<label>进度 · Progres<select id="grammarStatus"><option value="all">Semua</option><option value="new">Belum dipahami</option><option value="mastered">Sudah dipahami</option></select></label>
+</div><div class="vocab-summary" id="grammarSummary"></div>
+</article>
+<div class="grammar-learning-layout">
+<aside class="card grammar-list-card"><div class="grammar-list-head"><h3>常用句型 · Pola Umum</h3><p>Ketuk pola untuk melihat penggunaan dan contoh.</p></div><div class="grammar-list" id="grammarList"></div></aside>
+<article class="card grammar-detail-card" id="grammarDetail"><div class="empty">Memuat modul grammar…</div></article>
+</div>
+<section class="grammar-reference-section"><div class="page-heading"><div><h2>参考资料 · Sumber Rujukan</h2><p>Materi HSK 1-5 diringkas dari PDF grammar yang diberikan. Penjelasan Bahasa Indonesia serta contoh kalimat dalam aplikasi disusun ulang untuk kebutuhan pembelajaran internal.</p></div></div><div class="grammar-source-grid" id="grammarSourceCards"></div></section>
+</section>
+<section class="view" id="radicalView">
+<div class="page-heading"><div><h2>偏旁学习 · Pembelajaran Radikal</h2><p>Kenali radikal sebagai petunjuk bentuk dan makna Hanzi. Mulai dari radikal yang paling sering muncul, lalu gunakan daftar 214 radikal Kangxi untuk mencari komponen baru.</p></div></div>
+<article class="card radical-intro-card"><div><span class="eyebrow">康熙部首 · 214 RADIKAL KANGXI</span><h3>Belajar dari pola, bukan hafalan acak</h3><p>Radikal dapat membantu menebak bidang makna karakter baru. Contoh: 氵 pada 河 berhubungan dengan air, 艹 pada 花 dengan tumbuhan, dan 女 pada 妈 dengan perempuan.</p></div><div class="radical-intro-steps"><span><b>1</b> Kenali bentuk</span><span><b>2</b> Lihat contoh</span><span><b>3</b> Temukan di kata baru</span></div></article>
+<article class="card vocab-toolbar radical-toolbar"><div class="vocab-controls radical-controls"><label>搜索 · Cari<input id="radicalSearch" type="search" placeholder="Cari radikal, pinyin, arti, atau contoh" autocomplete="off"/></label><label>笔画 · Goresan<select id="radicalStroke"><option value="all">Semua goresan</option><option value="1">1 goresan</option><option value="2">2 goresan</option><option value="3">3 goresan</option><option value="4">4 goresan</option><option value="5">5 goresan</option><option value="6">6 goresan</option><option value="7">7 goresan</option><option value="8">8 goresan</option><option value="9">9 goresan</option><option value="10">10 goresan</option><option value="11">11 goresan</option><option value="12">12 goresan</option><option value="13">13 goresan</option><option value="14">14 goresan</option><option value="15">15 goresan</option><option value="16">16 goresan</option><option value="17">17 goresan</option><option value="18">18 goresan</option><option value="19">19 goresan</option><option value="20">20 goresan</option><option value="21">21 goresan</option></select></label><label>进度 · Progres<select id="radicalStatus"><option value="all">Semua radikal prioritas</option><option value="new">Belum dihafal</option><option value="mastered">Sudah dihafal</option></select></label></div><div class="vocab-summary" id="radicalSummary"></div></article>
+<div class="radical-learning-layout"><aside class="card radical-list-card"><div class="grammar-list-head"><h3>常用偏旁 · Mulai dari yang sering</h3><p>Ketuk satu radikal untuk melihat petunjuk dan karakter contoh.</p></div><div class="radical-list" id="radicalList"></div></aside><article class="card radical-detail-card" id="radicalDetail"><div class="empty">Memuat pembelajaran radikal…</div></article></div>
+<article class="card radical-quiz-card" id="radicalQuiz"></article>
+<section class="radical-reference-section"><div class="page-heading"><div><h2>214 Radikal Kangxi · Referensi Lengkap</h2><p>Gunakan pencarian dan filter jumlah goresan untuk menemukan bentuk radikal. Daftar ini digunakan sebagai referensi; mulai dengan radikal prioritas di atas sebelum mencoba menghafal semuanya.</p></div></div><div aria-live="polite" class="kangxi-grid" id="kangxiGrid"></div><div aria-live="polite" class="kangxi-selected" id="kangxiSelected">Ketuk kartu radikal untuk melihat ringkasan cepat.</div><p class="status-note">Materi ringkas dan daftar 214 radikal Kangxi disusun dari berkas Radikal.pdf.</p></section>
+</section>
+<section class="view" id="sourcesView">
+<article class="card">
+<div class="exam-header"><div><h2>文件对应表 · Pemetaan Nama Berkas</h2><p class="muted">Setiap PDF soal, PDF jawaban, dan MP3 dipasangkan memakai kode paket yang sama.</p></div></div>
+<div class="table-wrap"><table class="mapping-table"><thead><tr><th>试卷 · Paket</th><th>试题 PDF · Soal</th><th>答案 PDF · Jawaban</th><th>听力录音 · Rekaman</th><th>打开 · Akses</th></tr></thead><tbody id="sourceTableBody"></tbody></table></div>
+<p class="status-note">Pertahankan struktur folder <code>audio/</code>, <code>pdf/</code>, <code>assets/</code>, dan <code>data/</code> agar tautan materi tetap berfungsi.</p>
+</article>
+</section>
+<section class="view" id="vocabView">
+<div class="page-heading vocab-page-heading"><div><h2>HSK 1-6 词汇表 · Daftar Kosakata Lengkap</h2><p>Pelajari <strong>5.001 entri</strong> dengan contoh kalimat Mandarin, pinyin, dan terjemahan Indonesia. Pilih tingkat lalu cari khusus berdasarkan <strong>Hanzi, pinyin, atau arti Indonesia</strong>. Ketuk kartu Hanzi untuk melihat arti dan contoh penggunaannya.</p></div><div class="vocab-download-actions"><button class="btn btn-secondary btn-small" data-go="flashcards" type="button">🎴 Mainkan Flash Card</button><a class="btn btn-outline btn-small" href="data/kosakata_hsk1_6_lengkap_v9.csv" download>CSV Lengkap</a><a class="btn btn-outline btn-small" href="documents/Kosakata_HSK1-6_Lengkap_V9.xlsx" download>Arsip Excel V9</a><a class="btn btn-outline btn-small" href="data/contoh-penggunaan.csv" download>Contoh &amp; kolokasi</a></div></div>
+<article class="card vocab-integrity-banner"><strong>数据完整 · Data lengkap dari ZIP pertama</strong><span>HSK1 150 · HSK2 151 · HSK3 300 · HSK4 600 · HSK5 1.300 · HSK6 2.500 = 5.001 entri.</span><span>Terjemahan masih dalam audit. Pada berkas unduhan, kolom arti asli V4 adalah arsip dan dapat memuat kesalahan; gunakan kolom arti Indonesia utama.</span></article>
+<article class="card vocab-toolbar">
+<div class="vocab-controls vocab-controls-complete">
+<label>级别 · Tingkat<select id="vocabLevel"><option value="ALL">Semua HSK 1-6 · 5.001</option><option value="HSK1">HSK1 · 150</option><option value="HSK2">HSK2 · 151</option><option value="HSK3">HSK3 · 300</option><option value="HSK4">HSK4 · 600</option><option value="HSK5">HSK5 · 1.300</option><option value="HSK6">HSK6 · 2.500</option></select></label>
+<label>搜索方式 · Cari berdasarkan<select id="vocabSearchMode"><option value="hanzi">汉字 · Hanzi</option><option value="pinyin">拼音 · Pinyin</option><option value="indonesia">印尼语 · Indonesia</option><option value="all">全部 · Semua bidang</option></select></label>
+<label class="vocab-search-field">搜索词 · Kata pencarian<input id="vocabSearch" placeholder="Masukkan Hanzi, mis. 爱" type="search" autocomplete="off"/></label>
+<label>筛选 · Saring<select id="vocabFilter"><option value="all">Semua</option><option value="usage">Ada contoh penggunaan</option><option value="new">Belum dikuasai</option><option value="mastered">Sudah dikuasai</option><option value="errors">Pernah salah</option></select></label>
+<label>每页 · Per halaman<select id="vocabPageSize"><option value="150">150 kata</option><option value="250">250 kata</option><option value="500">500 kata</option><option value="1000">1.000 kata</option></select></label>
+</div>
+<div class="vocab-summary" id="vocabSummary"></div>
+</article>
+<div class="vocab-learning-layout">
+<article class="card vocab-grid-card">
+<div class="vocab-grid-heading"><div><h3>词汇 · Kosakata Lengkap</h3><p>Ketuk sebuah kartu Hanzi untuk membuka pinyin, arti Inggris, dan arti Indonesia. Data ditampilkan berurutan sesuai daftar asli.</p></div><span class="badge green" id="vocabGridRange">0 kata</span></div>
+<div aria-live="polite" class="vocab-word-grid" id="vocabWordGrid" role="list"></div>
+<div class="vocab-grid-pagination">
+<button class="btn btn-outline btn-small" id="vocabGridPrev" type="button">← Halaman sebelumnya</button>
+<span id="vocabGridPage">Halaman 0 / 0</span><label class="vocab-page-jump">Ke halaman <select id="vocabPageJump" aria-label="Pilih halaman kosakata"><option value="0">—</option></select></label>
+<button class="btn btn-outline btn-small" id="vocabGridNext" type="button">Halaman berikutnya →</button>
+</div>
+</article>
+</div>
+<button aria-label="Tutup arti kosakata" class="vocab-popover-layer" id="vocabPopoverLayer" hidden type="button"></button>
+<aside aria-live="polite" aria-modal="false" aria-labelledby="vocabPopoverHanzi" class="vocab-popover" id="vocabPopover" role="dialog" hidden>
+<button aria-label="Tutup" class="vocab-popover-close" id="vocabPopoverClose" type="button">×</button>
+<div class="vocab-popover-topline"><span class="badge green" id="vocabPopoverLevel">HSK 1</span><span id="vocabPopoverCounter">1 / 150</span></div>
+<strong class="vocab-popover-hanzi" id="vocabPopoverHanzi">爱</strong>
+<div class="vocab-popover-pinyin" id="vocabPopoverPinyin">ài</div>
+<div class="vocab-popover-divider"></div>
+<div class="vocab-popover-meaning"><span>English</span><strong id="vocabPopoverEnglish">love</strong></div>
+<div class="vocab-popover-meaning"><span>Indonesia</span><strong id="vocabPopoverIndonesia">cinta; mencintai</strong></div>
+<div id="vocabUsage"></div>
+<div class="tone-guide" id="toneCoach">声调提示 · Panduan nada akan tampil berdasarkan pinyin.</div>
+<div class="vocab-popover-actions"><button class="btn btn-outline btn-small" id="vocabPrev" type="button">←</button><button class="btn btn-secondary btn-small" id="vocabSpeak" type="button">🔊 Dengarkan</button><button class="btn btn-outline btn-small" id="vocabNext" type="button">→</button></div>
+<div class="vocab-popover-actions vocab-popover-mastery"><button class="btn btn-danger btn-small" id="vocabUnknown" type="button">Belum hafal</button><button class="btn btn-small" id="vocabMaster" type="button">Sudah hafal ✓</button></div>
+</aside>
+</section>
+<section class="view" id="flashcardsView">
+<div class="page-heading"><div><h2>🎴 Flash Card · Kosa Kata</h2><p>Gunakan data 5.001 kosakata yang sama. Balik kartu untuk melihat jawaban, lalu tandai apakah kata sudah Anda hafal.</p></div></div>
+<article class="card flashcard-setup" id="fcSetup"><div class="vocab-controls"><label>级别 · Tingkat<select id="fcLevel"><option>HSK1</option><option>HSK2</option><option>HSK3</option><option>HSK4</option><option>HSK5</option><option>HSK6</option></select></label><label>数量 · Jumlah kartu<select id="fcCount"><option value="10">10 kartu</option><option value="20">20 kartu</option><option value="50">50 kartu</option></select></label><label>方向 · Arah kartu<select id="fcDirection"><option value="hanzi">汉字 → Arti Indonesia</option><option value="indonesia">Indonesia → 汉字</option></select></label></div><button class="btn" id="fcStart" style="margin-top:14px" type="button">开始 · Mulai Flash Card</button></article>
+<article class="card flashcard-game hidden" id="fcGame"><div class="flashcard-game-head"><div><span class="badge green" id="fcMeta">HSK 1 · Kartu 1/10</span><p id="fcInstruction">Tekan kartu untuk membalik dan melihat jawabannya.</p></div><span class="badge gold" id="fcScore">Dikuasai 0 · Ulangi 0</span></div><div class="progress-track"><span id="fcProgress" style="width:0%"></span></div><button aria-label="Balik kartu" aria-pressed="false" class="flash-card" id="fcCard" type="button"><span class="flash-card-inner"><span class="flash-card-face flash-card-front"><span class="flash-card-label" id="fcFrontLabel">汉字 · Hanzi</span><strong id="fcFront">爱</strong><small>Klik untuk melihat jawaban</small></span><span class="flash-card-face flash-card-back"><span class="flash-card-label">Jawaban</span><strong id="fcBackHanzi">爱</strong><em id="fcBackPinyin">ài</em><span id="fcBackEnglish">love</span><span id="fcBackIndonesia">cinta; mencintai</span></span></span></button><div class="flashcard-controls"><button class="btn btn-outline" id="fcPrev" type="button">← Sebelumnya</button><button class="btn btn-secondary" id="fcFlip" type="button">↻ Balik Kartu</button><button class="btn btn-outline" id="fcNext" type="button">Berikutnya →</button></div><div class="flashcard-controls flashcard-rate"><button class="btn btn-danger" id="fcUnknown" type="button">✕ Belum hafal</button><button class="btn btn-outline" id="fcSpeak" type="button">🔊 Dengarkan</button><button class="btn" id="fcMaster" type="button">✓ Sudah hafal</button></div></article>
+<article class="card result-summary" id="fcResult"></article>
+</section>
+<section class="view" id="vocabQuizView">
+<div class="page-heading"><div><h2>词汇测验 · Kuis Kosakata</h2><p>Latihan dua arah Mandarin-Indonesia: Hanzi, pinyin, dan arti Bahasa Indonesia.</p></div></div>
+<article class="card vocab-toolbar" id="vqSetup">
+<div class="vocab-controls">
+<label>级别 · Tingkat<select id="vqLevel"><option>HSK1</option><option>HSK2</option><option>HSK3</option><option>HSK4</option><option>HSK5</option><option>HSK6</option></select></label>
+<label>题型 · Jenis Soal<select id="vqType"><option value="mixed">混合 · Campuran</option><option value="meaning">汉字 → 印尼语 · Hanzi → Indonesia</option><option value="pinyin">汉字 → 拼音 · Hanzi → Pinyin</option><option value="hanzi">印尼语 → 汉字 · Indonesia → Hanzi</option><option value="indoPinyin">印尼语 → 拼音 · Indonesia → Pinyin</option></select></label>
+<label>数量 · Jumlah<select id="vqCount"><option value="10">10</option><option value="20">20</option><option value="50">50</option></select></label>
+</div><button class="btn" id="vqStart" style="margin-top:14px">开始测验 · Mulai Kuis</button>
+</article>
+<article class="card vocab-question hidden" id="vqExam"><div class="exam-meta"><span class="badge green" id="vqMeta"></span><span class="badge gold" id="vqScore"></span></div><div class="progress-track"><span id="vqProgress"></span></div><div class="vq-prompt" id="vqPrompt"></div><button class="btn btn-outline btn-small" id="vqSpeak">老师慢读 · Guru perlahan</button><button class="btn btn-outline btn-small" id="vqSpeakNormal">标准语速 · Kecepatan normal</button><div class="options" id="vqOptions"></div><div class="feedback" id="vqFeedback"></div><button class="btn hidden" id="vqNext">下一题 · Berikutnya</button></article>
+<article class="card result-summary" id="vqResult"></article>
+</section>
+<section class="view" id="matchingView">
+<div class="page-heading"><div><h2>词语配对 · Pencocokan Kata</h2><p>Cocokkan Hanzi dengan arti Bahasa Indonesia atau pinyin. Kesalahan otomatis masuk ke menu revisi.</p></div></div>
+<article class="card vocab-toolbar"><div class="vocab-controls"><label>级别 · Tingkat<select id="matchLevel"><option>HSK1</option><option>HSK2</option><option>HSK3</option><option>HSK4</option><option>HSK5</option><option>HSK6</option></select></label><label>配对类型 · Jenis Pasangan<select id="matchMode"><option value="indonesia">Hanzi - Indonesia</option><option value="pinyin">Hanzi - Pinyin</option></select></label><label>玩法 · Cara bermain<select id="matchGameType"><option value="pairs">Pasangan terbuka</option><option value="memory">Kartu memori tertutup</option></select></label><label>数量 · Jumlah<select id="matchCount"><option value="6">6</option><option value="8">8</option><option value="10">10</option></select></label></div><div class="btn-row" style="margin-top:14px"><button class="btn" id="matchStart">开始 / 重来 · Mulai / Ulangi</button><span class="badge blue" id="matchTimer">01:30</span><span class="badge gold" id="matchScore">分数 · Skor 0</span></div></article>
+<div class="matching-grid" id="matchGrid"><article class="card empty-card">点击“开始”生成配对练习。· Tekan “Mulai” untuk membuat permainan.</article></div>
+<article class="card result-summary" id="matchResult"></article>
+</section>
+<section class="view" id="vocabReviewView">
+<div class="page-heading"><div><h2>错题本 · Bank Kesalahan Kosakata</h2><p>Kesalahan dari kartu kosakata, kuis, dan permainan pencocokan disimpan pada perangkat ini.</p></div><button class="btn" id="reviewQuizBtn">错题重测 · Kuis Ulang Kesalahan</button></div>
+<article class="card vocab-toolbar"><div class="vocab-controls"><label>级别 · Tingkat<select id="reviewLevel"><option>HSK1</option><option>HSK2</option><option>HSK3</option><option>HSK4</option><option>HSK5</option><option>HSK6</option></select></label></div><div class="vocab-summary" id="reviewStats"></div></article>
+<div class="review-grid" id="reviewList"></div>
+</section>
+<section class="view" id="archiveView"><div class="page-heading"><h2>六级 · Arsip Ujian HSK 6</h2></div><article class="card vocab-toolbar"><h3>Enam paket dari versi sebelumnya</h3><p>Pilih salah satu kode H6 di halaman arsip untuk membuka soal, rekaman, dan kunci jawaban. Arsip memakai penyimpanan lokal versi lama dan tidak terhubung ke akun Google.</p><div class="btn-row"><a class="btn" href="arsip-hsk6.html">Buka arsip HSK 6</a></div></article></section>
+<section class="view" id="accountView"><div class="page-heading"><div><h2>账号 · Akun Google</h2><p>Masuk untuk menyimpan progres dengan akun Google Anda. Belajar sebagai tamu tetap tersedia.</p></div></div><article class="card vocab-toolbar"><p id="authStatus" role="status" aria-live="polite">Memeriksa layanan login…</p><p id="authUser"></p><div class="btn-row"><button class="btn" id="googleLoginBtn" type="button" disabled>Masuk dengan Google</button><button class="btn btn-outline hidden" id="googleLogoutBtn" type="button">Keluar</button></div><section class="hidden" id="syncBox"><h3>Progres antarperangkat</h3><p role="status" aria-live="polite" id="syncStatus">Menyiapkan sinkronisasi…</p><div class="btn-row"><button class="btn btn-outline" type="button" id="syncBtn">Sinkronkan sekarang</button><button class="btn btn-secondary hidden" type="button" id="syncReload">Muat ulang progres</button></div></section>
+<p class="status-note">Saat Anda masuk, aplikasi menyimpan progres kosakata, riwayat kuis, tata bahasa, radikal, kesalahan dan hasil ujian beserta jawaban di Firebase. Sesi ujian yang belum selesai tersimpan di perangkat ini. Untuk berpindah perangkat, tunggu konfirmasi sinkronisasi.</p>
+<p class="status-note">Pada perangkat bersama, keluarlah setelah belajar. Salinan lokal dapat diakses oleh orang yang menggunakan browser ini.</p><p class="status-note">Data belajar sebelum masuk tetap tersimpan di profil tamu.</p></article></section>
+</main>
+<div aria-live="polite" class="toast" id="toast" role="status"></div>
+<div aria-hidden="true" class="install-help" id="installHelp"><div class="install-help-card" role="dialog" aria-modal="true" aria-labelledby="installHelpTitle"><div class="install-help-head"><h2 id="installHelpTitle">Install Tsingshan Mandarin</h2><button aria-label="Tutup" class="mobile-nav-close" id="installHelpClose" type="button">×</button></div><p id="installHelpCopy"></p><p class="status-note">Setelah terpasang, aplikasi dapat dibuka seperti aplikasi biasa dari layar utama HP. Data belajar tetap tersimpan pada perangkat ini.</p></div></div>
+<div aria-hidden="true" aria-live="polite" class="loading-overlay hidden" id="globalLoading"><div class="loading-card"><div aria-hidden="true" class="loading-spinner"></div><strong id="globalLoadingText">Memuat data...</strong></div></div><script defer="" src="assets/js/storage.js"></script><script defer="" src="assets/js/sync.js"></script><script defer="" src="config/firebase-config.js"></script><script defer="" src="assets/js/auth.js"></script><script defer="" src="assets/js/teacher.js"></script><script defer="" src="data/exam-catalog.js"></script><script defer="" src="assets/js/exam.js"></script><script defer="" src="assets/js/pwa.js"></script></body>
+</html>

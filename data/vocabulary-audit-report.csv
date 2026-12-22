@@ -1,0 +1,1098 @@
+﻿id,level,hanzi,pinyin_before,pinyin_after,indonesia_before,indonesia_after,reason
+hsk1-0001,HSK1,爱,ài,ài,cinta,cinta; mencintai,curated_hsk1
+hsk1-0002,HSK1,八,bā,bā,delapan,delapan,curated_hsk1
+hsk1-0003,HSK1,爸爸,bàba,bàba,Ayah,ayah; papa,curated_hsk1
+hsk1-0004,HSK1,杯子,bēizi,bēizi,cangkir; kaca,cangkir; gelas,curated_hsk1
+hsk1-0005,HSK1,北京,Běijīng,Běijīng,Beijing.,Beijing,curated_hsk1
+hsk1-0006,HSK1,本,běn,běn,Ukur kata untuk buku,kata bantu bilangan untuk buku dan benda berjilid,curated_hsk1
+hsk1-0007,HSK1,不客气,bú kèqi,bú kèqi,Terima kasih kembali; Jangan sopan,sama-sama; jangan sungkan,curated_hsk1
+hsk1-0008,HSK1,不,bù,bù,tidak; bukan,tidak; bukan,curated_hsk1
+hsk1-0009,HSK1,菜,cài,cài,piring (jenis makanan); Sayuran,masakan; sayur,curated_hsk1
+hsk1-0010,HSK1,茶,chá,chá,teh,teh,curated_hsk1
+hsk1-0011,HSK1,吃,chī,chī,makan,makan,curated_hsk1
+hsk1-0012,HSK1,出租车,chūzūchē,chūzūchē,taksi; taksi,taksi,curated_hsk1
+hsk1-0013,HSK1,打电话,dǎ diànhuà,dǎ diànhuà,membuat panggilan telepon,menelepon,curated_hsk1
+hsk1-0014,HSK1,大,dà,dà,besar; besar,besar,curated_hsk1
+hsk1-0015,HSK1,的,de,de,"menunjukkan kepemilikan, seperti menambahkan ke kata benda",partikel atribut atau kepemilikan,curated_hsk1
+hsk1-0016,HSK1,点,diǎn,diǎn,sebuah titik; sedikit; jam,titik; sedikit; pukul (jam),curated_hsk1
+hsk1-0017,HSK1,电脑,diànnǎo,diànnǎo,komputer,komputer,curated_hsk1
+hsk1-0018,HSK1,电视,diànshì,diànshì,televisi; televisi,televisi,curated_hsk1
+hsk1-0019,HSK1,电影,diànyǐng,diànyǐng,film; film,film,curated_hsk1
+hsk1-0020,HSK1,东西,dōngxi,dōngxi,sesuatu; hal-hal,barang; sesuatu,curated_hsk1
+hsk1-0021,HSK1,都,dōu,dōu,semua; keduanya,semua; keduanya,curated_hsk1
+hsk1-0022,HSK1,读,dú,dú,untuk membaca; untuk belajar,membaca; belajar,curated_hsk1
+hsk1-0023,HSK1,对不起,duìbuqǐ,duìbuqǐ,maaf,maaf,curated_hsk1
+hsk1-0024,HSK1,多,duō,duō,banyak,banyak,curated_hsk1
+hsk1-0025,HSK1,多少,duōshao,duōshao,berapa harganya?; berapa banyak?,berapa banyak; berapa,curated_hsk1
+hsk1-0026,HSK1,儿子,érzi,érzi,putra,anak laki-laki,curated_hsk1
+hsk1-0027,HSK1,二,èr,èr,dua,dua,curated_hsk1
+hsk1-0028,HSK1,饭店,fàndiàn,fàndiàn,restoran; hotel,restoran; hotel,curated_hsk1
+hsk1-0029,HSK1,飞机,fēijī,fēijī,pesawat terbang,pesawat,curated_hsk1
+hsk1-0030,HSK1,分钟,fēnzhōng,fēnzhōng,menit; (mengukur kata untuk waktu),menit,curated_hsk1
+hsk1-0031,HSK1,高兴,gāoxìng,gāoxìng,senang; senang,senang,curated_hsk1
+hsk1-0032,HSK1,个,ge,ge,Ukur umum kata,kata bantu bilangan umum,curated_hsk1
+hsk1-0033,HSK1,工作,gōngzuò,gōngzuò,kerja; sebuah pekerjaan,bekerja; pekerjaan,curated_hsk1
+hsk1-0034,HSK1,狗,gǒu,gǒu,anjing,anjing,curated_hsk1
+hsk1-0035,HSK1,汉语,Hànyǔ,Hànyǔ,bahasa Cina,bahasa Mandarin; bahasa Tionghoa,curated_hsk1
+hsk1-0036,HSK1,好,hǎo,hǎo,bagus,baik; bagus,curated_hsk1
+hsk1-0037,HSK1,号,hào,hào,nomor; hari dalam sebulan,nomor; tanggal,curated_hsk1
+hsk1-0038,HSK1,喝,hē,hē,untuk minum,minum,curated_hsk1
+hsk1-0039,HSK1,和,hé,hé,dan; dengan,dan; dengan,curated_hsk1
+hsk1-0040,HSK1,很,hěn,hěn,sangat; lumayan,sangat,curated_hsk1
+hsk1-0041,HSK1,后面,hòumian,hòumian,kembali; dibelakang,belakang; di belakang,curated_hsk1
+hsk1-0042,HSK1,回,huí,huí,mengembalikan; membalas; untuk kembali,kembali; membalas,curated_hsk1
+hsk1-0043,HSK1,会,huì,huì,tahu bagaimana untuk,bisa karena telah mempelajari; tahu cara,curated_hsk1
+hsk1-0044,HSK1,几,jǐ,jǐ,berapa banyak; beberapa; Beberapa,berapa; beberapa,curated_hsk1
+hsk1-0045,HSK1,家,jiā,jiā,keluarga; rumah,rumah; keluarga,curated_hsk1
+hsk1-0046,HSK1,叫,jiào,jiào,disebut,bernama; memanggil,curated_hsk1
+hsk1-0047,HSK1,今天,jīntiān,jīntiān,hari ini,hari ini,curated_hsk1
+hsk1-0048,HSK1,九,jiǔ,jiǔ,sembilan,sembilan,curated_hsk1
+hsk1-0049,HSK1,开,kāi,kāi,membuka; untuk memulai; Untuk mengoperasikan (kendaraan),membuka; menjalankan; mengemudikan,curated_hsk1
+hsk1-0050,HSK1,看,kàn,kàn,Lihat; melihat; untuk melihat,melihat; menonton; membaca,curated_hsk1
+hsk1-0051,HSK1,看见,kànjiàn,kànjiàn,Lihat; Lihatlah,melihat; terlihat,curated_hsk1
+hsk1-0052,HSK1,块,kuài,kuài,gumpalan; bagian; jumlah uang,potong; buah; kuai (satuan uang informal),curated_hsk1
+hsk1-0053,HSK1,来,lái,lái,datang; tiba; semenjak; Selanjutnya,datang,curated_hsk1
+hsk1-0054,HSK1,老师,lǎoshī,lǎoshī,guru,guru,curated_hsk1
+hsk1-0055,HSK1,了,le,le,menunjukkan tindakan yang sudah selesai atau selesai,partikel aspek selesai atau perubahan keadaan,curated_hsk1
+hsk1-0056,HSK1,冷,lěng,lěng,dingin,dingin,curated_hsk1
+hsk1-0057,HSK1,里,lǐ,lǐ,di dalam; Mile Cina (~ .5 km),di dalam,curated_hsk1
+hsk1-0058,HSK1,六,liù,liù,enam,enam,curated_hsk1
+hsk1-0059,HSK1,妈妈,māma,māma,mama; bungkam,ibu; mama,curated_hsk1
+hsk1-0060,HSK1,吗,ma,ma,menunjukkan pertanyaan ya / tidak (ditambahkan ke pernyataan),partikel tanya ya/tidak,curated_hsk1
+hsk1-0061,HSK1,买,mǎi,mǎi,untuk membeli,membeli,curated_hsk1
+hsk1-0062,HSK1,猫,māo,māo,kucing,kucing,curated_hsk1
+hsk1-0063,HSK1,没关系,méi guānxi,méi guānxi,Tidak masalah; sudahlah,tidak apa-apa,curated_hsk1
+hsk1-0064,HSK1,没有,méiyǒu,méiyǒu,tidak punya; tidak ada,tidak punya; tidak ada; belum,curated_hsk1
+hsk1-0065,HSK1,米饭,mǐfàn,mǐfàn,(Nasi,nasi matang,curated_hsk1
+hsk1-0066,HSK1,明天,míngtiān,míngtiān,besok,besok,curated_hsk1
+hsk1-0067,HSK1,名字,míngzi,míngzi,nama,nama,curated_hsk1
+hsk1-0068,HSK1,哪,nǎa,nǎ,yang; bagaimana,yang mana,"curated_hsk1,pinyin_typo"
+hsk1-0069,HSK1,哪儿,nǎr,nǎr,di mana? (Aksen Beijing),di mana,curated_hsk1
+hsk1-0070,HSK1,那,nà,nà,itu; kemudian,itu,curated_hsk1
+hsk1-0071,HSK1,呢,ne,ne,menunjukkan pertanyaan; bagaimana tentang...?;,partikel tanya/topik; bagaimana dengan…,curated_hsk1
+hsk1-0072,HSK1,能,néng,néng,bisa; bisa,mampu; bisa,curated_hsk1
+hsk1-0073,HSK1,你,nǐ,nǐ,Anda (tunggal),kamu; Anda,curated_hsk1
+hsk1-0074,HSK1,年,nián,nián,tahun,tahun,curated_hsk1
+hsk1-0075,HSK1,女儿,nǚ'ér,nǚ'ér,anak perempuan,anak perempuan,curated_hsk1
+hsk1-0076,HSK1,朋友,péngyou,péngyou,teman,teman,curated_hsk1
+hsk1-0077,HSK1,漂亮,piàoliang,piàoliang,cukup; Cantik,cantik; indah,curated_hsk1
+hsk1-0078,HSK1,苹果,píngguǒ,píngguǒ,apel,apel,curated_hsk1
+hsk1-0079,HSK1,七,qī,qī,tujuh.,tujuh,curated_hsk1
+hsk1-0080,HSK1,钱,qián,qián,uang; koin,uang,curated_hsk1
+hsk1-0081,HSK1,前面,qiánmiàn,qiánmiàn,di depan,depan; di depan,curated_hsk1
+hsk1-0082,HSK1,请,qǐng,qǐng,silakan; Undang; untuk memperlakukan seseorang dengan sesuatu,silakan; meminta; mengundang,curated_hsk1
+hsk1-0083,HSK1,去,qù,qù,Pergilah; untuk pergi,pergi,curated_hsk1
+hsk1-0084,HSK1,热,rè,rè,panas; panas,panas,curated_hsk1
+hsk1-0085,HSK1,人,rén,rén,orang; pria; rakyat,orang,curated_hsk1
+hsk1-0086,HSK1,认识,rènshi,rènshi,mengenali; tahu (seseorang),mengenal; mengetahui seseorang,curated_hsk1
+hsk1-0087,HSK1,三,sān,sān,tiga,tiga,curated_hsk1
+hsk1-0088,HSK1,商店,shāngdiàn,shāngdiàn,toko; toko,toko,curated_hsk1
+hsk1-0089,HSK1,上,shàng,shàng,di atas; ke atas,atas; naik; mengikuti,curated_hsk1
+hsk1-0090,HSK1,上午,shàngwǔ,shàngwǔ,Magicy (sebelum tengah hari),pagi; sebelum tengah hari,curated_hsk1
+hsk1-0091,HSK1,少,shǎo,shǎo,sedikit; kecil,sedikit; kurang,curated_hsk1
+hsk1-0092,HSK1,谁,shéi,shéi,WHO,siapa,curated_hsk1
+hsk1-0093,HSK1,什么,shénme,shénme,apa? (Mengganti kata benda untuk mengubah pernyataan),apa,curated_hsk1
+hsk1-0094,HSK1,十,shí,shí,sepuluh,sepuluh,curated_hsk1
+hsk1-0095,HSK1,时候,shíhou,shíhou,waktu,waktu; saat,curated_hsk1
+hsk1-0096,HSK1,是,shì,shì,menjadi; adalah; adalah; NS,adalah; merupakan,curated_hsk1
+hsk1-0097,HSK1,书,shū,shū,buku; surat,buku,curated_hsk1
+hsk1-0098,HSK1,水,shuǐ,shuǐ,air,air,curated_hsk1
+hsk1-0099,HSK1,水果,shuǐguǒ,shuǐguǒ,buah,buah-buahan,curated_hsk1
+hsk1-0100,HSK1,睡觉,shuì jiào,shuì jiào,tidur; Pergi tidur,tidur,curated_hsk1
+hsk1-0101,HSK1,说,shuō,shuō,berbicara,berbicara; mengatakan,curated_hsk1
+hsk1-0102,HSK1,四,sì,sì,empat.,empat,curated_hsk1
+hsk1-0103,HSK1,岁,suì,suì,tahun; usia,tahun usia,curated_hsk1
+hsk1-0104,HSK1,他,tā,tā,dia; dia,dia (laki-laki),curated_hsk1
+hsk1-0105,HSK1,她,tā,tā,dia,dia (perempuan),curated_hsk1
+hsk1-0106,HSK1,太,tài,tài,terlalu banyak),terlalu; sangat (sering dengan 了),curated_hsk1
+hsk1-0107,HSK1,天气,tiānqì,tiānqì,cuaca,cuaca,curated_hsk1
+hsk1-0108,HSK1,听,tīng,tīng,mendengarkan; mendengar,mendengar; mendengarkan,curated_hsk1
+hsk1-0109,HSK1,同学,tóngxué,tóngxué,sesama mahasiswa; Teman sekolah,teman sekelas,curated_hsk1
+hsk1-0110,HSK1,喂,wèi,wèi,Halo (di telepon),halo (telepon),curated_hsk1
+hsk1-0111,HSK1,我,wǒ,wǒ,SAYA; Saya,saya; aku,curated_hsk1
+hsk1-0112,HSK1,我们,wǒmen,wǒmen,kami; kita,kami; kita,curated_hsk1
+hsk1-0113,HSK1,五,wǔ,wǔ,lima,lima,curated_hsk1
+hsk1-0114,HSK1,喜欢,xǐhuan,xǐhuan,menyukai,suka; menyukai,curated_hsk1
+hsk1-0115,HSK1,下,xià,xià,jatuh; di bawah,bawah; turun,curated_hsk1
+hsk1-0116,HSK1,下午,xiàwǔ,xiàwǔ,sore,sore,curated_hsk1
+hsk1-0117,HSK1,下雨,xiàyǔ,xiàyǔ,hujan,turun hujan,curated_hsk1
+hsk1-0118,HSK1,先生,xiānsheng,xiānsheng,Bapak.; Pak,Tuan; Bapak,curated_hsk1
+hsk1-0119,HSK1,现在,xiànzài,xiànzài,sekarang,sekarang,curated_hsk1
+hsk1-0120,HSK1,想,xiǎng,xiǎng,memikirkan; meyakini; seharusnya; ingin,ingin; berpikir; merindukan,curated_hsk1
+hsk1-0121,HSK1,小,xiǎo,xiǎo,kecil; muda,kecil; muda,curated_hsk1
+hsk1-0122,HSK1,小姐,xiǎojie,xiǎojie,wanita muda; Rindu; MS.,nona; wanita muda (perhatikan konteks penggunaan),curated_hsk1
+hsk1-0123,HSK1,些,xiē,xiē,beberapa; sedikit; beberapa,beberapa,curated_hsk1
+hsk1-0124,HSK1,写,xiě,xiě,untuk menulis; untuk menyusun,menulis,curated_hsk1
+hsk1-0125,HSK1,谢谢,xièxie,xièxie,Terima kasih,terima kasih,curated_hsk1
+hsk1-0126,HSK1,星期,xīngqī,xīngqī,pekan,pekan; minggu,curated_hsk1
+hsk1-0127,HSK1,学生,xuésheng,xuésheng,siswa,murid; siswa,curated_hsk1
+hsk1-0128,HSK1,学习,xuéxí,xuéxí,mempelajari; untuk belajar,belajar; mempelajari,curated_hsk1
+hsk1-0129,HSK1,学校,xuéxiào,xuéxiào,sekolah,sekolah,curated_hsk1
+hsk1-0130,HSK1,一,yī,yī,satu; satu kali; Sebuah,satu,curated_hsk1
+hsk1-0131,HSK1,衣服,yīfu,yīfu,pakaian,pakaian,curated_hsk1
+hsk1-0132,HSK1,医生,yīshēng,yīshēng,dokter,dokter,curated_hsk1
+hsk1-0133,HSK1,医院,yīyuàn,yīyuàn,RSUD,rumah sakit,curated_hsk1
+hsk1-0134,HSK1,椅子,yǐzi,yǐzi,kursi,kursi,curated_hsk1
+hsk1-0135,HSK1,一点儿,yìdiǎnr,yìdiǎnr,sedikit; Beberapa,sedikit,curated_hsk1
+hsk1-0136,HSK1,有,yǒu,yǒu,memiliki,memiliki; ada,curated_hsk1
+hsk1-0137,HSK1,月,yuè,yuè,bulan; bulan,bulan,curated_hsk1
+hsk1-0138,HSK1,在,zài,zài,pada; pada; di dalam; menunjukkan tindakan yang sedang berlangsung,berada di; di; sedang,curated_hsk1
+hsk1-0139,HSK1,再见,zàijiàn,zàijiàn,Selamat tinggal; sampai ketemu lagi,sampai jumpa,curated_hsk1
+hsk1-0140,HSK1,怎么,zěnme,zěnme,bagaimana?,bagaimana,curated_hsk1
+hsk1-0141,HSK1,怎么样,zěnmeyàng,zěnmeyàng,bagaimana tentang?; Bagaimana / apakah itu?,bagaimana; bagaimana menurut…,curated_hsk1
+hsk1-0142,HSK1,这,zhè,zhè,ini,ini,curated_hsk1
+hsk1-0143,HSK1,中国,Zhōngguó,Zhōngguó,Cina,Tiongkok; China,curated_hsk1
+hsk1-0144,HSK1,中午,zhōngwǔ,zhōngwǔ,siang; pagi menjelang siang,tengah hari,curated_hsk1
+hsk1-0145,HSK1,住,zhù,zhù,untuk hidup; tinggal; untuk berhenti,tinggal,curated_hsk1
+hsk1-0146,HSK1,桌子,zhuōzi,zhuōzi,meja; meja,meja,curated_hsk1
+hsk1-0147,HSK1,字,zì,zì,surat; karakter,huruf; karakter Hanzi,curated_hsk1
+hsk1-0148,HSK1,昨天,zuótiān,zuótiān,kemarin,kemarin,curated_hsk1
+hsk1-0149,HSK1,做,zuò,zuò,melakukan; membuat,melakukan; membuat,curated_hsk1
+hsk1-0150,HSK1,坐,zuò,zuò,duduk,duduk,curated_hsk1
+hsk2-0001,HSK2,吧,ba,ba,"partikel yang menunjukkan saran sopan; | Onomatopoeia | Bar (menyajikan minuman, menyediakan akses internet, dll.)","partikel akhir untuk saran, persetujuan, atau pelunakan nada; bar (tempat minum/internet, menurut konteks)",curated_high_confidence
+hsk2-0002,HSK2,白,bái,bái,putih; salju; murni; cerah; kosong (kangxi radikal 106),putih; cerah; kosong; tanpa hasil,curated_high_confidence
+hsk2-0006,HSK2,比,bǐ,bǐ,membandingkan; (menunjukkan perbandingan) (kangxi radikal 81); ke Gesticulate sebagai satu pembicaraan,membandingkan; daripada (penanda perbandingan); memberi isyarat dengan tangan,curated_high_confidence
+hsk2-0007,HSK2,别,bié,bié,Jangan melakukan sesuatu; Bukan | berangkat; | lainnya; perbedaan; membedakan,jangan; lain; berbeda; berpisah,curated_high_confidence
+hsk2-0009,HSK2,长,"cháng, zhǎng","cháng, zhǎng",panjang; Panjang | tumbuh; Kepala (Kangxi Radikal 168),panjang; tumbuh; menjadi dewasa; kepala/pemimpin,curated_high_confidence
+hsk2-0010,HSK2,唱歌,chànggē,chànggē,menyanyikan sebuah lagu),bernyanyi,curated_high_confidence
+hsk2-0013,HSK2,次,cì,cì,(MW untuk jumlah kali kejadian); NTH; memesan,kali; urutan; tingkat berikutnya,curated_high_confidence
+hsk2-0015,HSK2,错,cuò,cuò,kesalahan; kesalahan; kekeliruan; kehilangan kesempatan,kesalahan; kekeliruan; kehilangan kesempatan,normalization
+hsk2-0020,HSK2,等,děng,děng,menunggu; pangkat; setara; dll.,menunggu; pangkat; setara; dll,normalization
+hsk2-0026,HSK2,非常,fēicháng,fēicháng,sangat; luar biasa; sangat,sangat; luar biasa,normalization
+hsk2-0028,HSK2,高,gāo,gāo,tinggi; Tinggi (Kangxi Radikal 189),tinggi,curated_high_confidence
+hsk2-0032,HSK2,公共汽车,gōnggòng qìchē,gōnggòng qìchē,(bis umum,bus; bus umum,curated_high_confidence
+hsk2-0033,HSK2,公司,gōngsī,gōngsī,perusahaan; perusahaan,perusahaan,normalization
+hsk2-0039,HSK2,黑,hēi,hēi,hitam; gelap (kangxi radikal 203); Provinsi Heilongjiang (Singkatan),hitam; gelap; singkatan untuk Heilongjiang,curated_high_confidence
+hsk2-0043,HSK2,鸡蛋,jīdàn,jīdàn,(telur ayam,telur ayam,curated_high_confidence
+hsk2-0044,HSK2,件,jiàn,jiàn,"(MW untuk hal-hal, pakaian, dan barang)","(kata bantu bilangan untuk hal-hal, pakaian, dan barang)",normalization
+hsk2-0049,HSK2,近,jìn,jìn,di dekat; dekat dengan),dekat; berdekatan dengan,curated_high_confidence
+hsk2-0050,HSK2,就,jiù,jiù,kemudian; sekaligus; hanya; hanya; mengenai,kemudian; sekaligus; hanya; mengenai,normalization
+hsk2-0058,HSK2,快,kuài,kuài,cepat; cepat; cepat,cepat,normalization
+hsk2-0065,HSK2,旅游,lǚyóu,lǚyóu,perjalanan; perjalanan; wisata,perjalanan; wisata,normalization
+hsk2-0069,HSK2,每,měi,měi,setiap; setiap,setiap,normalization
+hsk2-0071,HSK2,门,mén,mén,pintu; pembukaan; GATE (Kangxi Radikal 169),pintu; gerbang; bukaan; kata bantu bilangan untuk bidang ilmu/meriam tertentu,curated_high_confidence
+hsk2-0076,HSK2,女,nǚ,nǚ,wanita; perempuan (kangxi radikal 38),perempuan; wanita,curated_high_confidence
+hsk2-0088,HSK2,日,rì,rì,matahari; hari; tanggal; waktu (kangxi radikal 72),matahari; hari; tanggal,curated_high_confidence
+hsk2-0090,HSK2,身体,shēntǐ,shēntǐ,kesehatan; (tubuh manusia,tubuh; kesehatan,curated_high_confidence
+hsk2-0099,HSK2,虽然,suīrán,suīrán,meskipun; meskipun,meskipun,normalization
+hsk2-0106,HSK2,完,wán,wán,menyelesaikan; berakhir; menyelesaikan,menyelesaikan; berakhir,normalization
+hsk2-0108,HSK2,晚上,wǎnshang,wǎnshang,malam; malam,malam,normalization
+hsk2-0119,HSK2,姓,xìng,xìng,nama keluarga; nama keluarga,nama keluarga,normalization
+hsk2-0125,HSK2,药,yào,yào,obat-obatan; obat; obat; bahan kimia,obat-obatan; obat; bahan kimia,normalization
+hsk2-0127,HSK2,也,yě,yě,juga; juga,juga,normalization
+hsk2-0129,HSK2,一下,yíxià,yíxià,sedikit / sementara; satu kali; satu kali,sedikit / sementara; satu kali,normalization
+hsk2-0134,HSK2,阴,yīn,yīn,cuaca mendung); Yin (prinsip negatif Yin dan Yang); rahasia; bulan; negatif; naungan,mendung; yin; teduh; sisi negatif/tersembunyi,curated_high_confidence
+hsk2-0137,HSK2,鱼,yú,yú,Ikan (Kangxi Radikal 195),ikan,curated_high_confidence
+hsk2-0138,HSK2,远,yuǎn,yuǎn,jauh; jauh; terpencil,jauh; terpencil,normalization
+hsk2-0139,HSK2,运动,yùndòng,yùndòng,(Latihan fisik; pergerakan; olahraga; kampanye,olahraga; berolahraga; gerakan; kampanye,curated_high_confidence
+hsk2-0143,HSK2,找,zhǎo,zhǎo,mencoba untuk mencari; mencari; mencari; untuk memberi perubahan,mencoba untuk mencari; mencari; untuk memberi perubahan,normalization
+hsk2-0144,HSK2,着,zhe,zhe,ing.,ing,normalization
+hsk2-0149,HSK2,走,zǒu,zǒu,berjalan; untuk pergi; Untuk Bergerak (Kangxi Radikal 156),berjalan; pergi; bergerak,curated_high_confidence
+hsk3-0004,HSK3,爱好,àihào,àihào,hobi; menyukai; menyukai; minat,hobi; menyukai; minat,normalization
+hsk3-0005,HSK3,安静,ānjìng,ānjìng,diam; tenang; tenang,diam; tenang,normalization
+hsk3-0006,HSK3,把,bǎ,bǎ,(MW untuk hal-hal dengan pegangan); (partikel pretransitif); untuk memegang,(kata bantu bilangan untuk hal-hal dengan pegangan); (partikel pretransitif); untuk memegang,normalization
+hsk3-0013,HSK3,包,bāo,bāo,"menutupi; untuk membungkus; untuk memegang; termasuk; (MW untuk wadah, paket, dll.)","menutupi; untuk membungkus; untuk memegang; termasuk; (kata bantu bilangan untuk wadah, paket, dll.)",normalization
+hsk3-0021,HSK3,必须,bìxū,bìxū,harus; harus,harus,normalization
+hsk3-0030,HSK3,层,céng,céng,"(MW untuk lapisan, lantai bangunan)","(kata bantu bilangan untuk lapisan, lantai bangunan)",normalization
+hsk3-0031,HSK3,差,chà,chà,berbeda dari; gagal; miskin; inferior.,berbeda dari; gagal; miskin; inferior,normalization
+hsk3-0039,HSK3,春,chūn,chūn,musim semi); Joyful.,musim semi,curated_high_confidence
+hsk3-0041,HSK3,聪明,cōngming,cōngming,cerdas; cerdik; cerah; cerdas,cerdas; cerdik; cerah,normalization
+hsk3-0044,HSK3,带,dài,dài,pita; sabuk; pita; membawa; membawa; membawa serta; bawa (anak-anak),pita; sabuk; membawa; membawa serta; bawa (anak-anak),normalization
+hsk3-0045,HSK3,担心,dānxīn,dānxīn,khawatir; merasa cemas.,khawatir; merasa cemas,normalization
+hsk3-0047,HSK3,当然,dāngrán,dāngrán,tentu saja; tentu saja,tentu saja,normalization
+hsk3-0048,HSK3,地,"dì, de","dì, de",bumi; tanah | (partikel adverbial),bumi; tanah; partikel 地 untuk membentuk keterangan cara,curated_high_confidence
+hsk3-0049,HSK3,灯,dēng,dēng,lampu; lampu,lampu,normalization
+hsk3-0061,HSK3,多么,duōme,duōme,"Bagaimana (luar biasa, dll); ide yang bagus)",betapa; alangkah; begitu…,curated_high_confidence
+hsk3-0064,HSK3,发,"fā, fà","fā, fà",kirim; untuk menerbitkan; untuk menunjukkan (perasaan seseorang) | rambut,mengirim; menerbitkan; mengeluarkan; rambut (dibaca fà),curated_high_confidence
+hsk3-0068,HSK3,放,fàng,fàng,taruh; meletakkan; untuk melepaskan; gratis.,taruh; meletakkan; untuk melepaskan; gratis,normalization
+hsk3-0070,HSK3,分,"fēn, fèn","fēn, fèn",membagi; bagian; menit; sen | komponen; Bagikan; bahan,membagi; bagian; menit; komponen; bagian yang menjadi hak,curated_high_confidence
+hsk3-0074,HSK3,感冒,gǎnmào,gǎnmào,masuk angin; (flu biasa,pilek; masuk angin; terserang flu ringan,curated_high_confidence
+hsk3-0078,HSK3,根据,gēnjù,gēnjù,berdasarkan; berdasarkan; dasar,berdasarkan; dasar,normalization
+hsk3-0085,HSK3,关,guān,guān,untuk menutup; ditutup; kekhawatiran; hubungan; matikan; Mountain Pass.,untuk menutup; ditutup; kekhawatiran; hubungan; matikan; Mountain Pass,normalization
+hsk3-0088,HSK3,关于,guānyú,guānyú,tentang; tentang; tentang,tentang,normalization
+hsk3-0089,HSK3,国家,guójiā,guójiā,negara; negara; bangsa,negara; bangsa,normalization
+hsk3-0093,HSK3,害怕,hàipà,hàipà,takut; takut,takut,normalization
+hsk3-0102,HSK3,环境,huánjìng,huánjìng,lingkungan; lingkungan,lingkungan,normalization
+hsk3-0107,HSK3,或者,huòzhě,huòzhě,atau; bisa jadi; mungkin; mungkin,atau; bisa jadi; mungkin,normalization
+hsk3-0109,HSK3,机会,jīhuì,jīhuì,peluang; peluang; kesempatan,peluang; kesempatan,normalization
+hsk3-0113,HSK3,检查,jiǎnchá,jiǎnchá,untuk memeriksa; memeriksa; memeriksa,untuk memeriksa; memeriksa,normalization
+hsk3-0118,HSK3,教,"jiāo, jiào","jiāo, jiào",mengajar; Instruksikan | agama; pengajaran,mengajar; agama; ajaran,curated_high_confidence
+hsk3-0119,HSK3,角,"jiǎo, jué","jiǎo, jué",klakson; sudut; unit uang (1/10 yuan); sudut (kangxi radikal 148) | peran (teater),"tanduk; sudut; jiao (0,1 yuan); peran (teater, dibaca jué)",curated_high_confidence
+hsk3-0127,HSK3,解决,jiějué,jiějué,menyelesaikan (perselisihan); menyelesaikan; menyelesaikan,menyelesaikan (perselisihan); menyelesaikan,normalization
+hsk3-0129,HSK3,经常,jīngcháng,jīngcháng,sering; sering; sehari-hari,sering; sehari-hari,normalization
+hsk3-0132,HSK3,久,jiǔ,jiǔ,lama),lama (waktu),curated_high_confidence
+hsk3-0138,HSK3,刻,kè,kè,seperempat (jam); (MW untuk interval waktu singkat); mengukir; untuk memotong,seperempat (jam); (kata bantu bilangan untuk interval waktu singkat); mengukir; untuk memotong,normalization
+hsk3-0141,HSK3,口,kǒu,kǒu,mulut (kangxi radikal 30),mulut; bukaan; kata bantu bilangan untuk anggota keluarga/sumur tertentu,curated_high_confidence
+hsk3-0142,HSK3,哭,kū,kū,menangis; menangis,menangis,normalization
+hsk3-0146,HSK3,老,lǎo,lǎo,tua; berumur; keras; sering (kangxi radikal 125),tua; lama; sering; berpengalaman,curated_high_confidence
+hsk3-0148,HSK3,礼物,lǐwù,lǐwù,hadiah; hadiah,hadiah,normalization
+hsk3-0152,HSK3,辆,liàng,liàng,(MW untuk kendaraan),(kata bantu bilangan untuk kendaraan),normalization
+hsk3-0154,HSK3,了解,liǎojiě,liǎojiě,memahami; memahami; tahu; Temukan,memahami; tahu; Temukan,normalization
+hsk3-0159,HSK3,马,mǎ,mǎ,Kuda (Kangxi Radikal 187),kuda,curated_high_confidence
+hsk3-0162,HSK3,帽子,màozi,màozi,topi; topi,topi,normalization
+hsk3-0163,HSK3,米,mǐ,mǐ,Nasi; meter (kangxi radikal 119),beras; nasi; meter,curated_high_confidence
+hsk3-0170,HSK3,难过,nánguò,nánguò,bersedih; bersedih; mengalami kesulitan,bersedih; mengalami kesulitan,normalization
+hsk3-0173,HSK3,鸟,niǎo,niǎo,Burung (Kangxi Radikal 196),burung,curated_high_confidence
+hsk3-0176,HSK3,盘子,pánzi,pánzi,piring; piring; baki,piring; baki,normalization
+hsk3-0183,HSK3,奇怪,qíguài,qíguài,aneh; aneh,aneh,normalization
+hsk3-0185,HSK3,起飞,qǐfēi,qǐfēi,lepas landas (di pesawat terbang); lepas landas.,lepas landas (di pesawat terbang); lepas landas,normalization
+hsk3-0187,HSK3,清楚,qīngchu,qīngchu,bersih; berbeda; Jelaskan tentang.,bersih; berbeda; Jelaskan tentang,normalization
+hsk3-0197,HSK3,伞,sǎn,sǎn,payung; Parasol.,payung; Parasol,normalization
+hsk3-0200,HSK3,声音,shēngyīn,shēngyīn,suara; suara,suara,normalization
+hsk3-0209,HSK3,双,shuāng,shuāng,dua; dobel; (MW untuk pasangan),dua; dobel; (kata bantu bilangan untuk pasangan),normalization
+hsk3-0214,HSK3,疼,téng,téng,sakit; sakit; (itu menyakitkan; cinta sayang,sakit; nyeri; menyayangi,curated_high_confidence
+hsk3-0218,HSK3,条,tiáo,tiáo,mengupas; (MW untuk benda tipis panjang); barang,mengupas; (kata bantu bilangan untuk benda tipis panjang); barang,normalization
+hsk3-0231,HSK3,位,wèi,wèi,posisi; lokasi; (Polite MW untuk orang),posisi; lokasi; (Polite kata bantu bilangan untuk orang),normalization
+hsk3-0233,HSK3,西,xī,xī,Barat (Kangxi Radikal 146),barat,curated_high_confidence
+hsk3-0234,HSK3,习惯,xíguàn,xíguàn,kebiasaan; terbiasa; latihan biasa.,kebiasaan; terbiasa; latihan biasa,normalization
+hsk3-0236,HSK3,洗澡,xǐzǎo,xǐzǎo,mandi; mandi atau mandi; mandi atau mandi,mandi; mandi atau mandi,normalization
+hsk3-0239,HSK3,相信,xiāngxìn,xiāngxìn,percaya (sb.); meyakinkan akan,percaya; yakin,curated_high_confidence
+hsk3-0252,HSK3,要求,yāoqiú,yāoqiú,untuk meminta; untuk meminta; persyaratan,untuk meminta; persyaratan,normalization
+hsk3-0254,HSK3,一般,yìbān,yìbān,umum; biasa; umum; sama,umum; biasa; sama,normalization
+hsk3-0256,HSK3,一定,yídìng,yídìng,pasti; tentu; perlu; pasti,pasti; tentu; perlu,normalization
+hsk3-0259,HSK3,一样,yíyàng,yíyàng,sama; sama; sama dengan,sama; sama dengan,normalization
+hsk3-0266,HSK3,影响,yǐngxiǎng,yǐngxiǎng,pengaruh; memengaruhi; memengaruhi,pengaruh; memengaruhi,normalization
+hsk3-0267,HSK3,用,yòng,yòng,Untuk menggunakan (Kangxi Radikal 101),menggunakan; memakai,curated_high_confidence
+hsk3-0269,HSK3,有名,yǒumíng,yǒumíng,terkenal; terkenal,terkenal,normalization
+hsk3-0270,HSK3,又,yòu,yòu,(sekali lagi; juga; keduanya (kangxi radikal 29),lagi; juga; dan… sekaligus,curated_high_confidence
+hsk3-0277,HSK3,张,zhāng,zhāng,(MW untuk benda pipih); untuk menyebar; (Nama keluarga umum),(kata bantu bilangan untuk benda pipih); untuk menyebar; (Nama keluarga umum),normalization
+hsk3-0278,HSK3,长,"cháng, zhǎng","cháng, zhǎng",panjang; Panjang | tumbuh; Kepala (Kangxi Radikal 168),panjang; tumbuh; menjadi dewasa; kepala/pemimpin,curated_high_confidence
+hsk3-0279,HSK3,着急,zháojí,zháojí,khawatir; merasa cemas.,khawatir; merasa cemas,normalization
+hsk3-0283,HSK3,只,"zhī, zhǐ","zhī, zhǐ",tetapi; hanya; hanya; HANYA | (MW untuk burung dan hewan tertentu),hanya; cuma; kata bantu bilangan untuk burung atau hewan tertentu,curated_high_confidence
+hsk3-0286,HSK3,中间,zhōngjiān,zhōngjiān,Tengah; Tengah; di antara; antara,Tengah; di antara; antara,normalization
+hsk3-0287,HSK3,中文,Zhōngwén,Zhōngwén,Bahasa Cina),bahasa Mandarin; bahasa Tionghoa,curated_high_confidence
+hsk3-0288,HSK3,终于,zhōngyú,zhōngyú,akhirnya; pada akhirnya; akhirnya,akhirnya; pada akhirnya,normalization
+hsk3-0290,HSK3,重要,zhòngyào,zhòngyào,penting; penting; besar,penting; besar,normalization
+hsk3-0295,HSK3,自行车,zìxíngchē,zìxíngchē,sepeda; sepeda,sepeda,normalization
+hsk3-0298,HSK3,最后,zuìhòu,zuìhòu,terakhir; terakhir; akhirnya,terakhir; akhirnya,normalization
+hsk4-0001,HSK4,爱情,àiqíng,àiqíng,(Cinta romantis,cinta romantis; kasih antara pasangan,curated_high_confidence
+hsk4-0003,HSK4,安全,ānquán,ānquán,aman; keamanan; aman; keamanan,aman; keamanan,normalization
+hsk4-0008,HSK4,包子,bāozi,bāozi,Stuffed Bun Steamed.,Stuffed Bun Steamed,normalization
+hsk4-0016,HSK4,笨,bèn,bèn,bodoh; konyol; konyol; bodoh; kikuk,bodoh; konyol; kikuk,normalization
+hsk4-0019,HSK4,遍,biàn,biàn,sebuah waktu; di mana pun; berbelok; (MW untuk waktu atau putaran),sebuah waktu; di mana pun; berbelok; (kata bantu bilangan untuk waktu atau putaran),normalization
+hsk4-0020,HSK4,标准,biāozhǔn,biāozhǔn,(standar) standar; norma; kriteria.,(standar) standar; norma; kriteria,normalization
+hsk4-0022,HSK4,表示,biǎoshì,biǎoshì,cepat; menunjukkan; menunjukkan,cepat; menunjukkan,normalization
+hsk4-0024,HSK4,表扬,biǎoyáng,biǎoyáng,memuji; memuji,memuji,normalization
+hsk4-0027,HSK4,博士,bóshì,bóshì,dokter; Phd.,dokter; Phd,normalization
+hsk4-0030,HSK4,不过,búguò,búguò,hanya; hanya; tetapi; Namun,hanya; tetapi; Namun,normalization
+hsk4-0031,HSK4,不仅,bùjǐn,bùjǐn,tidak hanya; tidak hanya,tidak hanya,normalization
+hsk4-0032,HSK4,部分,bùfen,bùfen,bagian; Bagikan; bagian,bagian; Bagikan,normalization
+hsk4-0043,HSK4,场,chǎng,chǎng,"halaman; tempat; bidang; (MW untuk game, pertunjukan, dll.)","halaman; tempat; bidang; (kata bantu bilangan untuk game, pertunjukan, dll.)",normalization
+hsk4-0044,HSK4,超过,chāoguò,chāoguò,melampaui; melampaui; melampaui,melampaui,normalization
+hsk4-0050,HSK4,重新,chóngxīn,chóngxīn,lagi; lagi; sekali lagi,lagi; sekali lagi,normalization
+hsk4-0055,HSK4,出现,chūxiàn,chūxiàn,muncul; timbul; muncul,muncul; timbul,normalization
+hsk4-0060,HSK4,从来,cónglái,cónglái,selalu; selalu,selalu,normalization
+hsk4-0063,HSK4,错误,cuòwù,cuòwù,kesalahan; kesalahan; salah,kesalahan; salah,normalization
+hsk4-0068,HSK4,打招呼,dǎzhāohu,dǎzhāohu,memberitahukan; menyapa; memberitahukan,memberitahukan; menyapa,normalization
+hsk4-0074,HSK4,大夫,dàifu,dàifu,dokter; dokter,dokter,normalization
+hsk4-0078,HSK4,刀,dāo,dāo,pisau; Blade (Kangxi Radikal 18),pisau; bilah,curated_high_confidence
+hsk4-0082,HSK4,倒,"dǎo, dào","dǎo, dào",untuk runtuh; terjatuh; gagal; untuk bertukar | untuk menuangkan; bertentangan dengan harapan,jatuh; roboh; gagal; menuangkan; justru/sebaliknya (tergantung pelafalan),curated_high_confidence
+hsk4-0083,HSK4,道歉,dàoqiàn,dàoqiàn,meminta maaf; membuat permintaan maaf.,meminta maaf; membuat permintaan maaf,normalization
+hsk4-0084,HSK4,得意,déyì,déyì,bangga pada diri sendiri; puas.,bangga pada diri sendiri; puas,normalization
+hsk4-0086,HSK4,登机牌,dēngjīpái,dēngjīpái,Boarding Pass.,Boarding Pass,normalization
+hsk4-0087,HSK4,等,děng,děng,menunggu; pangkat; setara; dll.,menunggu; pangkat; setara; dll,normalization
+hsk4-0090,HSK4,地点,dìdiǎn,dìdiǎn,tempat; lokasi; Lokasi,tempat; lokasi,normalization
+hsk4-0095,HSK4,丢,diū,diū,kehilangan sesuatu); melemparkan; menyisihkan,kehilangan; menjatuhkan; membuang,curated_high_confidence
+hsk4-0098,HSK4,肚子,dùzi,dùzi,perut; perut; perut,perut,normalization
+hsk4-0099,HSK4,短信,duǎnxìn,duǎnxìn,pesan teks; SMS,pesan singkat; SMS,curated_high_confidence
+hsk4-0102,HSK4,对于,duìyú,duìyú,tentang; sejauh sth. khawatir; berkaitan dengan; untuk,mengenai; tentang; bagi; sehubungan dengan,curated_high_confidence
+hsk4-0104,HSK4,而,ér,ér,dan; tetapi; belum; Sementara (Kangxi Radikal 126),dan; tetapi; sedangkan; sementara,curated_high_confidence
+hsk4-0105,HSK4,发生,fāshēng,fāshēng,terjadi; terjadi; terjadi,terjadi,normalization
+hsk4-0107,HSK4,法律,fǎlǜ,fǎlǜ,hukum; Statuta.,hukum; Statuta,normalization
+hsk4-0111,HSK4,方法,fāngfǎ,fāngfǎ,metode; cara; cara,metode; cara,normalization
+hsk4-0118,HSK4,份,fèn,fèn,"bagian; bagian; (MW untuk dokumen, kertas, pekerjaan, dll.)","bagian; (kata bantu bilangan untuk dokumen, kertas, pekerjaan, dll.)",normalization
+hsk4-0136,HSK4,干,gān,gān,menjadi perhatian; tameng; kering; Bersihkan (Kangxi Radikal 51),kering; bersih; melakukan (pada 干 gàn dalam konteks tertentu),curated_high_confidence
+hsk4-0140,HSK4,各,gè,gè,setiap; setiap,setiap,normalization
+hsk4-0155,HSK4,光,guāng,guāng,lampu; sinar; cerah; hanya; hanya; terpakai,lampu; sinar; cerah; hanya; terpakai,normalization
+hsk4-0158,HSK4,逛,guàng,guàng,untuk berjalan-jalan; untuk mengunjungi; go window shopping.,untuk berjalan-jalan; untuk mengunjungi; go window shopping,normalization
+hsk4-0167,HSK4,汗,hàn,hàn,keringat; keringat; Khan.,keringat; Khan,normalization
+hsk4-0169,HSK4,好处,hǎochu,hǎochu,keuntungan; keuntungan,keuntungan,normalization
+hsk4-0173,HSK4,合适,héshì,héshì,sesuai; layak; sesuai,sesuai; layak,normalization
+hsk4-0180,HSK4,怀疑,huáiyí,huáiyí,ragu; untuk mencurigai; skeptis.,ragu; untuk mencurigai; skeptis,normalization
+hsk4-0184,HSK4,火,huǒ,huǒ,Api (Kangxi Radikal 86),api; marah/populer (menurut konteks),curated_high_confidence
+hsk4-0186,HSK4,积极,jījí,jījí,aktif; positif; energik.,aktif; positif; energik,normalization
+hsk4-0196,HSK4,继续,jìxù,jìxù,untuk melanjutkan; untuk melanjutkan; untuk melanjutkan,untuk melanjutkan,normalization
+hsk4-0199,HSK4,加油站,jiāyóuzhàn,jiāyóuzhàn,POM bensin,SPBU; pom bensin,curated_high_confidence
+hsk4-0201,HSK4,假,"jiǎ, jià","jiǎ, jià",palsu; jika; Pinjam | liburan; hari libur,palsu; andaikan; libur/cuti (tergantung pelafalan),curated_high_confidence
+hsk4-0206,HSK4,建议,jiànyì,jiànyì,Melamar; menyarankan; menyarankan,Melamar; menyarankan,normalization
+hsk4-0221,HSK4,节,jié,jié,bagian; bagian; festival; integritas moral; menyimpan; (MW untuk periode kelas),bagian; festival; integritas moral; menyimpan; (kata bantu bilangan untuk periode kelas),normalization
+hsk4-0223,HSK4,结果,jiéguǒ,jiéguǒ,hasil; hasil; akhirnya,hasil; akhirnya,normalization
+hsk4-0225,HSK4,尽管,jǐnguǎn,jǐnguǎn,meskipun; meskipun; Meskipun | bebas; tanpa ragu-ragu,meskipun; walaupun; silakan saja/tanpa ragu (menurut konteks),curated_high_confidence
+hsk4-0229,HSK4,京剧,jīngjù,jīngjù,Beijing Opera.,Beijing Opera,normalization
+hsk4-0234,HSK4,景色,jǐngsè,jǐngsè,pemandangan; lanskap; pemandangan; melihat,pemandangan; lanskap; melihat,normalization
+hsk4-0240,HSK4,举,jǔ,jǔ,mengangkat; mengangkat; mengutip,mengangkat; mengutip,normalization
+hsk4-0243,HSK4,拒绝,jùjué,jùjué,untuk menolak; untuk menolak; menolak,untuk menolak; menolak,normalization
+hsk4-0252,HSK4,棵,kē,kē,(MW untuk tanaman),(kata bantu bilangan untuk tanaman),normalization
+hsk4-0254,HSK4,可怜,kělián,kělián,menyedihkan; miskin; menyedihkan,menyedihkan; miskin,normalization
+hsk4-0257,HSK4,客厅,kètīng,kètīng,ruang tamu; ruang tamu,ruang tamu,normalization
+hsk4-0259,HSK4,空,"kōng, kòng","kōng, kòng",kosong; Langit | biarkan kosong; santai,kosong; langit; waktu luang (tergantung pelafalan),curated_high_confidence
+hsk4-0261,HSK4,恐怕,kǒngpà,kǒngpà,takut; takut; Aku takut ...,takut; Aku takut,normalization
+hsk4-0268,HSK4,辣,là,là,pedas),pedas,curated_high_confidence
+hsk4-0278,HSK4,礼貌,lǐmào,lǐmào,kesopanan; kesopanan; tata krama,kesopanan; tata krama,normalization
+hsk4-0280,HSK4,理解,lǐjiě,lǐjiě,memahami; memahami,memahami,normalization
+hsk4-0297,HSK4,麻烦,máfan,máfan,masalah (seseorang); meresahkan; Bothersome.,masalah (seseorang); meresahkan; Bothersome,normalization
+hsk4-0298,HSK4,马虎,mǎhu,mǎhu,ceroboh; ceroboh; kasual,ceroboh; kasual,normalization
+hsk4-0299,HSK4,满,mǎn,mǎn,penuh; singkatan untuk Manchuria.,penuh; singkatan untuk Manchuria,normalization
+hsk4-0300,HSK4,毛,máo,máo,rambut; bulu; bulu; Dime (Kangxi Radikal 82),"rambut; bulu; mao (0,1 yuan)",curated_high_confidence
+hsk4-0306,HSK4,免费,miǎn fèi,miǎn fèi,gratis); Tidak ada biaya,gratis; tanpa biaya,curated_high_confidence
+hsk4-0310,HSK4,目的,mùdì,mùdì,tujuan; tujuan; sasaran,tujuan; sasaran,normalization
+hsk4-0312,HSK4,难道,nándào,nándào,Mungkinkah itu ... ?; Jangan bilang ...,Mungkinkah itu ... ?; Jangan bilang,normalization
+hsk4-0314,HSK4,内,nèi,nèi,di dalam; batin; intern; di dalam,di dalam; batin; intern,normalization
+hsk4-0316,HSK4,能力,nénglì,nénglì,kemampuan; mampu; kemampuan,kemampuan; mampu,normalization
+hsk4-0320,HSK4,偶尔,ǒu'ěr,ǒu'ěr,kadang-kadang; sesekali; kadang-kadang,kadang-kadang; sesekali,normalization
+hsk4-0321,HSK4,排队,pái duì,pái duì,antre; antre,antre,normalization
+hsk4-0324,HSK4,陪,péi,péi,menemani; menemani,menemani,normalization
+hsk4-0328,HSK4,篇,piān,piān,lembaran; (MW untuk artikel); tulisan,lembaran; (kata bantu bilangan untuk artikel); tulisan,normalization
+hsk4-0329,HSK4,骗,piàn,piàn,untuk menipu; untuk menipu; menipu,untuk menipu; menipu,normalization
+hsk4-0331,HSK4,平时,píngshí,píngshí,biasanya; dalam waktu normal; dalam damai.,biasanya; dalam waktu normal; dalam damai,normalization
+hsk4-0332,HSK4,破,pò,pò,rusak; rusak; untuk berpisah,rusak; untuk berpisah,normalization
+hsk4-0334,HSK4,普遍,pǔbiàn,pǔbiàn,umum; universal; umum; tersebar luas,umum; universal; tersebar luas,normalization
+hsk4-0344,HSK4,亲戚,qīnqi,qīnqi,Relatif (Hubungan Keluarga I.E.),Relatif (Hubungan Keluarga yaitu),normalization
+hsk4-0345,HSK4,轻,qīng,qīng,lampu; mudah; lembut; lembut,lampu; mudah; lembut,normalization
+hsk4-0347,HSK4,情况,qíngkuàng,qíngkuàng,keadaan; keadaan; situasi,keadaan; situasi,normalization
+hsk4-0353,HSK4,缺少,quēshǎo,quēshǎo,kurang; kekurangan; kurang dalam.,kurang; kekurangan; kurang dalam,normalization
+hsk4-0359,HSK4,任务,rènwu,rènwu,sebuah misi; sebuah tugas; sebuah tugas,sebuah misi; sebuah tugas,normalization
+hsk4-0370,HSK4,勺子,sháozi,sháozi,sendok; sendok; sendok,sendok,normalization
+hsk4-0387,HSK4,使用,shǐyòng,shǐyòng,menggunakan; mempekerjakan; berlaku; mengelola; memanipulasi.,menggunakan; mempekerjakan; berlaku; mengelola; memanipulasi,normalization
+hsk4-0392,HSK4,收,shōu,shōu,menerima; menerima; mengumpulkan; untuk memanen,menerima; mengumpulkan; untuk memanen,normalization
+hsk4-0395,HSK4,首都,shǒudū,shǒudū,ibu Kota),ibu kota,curated_high_confidence
+hsk4-0396,HSK4,首先,shǒuxiān,shǒuxiān,Pertama); di tempat pertama; pertama,pertama-tama; pertama,curated_high_confidence
+hsk4-0403,HSK4,数字,shùzì,shùzì,nomor; angka; angka; angka,nomor; angka,normalization
+hsk4-0408,HSK4,说明,shuōmíng,shuōmíng,menjelaskan; penjelasan; menjelaskan; memperlihatkan,menjelaskan; penjelasan; memperlihatkan,normalization
+hsk4-0411,HSK4,速度,sùdù,sùdù,kecepatan; kecepatan; kecepatan,kecepatan,normalization
+hsk4-0413,HSK4,酸,suān,suān,kecut; sakit; sakit,kecut; sakit,normalization
+hsk4-0418,HSK4,台,tái,tái,peron; Taiwan (abbr); meja; panggung; topan; (MW untuk mesin); (Klasik) Anda (dalam surat),"panggung; platform; meja; unit/mesin; Taiwan (singkatan, menurut konteks)",curated_high_confidence
+hsk4-0424,HSK4,糖,táng,táng,Gula; Permen; permen,Gula; Permen,normalization
+hsk4-0426,HSK4,趟,"tàng, tāng","tàng, tāng",(MW untuk perjalanan waktu) | untuk Wade.,kali/perjalanan; mengarungi air (tergantung pelafalan),curated_high_confidence
+hsk4-0431,HSK4,提供,tígōng,tígōng,untuk memasok; menyediakan; menyediakan,untuk memasok; menyediakan,normalization
+hsk4-0436,HSK4,停,tíng,tíng,untuk berhenti; untuk berhenti; untuk parkir (mobil),untuk berhenti; untuk parkir (mobil),normalization
+hsk4-0438,HSK4,通过,tōngguò,tōngguò,melalui; melalui (metode); melewati; melalui,melalui; melalui (metode); melewati,normalization
+hsk4-0443,HSK4,推迟,tuīchí,tuīchí,menunda; menunda,menunda,normalization
+hsk4-0445,HSK4,袜子,wàzi,wàzi,kaus kaki; stocking.,kaus kaki; stocking,normalization
+hsk4-0449,HSK4,往往,wǎngwǎng,wǎngwǎng,sering; sering; lebih sering daripada tidak,sering; lebih sering daripada tidak,normalization
+hsk4-0450,HSK4,危险,wēixiǎn,wēixiǎn,bahaya; berbahaya; berbahaya,bahaya; berbahaya,normalization
+hsk4-0452,HSK4,味道,wèidao,wèidao,rasa; rasa,rasa,normalization
+hsk4-0456,HSK4,无,wú,wú,belum pernah; tanpa; Tidak (Kangxi Radikal 71),tidak ada; tanpa; tidak,curated_high_confidence
+hsk4-0458,HSK4,无论,wúlùn,wúlùn,apa pun yang terjadi; terlepas dari apa pun...,apa pun yang terjadi; terlepas dari apa pun,normalization
+hsk4-0462,HSK4,咸,xián,xián,asin; asin; semua,asin; semua,normalization
+hsk4-0466,HSK4,相同,xiāngtóng,xiāngtóng,identik; sama; sama,identik; sama,normalization
+hsk4-0467,HSK4,香,xiāng,xiāng,harum; gurih (kangxi radikal 186),harum; wangi; lezat/gurih,curated_high_confidence
+hsk4-0472,HSK4,小吃,xiǎochī,xiǎochī,camilan; Refreshment.,camilan; Refreshment,normalization
+hsk4-0473,HSK4,小伙子,xiǎohuǒzi,xiǎohuǒzi,pemuda; anak; pemuda,pemuda; anak,normalization
+hsk4-0478,HSK4,辛苦,xīnkǔ,xīnkǔ,keras; melelahkan; melelahkan; melelahkan,keras; melelahkan,normalization
+hsk4-0481,HSK4,信心,xìnxīn,xìnxīn,kepercayaan diri; Iman (dalam SB. atau sth.),kepercayaan diri; keyakinan,curated_high_confidence
+hsk4-0486,HSK4,性别,xìngbié,xìngbié,jenis kelamin; seks; perbedaan seksual.,jenis kelamin; seks; perbedaan seksual,normalization
+hsk4-0489,HSK4,许多,xǔduō,xǔduō,banyak; banyak; banyak,banyak,normalization
+hsk4-0495,HSK4,严格,yángé,yángé,ketat; ketat; ketat,ketat,normalization
+hsk4-0499,HSK4,眼镜,yǎnjìng,yǎnjìng,kacamata; kacamata,kacamata,normalization
+hsk4-0508,HSK4,也许,yěxǔ,yěxǔ,mungkin; mungkin; mungkin,mungkin,normalization
+hsk4-0510,HSK4,页,yè,yè,halaman; daun (kangxi radikal 181),halaman; lembar,curated_high_confidence
+hsk4-0512,HSK4,以,yǐ,yǐ,menggunakan; berdasarkan; untuk; untuk; oleh,menggunakan; berdasarkan; untuk; oleh,normalization
+hsk4-0522,HSK4,勇敢,yǒnggǎn,yǒnggǎn,berani; berani,berani,normalization
+hsk4-0526,HSK4,尤其,yóuqí,yóuqí,khususnya; khususnya,khususnya,normalization
+hsk4-0528,HSK4,由于,yóuyú,yóuyú,karena; karena; sebagai hasil dari; terimakasih untuk,karena; sebagai hasil dari; terimakasih untuk,normalization
+hsk4-0531,HSK4,友谊,yǒuyì,yǒuyì,persahabatan; persahabatan,persahabatan,normalization
+hsk4-0535,HSK4,与,yǔ,yǔ,(formal) dan; memberi; bersama dengan; ikut; partikel terakhir mengekspresikan keraguan atau kejutan,"dan; dengan; bersama; ikut serta (ragam formal, menurut konteks)",curated_high_confidence
+hsk4-0545,HSK4,云,yún,yún,awan; Provinsi Yunnan | mengatakan; berbicara,awan; berkata (gaya klasik); Yunnan (singkatan),curated_high_confidence
+hsk4-0548,HSK4,咱们,zánmen,zánmen,kami (termasuk pendengar); kita; kita,kami (termasuk pendengar); kita,normalization
+hsk4-0549,HSK4,暂时,zànshí,zànshí,sementara; sementara; untuk saat ini,sementara; untuk saat ini,normalization
+hsk4-0550,HSK4,脏,zāng,zāng,kotor; kotor,kotor,normalization
+hsk4-0559,HSK4,正好,zhènghǎo,zhènghǎo,tepat waktu); tepat; cukup; terjadi; kebetulan,tepat; pas; kebetulan; tepat pada waktunya,curated_high_confidence
+hsk4-0561,HSK4,正式,zhèngshì,zhèngshì,resmi; resmi,resmi,normalization
+hsk4-0564,HSK4,支持,zhīchí,zhīchí,mempertahankan; tahan; | mendukung; Stand by (mis. Dukungan Internasional),mendukung; menopang; bertahan,curated_high_confidence
+hsk4-0572,HSK4,指,zhǐ,zhǐ,"jari; to point (at, to, out); mengacu pada",jari; menunjuk; merujuk pada,curated_high_confidence
+hsk4-0578,HSK4,周围,zhōuwéi,zhōuwéi,lingkungan; sekitar; lingkungan,lingkungan; sekitar,normalization
+hsk4-0581,HSK4,著名,zhùmíng,zhùmíng,terkenal; terkenal; perayaan,terkenal; perayaan,normalization
+hsk4-0582,HSK4,专门,zhuānmén,zhuānmén,KHUSUS,berbalik; mengubah; meneruskan; berputar (tergantung pelafalan),curated_high_confidence
+hsk4-0584,HSK4,转,"zhuǎn, zhuàn","zhuǎn, zhuàn",berbalik; Untuk mengganti; Lanjutkan | berputar; memutar,berbalik; berubah; meneruskan; berputar/berotasi (tergantung pelafalan),curated_high_confidence
+hsk4-0586,HSK4,准确,zhǔnquè,zhǔnquè,tepat; tepat,tepat,normalization
+hsk4-0587,HSK4,准时,zhǔnshí,zhǔnshí,tepat waktu; tepat waktu,tepat waktu,normalization
+hsk4-0589,HSK4,自然,zìrán,zìrán,alam; alam,alam,normalization
+hsk4-0593,HSK4,最好,zuìhǎo,zuìhǎo,terbaik; lebih baik ...; Akan lebih baik,terbaik; lebih baik; Akan lebih baik,normalization
+hsk4-0594,HSK4,尊重,zūnzhòng,zūnzhòng,menghargai; untuk menghormati; untuk menilai; untuk menghormati,menghargai; untuk menghormati; untuk menilai,normalization
+hsk4-0595,HSK4,左右,zuǒyòu,zuǒyòu,tentang; perkiraan; sekitar | kiri dan kanan,sekitar; kira-kira; kiri dan kanan; memengaruhi/mengendalikan,curated_high_confidence
+hsk4-0599,HSK4,座,zuò,zuò,"(MW untuk pegunungan, jembatan, bangunan tinggi, dll.); | kursi; basis; berdiri; konstelasi","kata bantu bilangan untuk bangunan, gunung, jembatan; tempat duduk; alas",curated_high_confidence
+hsk5-0002,HSK5,唉,ài,ài,(seru yang menunjukkan pengunduran diri); Baiklah; Oh; mm.,(seru yang menunjukkan pengunduran diri); Baiklah; Oh; mm,normalization
+hsk5-0007,HSK5,安装,ānzhuāng,ānzhuāng,Install; tegak; memperbaiki; untuk mount.,Install; tegak; memperbaiki; untuk mount,normalization
+hsk5-0008,HSK5,岸,àn,àn,bank; pantai; pantai; pesisir,bank; pantai; pesisir,normalization
+hsk5-0012,HSK5,摆,bǎi,bǎi,untuk memakai); mengatur; untuk bergoyang; bandul,meletakkan; menata; memajang; bergoyang; bandul,curated_high_confidence
+hsk5-0018,HSK5,薄,báo,báo,tipis; tipis; lemah (dua pengucapan pertama),tipis; lemah (dua pengucapan pertama),normalization
+hsk5-0020,HSK5,宝贵,bǎoguì,bǎoguì,berharga; berharga; nilai,berharga; nilai,normalization
+hsk5-0022,HSK5,保存,bǎocún,bǎocún,"melestarikan; melestarikan; Untuk menyimpan, untuk menyimpan file di komputer","melestarikan; Untuk menyimpan, untuk menyimpan file di komputer",normalization
+hsk5-0033,HSK5,被子,bèizi,bèizi,selimut; selimut,selimut,normalization
+hsk5-0035,HSK5,本领,běnlǐng,běnlǐng,keahlian; kemampuan; kemampuan,keahlian; kemampuan,normalization
+hsk5-0036,HSK5,本质,běnzhì,běnzhì,esensi; alam; karakter bawaan.,esensi; alam; karakter bawaan,normalization
+hsk5-0038,HSK5,彼此,bǐcǐ,bǐcǐ,satu sama lain; satu sama lain,satu sama lain,normalization
+hsk5-0040,HSK5,必要,bìyào,bìyào,diperlukan; penting; tak terbuntahan.,diperlukan; penting; tak terbuntahan,normalization
+hsk5-0042,HSK5,避免,bìmiǎn,bìmiǎn,menghindari; mencegah; mencegah,menghindari; mencegah,normalization
+hsk5-0045,HSK5,便,"biàn, pián","biàn, pián",polos; nyaman; pengeluaran; Setara formal dengan 就 | murah,mudah; nyaman; lalu/maka (gaya tulis); murah (dibaca pián),curated_high_confidence
+hsk5-0047,HSK5,标点,biāodiǎn,biāodiǎn,tanda baca; tanda baca; membubuhkan tanda baca,tanda baca; membubuhkan tanda baca,normalization
+hsk5-0048,HSK5,标志,biāozhì,biāozhì,tanda; tanda; sinyal; simbol,tanda; sinyal; simbol,normalization
+hsk5-0052,HSK5,表情,biǎoqíng,biǎoqíng,(raut wajah; mengungkapkan perasaan,ekspresi wajah; menunjukkan perasaan,curated_high_confidence
+hsk5-0060,HSK5,补充,bǔchōng,bǔchōng,mengisi kembali; untuk melengkapi; untuk melengkapi,mengisi kembali; untuk melengkapi,normalization
+hsk5-0062,HSK5,不得了,bùdéliǎo,bùdéliǎo,sangat; sangat; sangat; Tuhanku! (ekspresi kejutan),sangat; Tuhanku! (ekspresi kejutan),normalization
+hsk5-0079,HSK5,参与,cānyù,cānyù,berpartisipasi (dalam sth.); melekat pada,berpartisipasi; ikut serta,curated_high_confidence
+hsk5-0097,HSK5,潮湿,cháoshī,cháoshī,lembap; lembap; lembab,lembap; lembab,normalization
+hsk5-0117,HSK5,诚恳,chéngkěn,chéngkěn,jujur; jujur,jujur,normalization
+hsk5-0124,HSK5,池塘,chítáng,chítáng,kolam; kolam,kolam,normalization
+hsk5-0138,HSK5,臭,chòu,chòu,bau; bau,bau,normalization
+hsk5-0141,HSK5,出色,chūsè,chūsè,luar biasa; luar biasa; bagus sekali,luar biasa; bagus sekali,normalization
+hsk5-0155,HSK5,吹,chuī,chuī,untuk meledak; untuk meledak; untuk puff.,untuk meledak; untuk puff,normalization
+hsk5-0178,HSK5,打听,dǎting,dǎting,bertanya tentang; Tanyakan tentang.,bertanya tentang; Tanyakan tentang,normalization
+hsk5-0186,HSK5,贷款,dài kuǎn,dài kuǎn,(pinjaman bank; Berikan pinjaman,pinjaman; kredit; memberikan pinjaman,curated_high_confidence
+hsk5-0187,HSK5,待遇,dàiyù,dàiyù,perlakuan; membayar; gaji; gaji,perlakuan; membayar; gaji,normalization
+hsk5-0190,HSK5,单调,dāndiào,dāndiào,membosankan; membosankan,membosankan,normalization
+hsk5-0207,HSK5,登记,dēngjì,dēngjì,mendaftar (nama seseorang); mendaftar; mendaftar,mendaftar (nama seseorang); mendaftar,normalization
+hsk5-0208,HSK5,等待,děngdài,děngdài,menunggu untuk); mengharapkan,menunggu; menantikan,curated_high_confidence
+hsk5-0210,HSK5,滴,dī,dī,untuk menetes; menjatuhkan; (MW untuk tetes cairan),untuk menetes; menjatuhkan; (kata bantu bilangan untuk tetes cairan),normalization
+hsk5-0216,HSK5,地毯,dìtǎn,dìtǎn,karpet; karpet,karpet,normalization
+hsk5-0224,HSK5,顶,dǐng,dǐng,"atas; atap; melanjutkan kepalanya; menopang; ke pantat; (MW untuk Headwear, I.E. Topi)","atas; atap; melanjutkan kepalanya; menopang; ke pantat; (kata bantu bilangan untuk Headwear, yaitu Topi)",normalization
+hsk5-0228,HSK5,豆腐,dòufu,dòufu,Tahu; tahu,Tahu,normalization
+hsk5-0234,HSK5,堆,duī,duī,tumpukan; tumpukan; tumpukan; kerumunan,tumpukan; kerumunan,normalization
+hsk5-0242,HSK5,蹲,dūn,dūn,untuk berjongkok; untuk squat.,untuk berjongkok; untuk squat,normalization
+hsk5-0243,HSK5,顿,dùn,dùn,berhenti sebentar; mengatur; kaki cap; tiba-tiba; (MW untuk makan),berhenti sebentar; mengatur; kaki cap; tiba-tiba; (kata bantu bilangan untuk makan),normalization
+hsk5-0246,HSK5,朵,duǒ,duǒ,(MW untuk bunga dan awan),(kata bantu bilangan untuk bunga dan awan),normalization
+hsk5-0251,HSK5,发愁,fā chóu,fā chóu,khawatir tentang sth.,khawatir; merasa cemas,curated_high_confidence
+hsk5-0267,HSK5,范围,fànwéi,fànwéi,cakupan; jarak; batas; cakupan,cakupan; jarak; batas,normalization
+hsk5-0268,HSK5,方,fāng,fāng,kotak; arah; sisi (kangxi radikal 70),persegi; arah; sisi; cara/metode,curated_high_confidence
+hsk5-0273,HSK5,非,fēi,fēi,non-; tidak; bukan; pelanggaran; Sederhananya (Kangxi Radikal 175),bukan; non-; kesalahan/perbuatan salah; harus sekali (pola 非…不可),curated_high_confidence
+hsk5-0287,HSK5,疯狂,fēngkuáng,fēngkuáng,gila; kegilaan; liar; popularitas ekstrem; gila; FRENZIED; tak terkekang,gila; liar; sangat antusias; tak terkendali,curated_high_confidence
+hsk5-0292,HSK5,服装,fúzhuāng,fúzhuāng,pakaian (formal); kostum; gaun,pakaian; busana; kostum,curated_high_confidence
+hsk5-0293,HSK5,幅,fú,fú,"lebar kain; ukuran; (MW untuk gambar, lukisan, tekstil)","lebar kain; ukuran; (kata bantu bilangan untuk gambar, lukisan, tekstil)",normalization
+hsk5-0296,HSK5,复制,fùzhì,fùzhì,duplikat; Reproduksi.,duplikat; Reproduksi,normalization
+hsk5-0315,HSK5,搞,gǎo,gǎo,melakukan; membuat; terlibat dalam.,melakukan; membuat; terlibat dalam,normalization
+hsk5-0322,HSK5,各自,gèzì,gèzì,setiap; masing-masing; masing-masing,setiap; masing-masing,normalization
+hsk5-0323,HSK5,根,gēn,gēn,akar; basis; (MW untuk benda yang panjang dan ramping),akar; basis; (kata bantu bilangan untuk benda yang panjang dan ramping),normalization
+hsk5-0324,HSK5,根本,gēnběn,gēnběn,akar; esensi; mendasar; dasar; (tidak semuanya; secara sederhana,akar; dasar; mendasar; sama sekali (sering dengan negasi),curated_high_confidence
+hsk5-0330,HSK5,公布,gōngbù,gōngbù,membuat publik; mengumumkan; mengumumkan,membuat publik; mengumumkan,normalization
+hsk5-0334,HSK5,公元,gōngyuán,gōngyuán,(tahun) AD atau CE; Era Kristen; era umum.,(tahun) AD atau CE; Era Kristen; era umum,normalization
+hsk5-0345,HSK5,股票,gǔpiào,gǔpiào,saham; pasar saham),saham; surat saham,curated_high_confidence
+hsk5-0347,HSK5,鼓舞,gǔwǔ,gǔwǔ,mengilhami; Hearting.,mengilhami; Hearting,normalization
+hsk5-0358,HSK5,官,guān,guān,seorang pejabat; organ; Pemerintah.,seorang pejabat; organ; Pemerintah,normalization
+hsk5-0363,HSK5,光明,guāngmíng,guāngmíng,masa depan yang cerah); menjanjikan; menerangi,terang; cerah; menjanjikan; kejujuran/keadilan,curated_high_confidence
+hsk5-0365,HSK5,广场,guǎngchǎng,guǎngchǎng,alun-alun umum; Plaza.,alun-alun umum; Plaza,normalization
+hsk5-0366,HSK5,广大,guǎngdà,guǎngdà,luas; luas,luas,normalization
+hsk5-0371,HSK5,规模,guīmó,guīmó,skala; cakupan; cakupan,skala; cakupan,normalization
+hsk5-0379,HSK5,果实,guǒshí,guǒshí,buah; keuntungan; HASIL,buah; hasil; pencapaian,curated_high_confidence
+hsk5-0381,HSK5,过敏,guòmǐn,guòmǐn,alergi; alergi,alergi,normalization
+hsk5-0384,HSK5,海关,hǎiguān,hǎiguān,Bea Cukai (I.E. Inspeksi Perbatasan),Bea Cukai (yaitu Inspeksi Perbatasan),normalization
+hsk5-0391,HSK5,合法,héfǎ,héfǎ,sah; sah; hukum,sah; hukum,normalization
+hsk5-0394,HSK5,合影,héyǐng,héyǐng,foto bersama; foto bersama,foto bersama,normalization
+hsk5-0395,HSK5,合作,hézuò,hézuò,bekerja sama; berkolaborasi; bekerja sama,bekerja sama; berkolaborasi,normalization
+hsk5-0397,HSK5,何况,hékuàng,hékuàng,apalagi; apalagi,apalagi,normalization
+hsk5-0399,HSK5,核心,héxīn,héxīn,inti; inti,inti,normalization
+hsk5-0405,HSK5,忽然,hūrán,hūrán,tiba-tiba; tiba-tiba,tiba-tiba,normalization
+hsk5-0409,HSK5,壶,hú,hú,pot; ketel; kendi; (MW untuk cairan kemasan),pot; ketel; kendi; (kata bantu bilangan untuk cairan kemasan),normalization
+hsk5-0411,HSK5,糊涂,hútu,hútu,bingung; bingung; karut,bingung; karut,normalization
+hsk5-0413,HSK5,划,"huà, huá","huà, huá",membatasi; untuk mengirim; Tetapkan | ke baris; untuk mendayung; untuk menggaruk,membatasi; mengalokasikan; menggores; mendayung (tergantung pelafalan),curated_high_confidence
+hsk5-0415,HSK5,滑,huá,huá,licin; licik; licik,licin; licik,normalization
+hsk5-0431,HSK5,婚姻,hūnyīn,hūnyīn,pernikahan; perkawinan; pernikahan,pernikahan; perkawinan,normalization
+hsk5-0435,HSK5,或许,huòxǔ,huòxǔ,mungkin; mungkin,mungkin,normalization
+hsk5-0441,HSK5,极其,jíqí,jíqí,sangat; sangat,sangat,normalization
+hsk5-0447,HSK5,计算,jìsuàn,jìsuàn,untuk menghitung; menghitung; menghitung,untuk menghitung; menghitung,normalization
+hsk5-0454,HSK5,寂寞,jìmò,jìmò,kesepian; kesepian,kesepian,normalization
+hsk5-0457,HSK5,家务,jiāwù,jiāwù,pekerjaan rumah tangga; pekerjaan rumah tangga; tugas rumah,pekerjaan rumah tangga; tugas rumah,normalization
+hsk5-0458,HSK5,家乡,jiāxiāng,jiāxiāng,Hometown.,Hometown,normalization
+hsk5-0463,HSK5,假装,jiǎzhuāng,jiǎzhuāng,berpura-pura menjadi; Feign.,berpura-pura menjadi; Feign,normalization
+hsk5-0471,HSK5,艰苦,jiānkǔ,jiānkǔ,sulit; keras; sulit,sulit; keras,normalization
+hsk5-0473,HSK5,捡,jiǎn,jiǎn,untuk mengambil; mengumpulkan; mengumpulkan,untuk mengambil; mengumpulkan,normalization
+hsk5-0478,HSK5,建设,jiànshè,jiànshè,untuk membangun; untuk membangun; konstruksi,untuk membangun; konstruksi,normalization
+hsk5-0482,HSK5,讲究,jiǎngjiu,jiǎngjiu,Khususnya tentang; rewel; menekankan; sangat indah ; studi yang cermat,Khususnya tentang; rewel; menekankan; sangat indah; studi yang cermat,normalization
+hsk5-0485,HSK5,交换,jiāohuàn,jiāohuàn,untuk menukar; menukar; untuk menukar,untuk menukar; menukar,normalization
+hsk5-0491,HSK5,狡猾,jiǎohuá,jiǎohuá,licik; licik; licik,licik,normalization
+hsk5-0494,HSK5,教训,jiàoxun,jiàoxun,pelajaran; Ajari seseorang atau belajar pelajaran; Moral.,pelajaran; Ajari seseorang atau belajar pelajaran; Moral,normalization
+hsk5-0506,HSK5,戒指,jièzhi,jièzhi,(jari manis,cincin,curated_high_confidence
+hsk5-0507,HSK5,届,jiè,jiè,tiba di; Titik; sidang; (MW untuk acara; rapat; dll),tiba di; Titik; sidang; (kata bantu bilangan untuk acara; rapat; dll),normalization
+hsk5-0512,HSK5,紧急,jǐnjí,jǐnjí,mendesak; mendesak,mendesak,normalization
+hsk5-0517,HSK5,近代,jìndài,jìndài,zaman modern; generasi terbaru.,zaman modern; generasi terbaru,normalization
+hsk5-0519,HSK5,经商,jīng shāng,jīng shāng,berdagang; berada dalam bisnis; Do Commerce.,berdagang; berada dalam bisnis; Do Commerce,normalization
+hsk5-0526,HSK5,舅舅,jiùjiu,jiùjiu,saudara ibu; Paman ibu.,saudara ibu; Paman ibu,normalization
+hsk5-0533,HSK5,据说,jùshuō,jùshuō,dikatakan bahwa; kabarnya.,dikatakan bahwa; kabarnya,normalization
+hsk5-0535,HSK5,决赛,juésài,juésài,final (dari kompetisi); Pertandingan terakhir.,final (dari kompetisi); Pertandingan terakhir,normalization
+hsk5-0543,HSK5,开放,kāifàng,kāifàng,"(dari bunga) mekar; buka; untuk berpikiran terbuka; Angkat larangan, batasan, dll.; melepaskan; liberalisasi; Kebijakan Terbuka tahun 1979 China","(dari bunga) mekar; buka; untuk berpikiran terbuka; Angkat larangan, batasan, dll; melepaskan; liberalisasi; Kebijakan Terbuka tahun 1979 China",normalization
+hsk5-0545,HSK5,开水,kāishuǐ,kāishuǐ,air mendidih; air mendidih,air mendidih,normalization
+hsk5-0550,HSK5,颗,kē,kē,"(MW untuk hati dan kecil, bulat seperti biji, biji-bijian, kacang, dll.)","(kata bantu bilangan untuk hati dan kecil, bulat seperti biji, biji-bijian, kacang, dll.)",normalization
+hsk5-0553,HSK5,可怕,kěpà,kěpà,mengerikan; buruk sekali; mengerikan; menakutkan,mengerikan; buruk sekali; menakutkan,normalization
+hsk5-0557,HSK5,客观,kèguān,kèguān,objektif; tidak memihak; tidak memihak,objektif; tidak memihak,normalization
+hsk5-0564,HSK5,夸张,kuāzhāng,kuāzhāng,berlebihan; melebih-lebihkan; dibesar-besarkan; overstated; dibanggakan; Hyperbole.,berlebihan; melebih-lebihkan; dibesar-besarkan; overstated; dibanggakan; Hyperbole,normalization
+hsk5-0578,HSK5,老实,lǎoshi,lǎoshi,jujur; jujur; naif; simpleminded.,jujur; naif; simpleminded,normalization
+hsk5-0589,HSK5,理由,lǐyóu,lǐyóu,alasan; alasan; argumen,alasan; argumen,normalization
+hsk5-0595,HSK5,利益,lìyì,lìyì,keuntungan; Bunga (dalam SB.),kepentingan; manfaat; keuntungan,curated_high_confidence
+hsk5-0598,HSK5,连续,liánxù,liánxù,terus-menerus; berturut-turut; berturut-turut,terus-menerus; berturut-turut,normalization
+hsk5-0604,HSK5,了不起,liǎobuqǐ,liǎobuqǐ,menakjubkan; luar biasa; Bagus; luar biasa,menakjubkan; luar biasa; Bagus,normalization
+hsk5-0613,HSK5,浏览,liúlǎn,liúlǎn,browse; melirik; SKIM MELALUI,menelusuri; melihat sekilas; membaca secara cepat,curated_high_confidence
+hsk5-0616,HSK5,龙,lóng,lóng,Naga (Kangxi Radikal 212),naga,curated_high_confidence
+hsk5-0628,HSK5,馒头,mántou,mántou,Bun / roll kukus,mantou; roti kukus,curated_high_confidence
+hsk5-0635,HSK5,媒体,méitǐ,méitǐ,(media berita; medium,media; media massa,curated_high_confidence
+hsk5-0638,HSK5,魅力,mèilì,mèilì,pesona; mempesona; pesona,pesona; mempesona,normalization
+hsk5-0645,HSK5,面积,miànjī,miànjī,(luas permukaan,luas; area,curated_high_confidence
+hsk5-0648,HSK5,描写,miáoxiě,miáoxiě,untuk menggambarkan; menggambarkan; untuk menggambarkan,untuk menggambarkan; menggambarkan,normalization
+hsk5-0655,HSK5,明星,míngxīng,míngxīng,"(film, dll.) Bintang; selebriti.","(film, dll.) Bintang; selebriti",normalization
+hsk5-0657,HSK5,命运,mìngyùn,mìngyùn,takdir; takdir,takdir,normalization
+hsk5-0661,HSK5,模特,mótè,mótè,(model fesyen,model; model fesyen,curated_high_confidence
+hsk5-0662,HSK5,摩托车,mótuōchē,mótuōchē,sepeda motor; sepeda motor,sepeda motor,normalization
+hsk5-0663,HSK5,陌生,mòshēng,mòshēng,aneh; tidak terbiasa.,aneh; tidak terbiasa,normalization
+hsk5-0665,HSK5,木头,mùtou,mùtou,kayu; catatan; kayu,kayu; catatan,normalization
+hsk5-0674,HSK5,内科,nèikē,nèikē,obat internal.,obat internal,normalization
+hsk5-0683,HSK5,牛仔裤,niúzǎikù,niúzǎikù,jeans; Cowboy Pants.,jeans; Cowboy Pants,normalization
+hsk5-0686,HSK5,农业,nóngyè,nóngyè,pertanian; pertanian,pertanian,normalization
+hsk5-0692,HSK5,派,pài,pài,menugaskan; (MW untuk kelompok politik; sekolah pemikiran; dll.),menugaskan; (kata bantu bilangan untuk kelompok politik; sekolah pemikiran; dll.),normalization
+hsk5-0699,HSK5,盆,pén,pén,baskom; (pot bunga,baskom; pot; wadah,curated_high_confidence
+hsk5-0701,HSK5,批,pī,pī,"mengkritik; untuk berkomentar; Grosir; (MW untuk batch, banyak, dll.)","mengkritik; untuk berkomentar; Grosir; (kata bantu bilangan untuk batch, banyak, dll.)",normalization
+hsk5-0704,HSK5,疲劳,píláo,píláo,kelelahan; lelah; kelelahan; lelah,kelelahan; lelah,normalization
+hsk5-0705,HSK5,匹,pǐ,pǐ,"orang biasa; (MW untuk kuda, baut kain)","orang biasa; (kata bantu bilangan untuk kuda, baut kain)",normalization
+hsk5-0706,HSK5,片,"piàn, piān","piàn, piān",(MW untuk berbagai hal); irisan; Serpihan (Kangxi Radikal 91) | film; foto,lembar; potong; keping; film/foto (tergantung pelafalan),curated_high_confidence
+hsk5-0710,HSK5,频道,píndào,píndào,frekuensi; (saluran televisi,kanal; saluran; frekuensi,curated_high_confidence
+hsk5-0716,HSK5,平衡,pínghéng,pínghéng,keseimbangan; seimbang; keseimbangan,keseimbangan; seimbang,normalization
+hsk5-0717,HSK5,平静,píngjìng,píngjìng,tenang; tenang; tenang; tenang,tenang,normalization
+hsk5-0718,HSK5,平均,píngjūn,píngjūn,rata-rata; untuk berbagi secara merata.,rata-rata; untuk berbagi secara merata,normalization
+hsk5-0720,HSK5,凭,píng,píng,bersandar; bukti; bukti; Tidak masalah (apa / bagaimana / dll.),bersandar; bukti; Tidak masalah (apa / bagaimana / dll.),normalization
+hsk5-0721,HSK5,迫切,pòqiè,pòqiè,mendesak; mendesak,mendesak,normalization
+hsk5-0722,HSK5,破产,pò chǎn,pò chǎn,bangkrut; bangkrut; kebangkrutan,bangkrut; kebangkrutan,normalization
+hsk5-0727,HSK5,奇迹,qíjì,qíjì,keajaiban; ajaib; keajaiban,keajaiban; ajaib,normalization
+hsk5-0728,HSK5,企业,qǐyè,qǐyè,perusahaan; bisnis; perusahaan,perusahaan; bisnis,normalization
+hsk5-0730,HSK5,气氛,qìfēn,qìfēn,suasana; suasana hati; Suasana,suasana; suasana hati,normalization
+hsk5-0731,HSK5,汽油,qìyóu,qìyóu,bensin; gas; bensin,bensin; gas,normalization
+hsk5-0735,HSK5,浅,qiǎn,qiǎn,dangkal; sederhana; dangkal; Cahaya (warna),dangkal; sederhana; Cahaya (warna),normalization
+hsk5-0736,HSK5,欠,qiàn,qiàn,menguap; kurang; Owe (Kangxi Radikal 76),berutang; kurang; menguap,curated_high_confidence
+hsk5-0741,HSK5,抢,"qiǎng, qiāng","qiǎng, qiāng",berkelahi; vie untuk; merebut; Rush | Benjolan melawan,merebut; merampas; berlomba mendapatkan; terburu-buru,curated_high_confidence
+hsk5-0745,HSK5,切,"qiē, qiè","qiē, qiè",untuk memotong; untuk memotong | sesuai dengan; sangat; dgn bernafsu,memotong; mengiris; sangat; sungguh-sungguh (tergantung pelafalan),curated_high_confidence
+hsk5-0747,HSK5,亲切,qīnqiè,qīnqiè,baik; ramah; ramah,baik; ramah,normalization
+hsk5-0749,HSK5,勤奋,qínfèn,qínfèn,kerja keras; rajin; rajin,kerja keras; rajin,normalization
+hsk5-0750,HSK5,青,qīng,qīng,biru; hijau; muda (kangxi radikal 174); Provinsi Qinghai (ABBR.),hijau kebiruan; muda; Qinghai (singkatan),curated_high_confidence
+hsk5-0761,HSK5,趋势,qūshì,qūshì,kecenderungan; kecenderungan,kecenderungan,normalization
+hsk5-0765,HSK5,圈,quān,quān,"lingkaran; cincin; (MW untuk loop, orbit, dll.)","lingkaran; cincin; (kata bantu bilangan untuk loop, orbit, dll.)",normalization
+hsk5-0770,HSK5,缺乏,quēfá,quēfá,kekurangan; kurang; kekurangan,kekurangan; kurang,normalization
+hsk5-0772,HSK5,确认,quèrèn,quèrèn,Konfirmasi; konfirmasi; memeriksa,Konfirmasi; memeriksa,normalization
+hsk5-0773,HSK5,群,qún,qún,"kerumunan; kelompok; (MW untuk kelompok, kawanan domba, atau kawanan)","kerumunan; kelompok; (kata bantu bilangan untuk kelompok, kawanan domba, atau kawanan)",normalization
+hsk5-0775,HSK5,绕,rào,rào,angin; untuk menggugat; pindahlah.,angin; untuk menggugat; pindahlah,normalization
+hsk5-0778,HSK5,热心,rèxīn,rèxīn,antusias; tekun; Warmhearted.,antusias; tekun; Warmhearted,normalization
+hsk5-0780,HSK5,人口,rénkǒu,rénkǒu,populasi; populasi.,populasi,normalization
+hsk5-0782,HSK5,人民币,rénmínbì,rénmínbì,(Mata uang) Renminbi (RMB),renminbi (RMB); mata uang Tiongkok,curated_high_confidence
+hsk5-0797,HSK5,软件,ruǎnjiàn,ruǎnjiàn,(perangkat lunak komputer,perangkat lunak,curated_high_confidence
+hsk5-0798,HSK5,弱,ruò,ruò,lemah; lemah; muda,lemah; muda,normalization
+hsk5-0801,HSK5,色彩,sècǎi,sècǎi,warna; warna; warna,warna,normalization
+hsk5-0811,HSK5,善于,shànyú,shànyú,mahir dalam; unggul di.,mahir dalam; unggul di,normalization
+hsk5-0816,HSK5,上当,shàng dàng,shàng dàng,dibodohi; ditipu; diambil dalam.,dibodohi; ditipu; diambil dalam,normalization
+hsk5-0817,HSK5,蛇,shé,shé,ular; ular,ular,normalization
+hsk5-0835,HSK5,绳子,shéngzi,shéngzi,tali; rangkaian; tali,tali; rangkaian,normalization
+hsk5-0836,HSK5,省略,shěnglüè,shěnglüè,untuk menghilangkan; untuk keluar; singkatan.,untuk menghilangkan; untuk keluar; singkatan,normalization
+hsk5-0837,HSK5,胜利,shènglì,shènglì,kemenangan; kemenangan,kemenangan,normalization
+hsk5-0841,HSK5,诗,shī,shī,puisi; puisi; ayat,puisi; ayat,normalization
+hsk5-0844,HSK5,石头,shítou,shítou,batu; batu,batu,normalization
+hsk5-0848,HSK5,时髦,shímáo,shímáo,modis.,modis,normalization
+hsk5-0850,HSK5,时尚,shíshàng,shíshàng,mode; mode,mode,normalization
+hsk5-0856,HSK5,实用,shíyòng,shíyòng,praktis; pragmatis; Fungsional.,praktis; pragmatis; Fungsional,normalization
+hsk5-0865,HSK5,事先,shìxiān,shìxiān,terlebih dahulu; sebelumnya; sebelumnya,terlebih dahulu; sebelumnya,normalization
+hsk5-0869,HSK5,手工,shǒugōng,shǒugōng,buatan tangan; kerajinan; manual.,buatan tangan; kerajinan; manual,normalization
+hsk5-0871,HSK5,手套,shǒutào,shǒutào,sarung tangan; sarung tangan,sarung tangan,normalization
+hsk5-0874,HSK5,首,shǒu,shǒu,kepala; Ketua; pertama; (MW untuk puisi dan lagu) (kangxi radikal 185),kepala; pertama; kata bantu bilangan untuk puisi/lagu,curated_high_confidence
+hsk5-0879,HSK5,舒适,shūshì,shūshì,nyaman; nyaman; nyaman,nyaman,normalization
+hsk5-0885,HSK5,数,"shù, shǔ","shù, shǔ",Nomor | untuk menghitung; untuk peringkat,angka; jumlah; menghitung; termasuk yang terbaik (tergantung pelafalan),curated_high_confidence
+hsk5-0888,HSK5,摔倒,shuāidǎo,shuāidǎo,jatuh; terpeleset dan jatuh; jatuh; perjalanan,jatuh; terpeleset dan jatuh; perjalanan,normalization
+hsk5-0889,HSK5,甩,shuǎi,shuǎi,untuk melempar; untuk melempar; untuk berayun; membuang,untuk melempar; untuk berayun; membuang,normalization
+hsk5-0892,HSK5,说不定,shuōbudìng,shuōbudìng,tidak bisa mengatakan pasti; mungkin; mungkin,tidak bisa mengatakan pasti; mungkin,normalization
+hsk5-0902,HSK5,宿舍,sùshè,sùshè,asrama; ruang tempat tinggal; asrama,asrama; ruang tempat tinggal,normalization
+hsk5-0909,HSK5,所,suǒ,suǒ,"tempat; apa yang; (MW untuk rumah, bangunan)","tempat; apa yang; (kata bantu bilangan untuk rumah, bangunan)",normalization
+hsk5-0913,HSK5,太太,tàitai,tàitai,istri; wanita yang sudah menikah; Nyonya; Nyonya.,istri; wanita yang sudah menikah; Nyonya,normalization
+hsk5-0922,HSK5,套,tào,tào,menutupi; (MW untuk set hal); dasi bersama,menutupi; (kata bantu bilangan untuk set hal); dasi bersama,normalization
+hsk5-0928,HSK5,提纲,tígāng,tígāng,garis besar; titik kunci.,garis besar; titik kunci,normalization
+hsk5-0933,HSK5,体现,tǐxiàn,tǐxiàn,mewujudkan; menjelmakan; mencerminkan; untuk manifes.,mewujudkan; menjelmakan; mencerminkan; untuk manifes,normalization
+hsk5-0936,HSK5,天真,tiānzhēn,tiānzhēn,naif; polos; naif,naif; polos,normalization
+hsk5-0937,HSK5,调皮,tiáopí,tiáopí,nakal; nakal; tegar,nakal; tegar,normalization
+hsk5-0940,HSK5,通常,tōngcháng,tōngcháng,reguler; biasa; normal; biasa,reguler; biasa; normal,normalization
+hsk5-0942,HSK5,痛苦,tòngkǔ,tòngkǔ,rasa sakit; menderita; rasa sakit,rasa sakit; menderita,normalization
+hsk5-0944,HSK5,偷,tōu,tōu,mencuri; mencuri,mencuri,normalization
+hsk5-0948,HSK5,突出,tūchū,tūchū,menonjol; menonjol; Berikan keunggulan kepada,menonjol; Berikan keunggulan kepada,normalization
+hsk5-0949,HSK5,土地,tǔdì,tǔdì,tanah; wilayah; tanah,tanah; wilayah,normalization
+hsk5-0951,HSK5,吐,"tǔ, tù","tǔ, tù",untuk meludah | memuntahkan; muntah,meludah; memuntahkan/muntah (tergantung pelafalan),curated_high_confidence
+hsk5-0952,HSK5,兔子,tùzi,tùzi,kelinci; kelinci,kelinci,normalization
+hsk5-0953,HSK5,团,tuán,tuán,bulat; bola; kelompok; bersatu; pangsit; (MW untuk hal-hal seperti bola),bulat; bola; kelompok; bersatu; pangsit; (kata bantu bilangan untuk hal-hal seperti bola),normalization
+hsk5-0971,HSK5,危害,wēihài,wēihài,membahayakan; membahayakan; menyakiti,membahayakan; menyakiti,normalization
+hsk5-0984,HSK5,位于,wèiyú,wèiyú,berlokasi di.,berlokasi di,normalization
+hsk5-0989,HSK5,温柔,wēnróu,wēnróu,lembut dan lembut; lembut; lembut,lembut dan lembut; lembut,normalization
+hsk5-0996,HSK5,吻,wěn,wěn,ciuman; bibir.,ciuman; bibir,normalization
+hsk5-0997,HSK5,稳定,wěndìng,wěndìng,stabil; stabil,stabil,normalization
+hsk5-1009,HSK5,雾,wù,wù,kabut; kabut,kabut,normalization
+hsk5-1013,HSK5,系,"xì, jì","xì, jì",menjadi; berhubungan dengan; sistem; kencangkan; departemen; fakultas; Hubungkan | untuk mengikat,sistem; departemen; berhubungan dengan; mengikat (tergantung pelafalan),curated_high_confidence
+hsk5-1024,HSK5,县,xiàn,xiàn,daerah; daerah,daerah,normalization
+hsk5-1025,HSK5,现代,xiàndài,xiàndài,zaman modern; Zaman Modern,zaman modern,normalization
+hsk5-1037,HSK5,想象,xiǎngxiàng,xiǎngxiàng,membayangkan; membayangkan,membayangkan,normalization
+hsk5-1038,HSK5,项,xiàng,xiàng,tengkuk (leher); jumlah uang); MW item.,item; butir; jenis; jumlah; tengkuk/leher,curated_high_confidence
+hsk5-1046,HSK5,消失,xiāoshī,xiāoshī,menghilang; menghilang; larut,menghilang; larut,normalization
+hsk5-1050,HSK5,孝顺,xiàoshùn,xiàoshùn,kesalahan anak.,kesalahan anak,normalization
+hsk5-1053,HSK5,斜,xié,xié,miring; miring,miring,normalization
+hsk5-1055,HSK5,血,xuè,xuè,Darah (Kangxi Radikal 143),darah,curated_high_confidence
+hsk5-1056,HSK5,心理,xīnlǐ,xīnlǐ,psikologi; psikologis; Mental.,psikologi; psikologis; Mental,normalization
+hsk5-1066,HSK5,形式,xíngshì,xíngshì,membentuk; membentuk; situasi,membentuk; situasi,normalization
+hsk5-1069,HSK5,形状,xíngzhuàng,xíngzhuàng,membentuk; angka; membentuk,membentuk; angka,normalization
+hsk5-1074,HSK5,胸,xiōng,xiōng,dada; dada; jantung,dada; jantung,normalization
+hsk5-1076,HSK5,修改,xiūgǎi,xiūgǎi,mengubah; memodifikasi; merevisi; mengubah,mengubah; memodifikasi; merevisi,normalization
+hsk5-1079,HSK5,宣布,xuānbù,xuānbù,mengumumkan; menyatakan; menyatakan,mengumumkan; menyatakan,normalization
+hsk5-1084,HSK5,寻找,xúnzhǎo,xúnzhǎo,mencari; mencari; pencarian,mencari; pencarian,normalization
+hsk5-1085,HSK5,询问,xúnwèn,xúnwèn,Tanyakan tentang.,Tanyakan tentang,normalization
+hsk5-1087,HSK5,迅速,xùnsù,xùnsù,cepat; cepat; cepat,cepat,normalization
+hsk5-1090,HSK5,延长,yáncháng,yáncháng,memperpanjang; memperpanjang; memperpanjang,memperpanjang,normalization
+hsk5-1091,HSK5,严肃,yánsù,yánsù,serius; serius; Earnest.,serius; Earnest,normalization
+hsk5-1099,HSK5,咬,yǎo,yǎo,menggigit; ke nip.,menggigit; ke nip,normalization
+hsk5-1104,HSK5,一辈子,yíbèizi,yíbèizi,(seumur hidup; SEMUA HIDUP,seumur hidup; sepanjang hayat,curated_high_confidence
+hsk5-1105,HSK5,一旦,yídàn,yídàn,dalam kasus (sesuatu terjadi); sekali (sth. telah terjadi ... kalau begitu); Dalam satu hari,begitu; sekali; apabila suatu keadaan terjadi,curated_high_confidence
+hsk5-1114,HSK5,乙,yǐ,yǐ,dua; Twist (Stem Surgawi ke- 2) (Kangxi Radikal 5),"yi, Batang Langit kedua; pihak B/kedua dalam penomoran tradisional",curated_high_confidence
+hsk5-1115,HSK5,以及,yǐjí,yǐjí,sebaik; juga; (formal) dan,serta; dan juga; selain itu,curated_high_confidence
+hsk5-1118,HSK5,义务,yìwù,yìwù,kewajiban; kewajiban; bertugas sukarela,kewajiban; bertugas sukarela,normalization
+hsk5-1120,HSK5,意外,yìwài,yìwài,tidak terduga; kecelakaan; kecelakaan,tidak terduga; kecelakaan,normalization
+hsk5-1132,HSK5,应付,yìngfu,yìngfu,untuk mengatasi; berurusan dengan; menangani; lakukan sth. tanpa putus asa; lakukan sth. setelah mode; puas,menghadapi; menangani; mengatasi; mengerjakan sekadarnya,curated_high_confidence
+hsk5-1134,HSK5,硬,yìng,yìng,keras; kaku; dengan tegas.,keras; kaku; dengan tegas,normalization
+hsk5-1138,HSK5,勇气,yǒngqì,yǒngqì,keberanian; keberanian,keberanian,normalization
+hsk5-1139,HSK5,用功,yòng gōng,yòng gōng,rajin; rajin; kerja keras,rajin; kerja keras,normalization
+hsk5-1142,HSK5,优美,yōuměi,yōuměi,anggun; bagus; anggun,anggun; bagus,normalization
+hsk5-1145,HSK5,犹豫,yóuyù,yóuyù,ragu-ragu; ragu-ragu; bimbang,ragu-ragu; bimbang,normalization
+hsk5-1146,HSK5,油炸,yóuzhá,yóuzhá,Deep Fry.,Deep Fry,normalization
+hsk5-1150,HSK5,娱乐,yúlè,yúlè,menghibur; menghibur; hiburan,menghibur; hiburan,normalization
+hsk5-1153,HSK5,玉米,yùmǐ,yùmǐ,Jagung; jagung,Jagung,normalization
+hsk5-1161,HSK5,圆,yuán,yuán,bulat; bundar; Unit formal mata uang Cina,bulat; bundar; yuan (satuan mata uang formal),curated_high_confidence
+hsk5-1164,HSK5,晕,yūn,yūn,pusing; untuk fain.,pusing; untuk fain,normalization
+hsk5-1168,HSK5,灾害,zāihài,zāihài,bencana; bencana,bencana,normalization
+hsk5-1177,HSK5,责备,zébèi,zébèi,menyalahkan; mengkritik (sb.); menuduh,menyalahkan; menegur; mengkritik,curated_high_confidence
+hsk5-1179,HSK5,窄,zhǎi,zhǎi,sempit; cerewet; Hard-up.,sempit; cerewet; Hard-up,normalization
+hsk5-1186,HSK5,涨,"zhǎng, zhàng","zhǎng, zhàng","untuk naik (harga, sungai); untuk naik | membengkak; untuk mengocok",naik (harga/air); mengembang/membengkak (tergantung pelafalan),curated_high_confidence
+hsk5-1189,HSK5,招待,zhāodài,zhāodài,menerima tamu); menghibur; penerimaan,menerima; menjamu; melayani tamu,curated_high_confidence
+hsk5-1198,HSK5,诊断,zhěnduàn,zhěnduàn,diagnosa; diagnosa,diagnosa,normalization
+hsk5-1206,HSK5,整齐,zhěngqí,zhěngqí,rapi; rapi; dalam keadaan baik,rapi; dalam keadaan baik,normalization
+hsk5-1209,HSK5,证件,zhèngjiàn,zhèngjiàn,dokumen; kredensial; dokumen; Sertifikat,dokumen; kredensial; Sertifikat,normalization
+hsk5-1210,HSK5,证据,zhèngjù,zhèngjù,bukti; bukti; kesaksian,bukti; kesaksian,normalization
+hsk5-1213,HSK5,挣,"zhèng, zhēng","zhèng, zhēng",untuk mendapatkan | untuk berjuang,mendapatkan/menghasilkan uang; berjuang (tergantung pelafalan),curated_high_confidence
+hsk5-1214,HSK5,支,zhī,zhī,cabang; mendukung; menaikkan; (MW untuk waktu yang lama; benda sempit) (kangxi radikal 65),cabang; menopang; membayar; kata bantu bilangan untuk benda panjang tertentu,curated_high_confidence
+hsk5-1215,HSK5,支票,zhīpiào,zhīpiào,(cek Bank,cek (bank),curated_high_confidence
+hsk5-1223,HSK5,制定,zhìdìng,zhìdìng,merumuskan; berbaring (rencana atau kebijakan); untuk draft.,merumuskan; berbaring (rencana atau kebijakan); untuk draft,normalization
+hsk5-1246,HSK5,主题,zhǔtí,zhǔtí,tema; subjek; tema,tema; subjek,normalization
+hsk5-1252,HSK5,抓,zhuā,zhuā,untuk membawa di tangan Anda dengan kuat; menangkap; menangkap,untuk membawa di tangan Anda dengan kuat; menangkap,normalization
+hsk5-1264,HSK5,追,zhuī,zhuī,mengejar; mengejar,mengejar,normalization
+hsk5-1266,HSK5,咨询,zīxún,zīxún,Minta informasi; konsultan; Advisory.,Minta informasi; konsultan; Advisory,normalization
+hsk5-1269,HSK5,资金,zījīn,zījīn,dana; dana,dana,normalization
+hsk5-1278,HSK5,自由,zìyóu,zìyóu,kebebasan; Gratis; kebebasan,kebebasan; Gratis,normalization
+hsk5-1281,HSK5,字幕,zìmù,zìmù,subtitle; Teks.,subtitle; Teks,normalization
+hsk5-1284,HSK5,总共,zǒnggòng,zǒnggòng,sama sekali; Alhasil; Secara keseluruhan; secara keseluruhan,sama sekali; Alhasil; Secara keseluruhan,normalization
+hsk5-1286,HSK5,总算,zǒngsuàn,zǒngsuàn,akhirnya; akhirnya; secara keseluruhan,akhirnya; secara keseluruhan,normalization
+hsk6-0006,HSK6,安宁,ānníng,ānníng,tenang; tenang; tenang; tersusun,tenang; tersusun,normalization
+hsk6-0010,HSK6,案件,ànjiàn,ànjiàn,kasus hukum; kasus yudisial.,kasus hukum; kasus yudisial,normalization
+hsk6-0013,HSK6,昂贵,ángguì,ángguì,mahal; mahal,mahal,normalization
+hsk6-0030,HSK6,拜年,bài nián,bài nián,Selamat Tahun Baru; Berharap sb. ungkapan selamat Tahun Baru,memberi ucapan Tahun Baru; berkunjung untuk mengucapkan selamat Tahun Baru,curated_high_confidence
+hsk6-0045,HSK6,包围,bāowéi,bāowéi,mengelilingi; mengelilingi; mengepung,mengelilingi; mengepung,normalization
+hsk6-0052,HSK6,保守,bǎoshǒu,bǎoshǒu,"konservatif (ide, perkiraan, politik, dll.); untuk menjaga; untuk menjaga","konservatif (ide, perkiraan, politik, dll.); untuk menjaga",normalization
+hsk6-0057,HSK6,报仇,bàochóu,bàochóu,membalas; untuk membalas dendam; membalas,membalas; untuk membalas dendam,normalization
+hsk6-0064,HSK6,暴力,bàolì,bàolì,kekerasan; (berkeras,kekerasan; penggunaan kekuatan,curated_high_confidence
+hsk6-0070,HSK6,悲哀,bēi'āi,bēi'āi,berduka; sedih; sedih,berduka; sedih,normalization
+hsk6-0073,HSK6,贝壳,bèiké,bèiké,kerang; keong; cowry.,kerang; keong; cowry,normalization
+hsk6-0084,HSK6,本人,běnrén,běnrén,SAYA; Saya; saya sendiri; diri; secara pribadi.,saya sendiri; orang yang bersangkutan; secara pribadi,curated_high_confidence
+hsk6-0086,HSK6,本事,běnshi,běnshi,kemampuan; keahlian; kemampuan; (-Shì: masalah ini; sumber sastra),kemampuan; keahlian; (-Shì: masalah ini; sumber sastra),normalization
+hsk6-0090,HSK6,迸发,bèngfā,bèngfā,meledak; meledak,meledak,normalization
+hsk6-0091,HSK6,蹦,bèng,bèng,melompat; melambung; melompat,melompat; melambung,normalization
+hsk6-0092,HSK6,逼迫,bīpò,bīpò,untuk memaksa; memaksa; memaksa,untuk memaksa; memaksa,normalization
+hsk6-0094,HSK6,比方,bǐfang,bǐfang,contoh; analogi; contoh,contoh; analogi,normalization
+hsk6-0100,HSK6,弊端,bìduān,bìduān,malpraktek; melecehkan; praktek korup.,malpraktek; melecehkan; praktek korup,normalization
+hsk6-0102,HSK6,边疆,biānjiāng,biānjiāng,daerah perbatasan; daerah perbatasan; perbatasan; wilayah perbatasan,daerah perbatasan; perbatasan; wilayah perbatasan,normalization
+hsk6-0106,HSK6,编织,biānzhī,biānzhī,untuk menenun; untuk merajut; untuk mengepalkan; untuk kepang; ke Crochet.,untuk menenun; untuk merajut; untuk mengepalkan; untuk kepang; ke Crochet,normalization
+hsk6-0115,HSK6,便条,biàntiáo,biàntiáo,catatan informal.,catatan informal,normalization
+hsk6-0118,HSK6,辨认,biànrèn,biànrèn,membedakan; mengenali; mengenali,membedakan; mengenali,normalization
+hsk6-0121,HSK6,辩证,biànzhèng,biànzhèng,menyelidiki; dialektis.,menyelidiki; dialektis,normalization
+hsk6-0124,HSK6,标记,biāojì,biāojì,tanda; tanda; simbol,tanda; simbol,normalization
+hsk6-0125,HSK6,标题,biāotí,biāotí,judul; header; judul; keterangan,judul; header; keterangan,normalization
+hsk6-0129,HSK6,憋,biē,biē,tahan (urin); tahan nafas); tersedak,menahan (napas/urin); merasa tertahan atau sesak,curated_high_confidence
+hsk6-0140,HSK6,波涛,bōtāo,bōtāo,ombak besar; Billows.,ombak besar; Billows,normalization
+hsk6-0147,HSK6,薄弱,bóruò,bóruò,lemah; lemah,lemah,normalization
+hsk6-0149,HSK6,补救,bǔjiù,bǔjiù,memperbaiki; memperbaiki,memperbaiki,normalization
+hsk6-0159,HSK6,不可思议,bùkěsīyì,bùkěsīyì,tak terbayangkan; tak terbayangkan,tak terbayangkan,normalization
+hsk6-0163,HSK6,不时,bùshí,bùshí,sering; sering; kapan saja,sering; kapan saja,normalization
+hsk6-0179,HSK6,财富,cáifù,cáifù,kekayaan; kekayaan; harta benda,kekayaan; harta benda,normalization
+hsk6-0182,HSK6,裁缝,cáifeng,cáifeng,Penjahit; penjahit,Penjahit,normalization
+hsk6-0186,HSK6,采集,cǎijí,cǎijí,mengumpulkan; mengumpulkan,mengumpulkan,normalization
+hsk6-0197,HSK6,仓库,cāngkù,cāngkù,depot; gudang; gudang,depot; gudang,normalization
+hsk6-0203,HSK6,操作,cāozuò,cāozuò,beroperasi; memanipulasi.,beroperasi; memanipulasi,normalization
+hsk6-0206,HSK6,草率,cǎoshuài,cǎoshuài,sepintas lalu; ceroboh; lalai; ceroboh; ecek-ecek,sepintas lalu; ceroboh; lalai; ecek-ecek,normalization
+hsk6-0213,HSK6,差别,chābié,chābié,perbedaan; perbedaan,perbedaan,normalization
+hsk6-0217,HSK6,刹那,chànà,chànà,Instan (Sanskrit: KSANA); dalam sekejap mata,sekejap; sesaat,curated_high_confidence
+hsk6-0228,HSK6,偿还,chánghuán,chánghuán,membayar kembali; membayar kembali,membayar kembali,normalization
+hsk6-0238,HSK6,超越,chāoyuè,chāoyuè,melampaui; melampaui; melampaui,melampaui,normalization
+hsk6-0239,HSK6,巢穴,cháoxué,cháoxué,sarang; sarang; sarang; persembunyian,sarang; persembunyian,normalization
+hsk6-0241,HSK6,嘲笑,cháoxiào,cháoxiào,mengejek; mengejek; mencemoohkan,mengejek; mencemoohkan,normalization
+hsk6-0247,HSK6,沉思,chénsī,chénsī,merenungkan; merenungkan; meditasi,merenungkan; meditasi,normalization
+hsk6-0250,HSK6,陈旧,chénjiù,chénjiù,kuno; kuno; usang,kuno; usang,normalization
+hsk6-0254,HSK6,称心如意,chènxīnrúyì,chènxīnrúyì,Temukan sth. memuaskan,sesuai harapan; memuaskan hati,curated_high_confidence
+hsk6-0260,HSK6,成心,chéngxīn,chéngxīn,disengaja; disengaja; dengan niat sebelumnya,disengaja; dengan niat sebelumnya,normalization
+hsk6-0262,HSK6,呈现,chéngxiàn,chéngxiàn,muncul; muncul; hadir (penampilan tertentu),muncul; hadir (penampilan tertentu),normalization
+hsk6-0263,HSK6,诚挚,chéngzhì,chéngzhì,jujur; ramah; Earnest.,jujur; ramah; Earnest,normalization
+hsk6-0269,HSK6,盛,"chéng, shèng","chéng, shèng",berisi; untuk sendok; untuk mengisi | maju; agung; melimpah,menampung; mengisi; mengambil dengan sendok; makmur/agung (tergantung pelafalan),curated_high_confidence
+hsk6-0272,HSK6,橙,chéng,chéng,"warna oranye); oranye (buah, pohon)",jingga/oranye; jeruk,curated_high_confidence
+hsk6-0279,HSK6,持久,chíjiǔ,chíjiǔ,durasi; abadi; abadi; gigih,durasi; abadi; gigih,normalization
+hsk6-0282,HSK6,冲动,chōngdòng,chōngdòng,impulsif; bertindak atas impuls.,impulsif; bertindak atas impuls,normalization
+hsk6-0288,HSK6,充足,chōngzú,chōngzú,memadai; memadai; melimpah,memadai; melimpah,normalization
+hsk6-0315,HSK6,船舶,chuánbó,chuánbó,kapal; perahu; perahu,kapal; perahu,normalization
+hsk6-0317,HSK6,串,chuàn,chuàn,string bersama; bersekongkol; bersekongkol; mengacaukan; kelompok,string bersama; bersekongkol; mengacaukan; kelompok,normalization
+hsk6-0324,HSK6,吹捧,chuīpěng,chuīpěng,SBLINTER SB; Prestasi EXTOL SB.,menjilat; menyanjung secara berlebihan,curated_high_confidence
+hsk6-0328,HSK6,纯粹,chúncuì,chúncuì,murni; murni,murni,normalization
+hsk6-0341,HSK6,粗鲁,cūlǔ,cūlǔ,mentah; kasar; kasar; bahasa,mentah; kasar; bahasa,normalization
+hsk6-0342,HSK6,窜,cuàn,cuàn,melarikan diri; untuk melarikan diri; melarikan diri,melarikan diri; untuk melarikan diri,normalization
+hsk6-0343,HSK6,摧残,cuīcán,cuīcán,untuk merusak; menghancurkan; Vandalional.,untuk merusak; menghancurkan; Vandalional,normalization
+hsk6-0344,HSK6,脆弱,cuìruò,cuìruò,lemah; rentan; tipis; lemah,lemah; rentan; tipis,normalization
+hsk6-0349,HSK6,搭档,dādàng,dādàng,bersekutu; bekerja sama; bekerja sama,bersekutu; bekerja sama,normalization
+hsk6-0350,HSK6,搭配,dāpèi,dāpèi,berpasangan; mengatur berpasangan; untuk menambah sth. ke dalam kelompok; untuk menyesuaikan,memadukan; memasangkan; mencocokkan; kombinasi,curated_high_confidence
+hsk6-0356,HSK6,打击,dǎjī,dǎjī,untuk menyerang; untuk memukul; untuk menyerang,untuk menyerang; untuk memukul,normalization
+hsk6-0368,HSK6,歹徒,dǎitú,dǎitú,orang jahat yang melakukan kejahatan; penjahat; penjahat,orang jahat yang melakukan kejahatan; penjahat,normalization
+hsk6-0380,HSK6,蛋白质,dànbáizhì,dànbáizhì,protein.,protein,normalization
+hsk6-0384,HSK6,当面,dāng miàn,dāng miàn,ke wajah sb.; Dalam kehadiran SB.,di hadapan seseorang; secara langsung/tatap muka,curated_high_confidence
+hsk6-0387,HSK6,当务之急,dāngwùzhījí,dāngwùzhījí,masalah paling mendesak saat ini; tugas prioritas utama; MASALAH MEREKA,masalah paling mendesak; prioritas utama,curated_high_confidence
+hsk6-0392,HSK6,导弹,dǎodàn,dǎodàn,peluru kendali; rudal jelajah.,peluru kendali; rudal jelajah,normalization
+hsk6-0397,HSK6,盗窃,dàoqiè,dàoqiè,mencuri; mencuri,mencuri,normalization
+hsk6-0402,HSK6,得罪,dézuì,dézuì,menyinggung; a faux pas.,menyinggung; a faux pas,normalization
+hsk6-0420,HSK6,颠倒,diāndǎo,diāndǎo,jungkir balik; Upend.,jungkir balik; Upend,normalization
+hsk6-0426,HSK6,惦记,diànjì,diànjì,untuk mengingat dengan keprihatinan; untuk khawatir; untuk dipikirkan; untuk terus berpikir tentang; untuk khawatir.,untuk mengingat dengan keprihatinan; untuk khawatir; untuk dipikirkan; untuk terus berpikir tentang,normalization
+hsk6-0428,HSK6,叼,diāo,diāo,tahan sth. di dalam mulut,menggigit atau menjepit sesuatu dengan mulut,curated_high_confidence
+hsk6-0429,HSK6,雕刻,diāokè,diāokè,mengukir; mengukir; memahat,mengukir; memahat,normalization
+hsk6-0437,HSK6,定期,dìngqī,dìngqī,secara teratur; pada interval reguler.,secara teratur; pada interval reguler,normalization
+hsk6-0439,HSK6,丢人,diū rén,diū rén,kehilangan muka; dipersiram.,kehilangan muka; dipersiram,normalization
+hsk6-0454,HSK6,栋,dòng,dòng,balok atap; (MW untuk bangunan),balok atap; (kata bantu bilangan untuk bangunan),normalization
+hsk6-0457,HSK6,斗争,dòuzhēng,dòuzhēng,untuk berjuang; untuk berjuang; untuk berperang,untuk berjuang; untuk berperang,normalization
+hsk6-0458,HSK6,督促,dūcù,dūcù,mengawasi dan mendesak sb. Untuk menyelesaikan tugas,mengawasi dan mendesak agar tugas diselesaikan,curated_high_confidence
+hsk6-0467,HSK6,短促,duǎncù,duǎncù,durasi waktu singkat; singkat; singkat,durasi waktu singkat; singkat,normalization
+hsk6-0469,HSK6,断绝,duànjué,duànjué,memutuskan; memutuskan,memutuskan,normalization
+hsk6-0478,HSK6,对应,duìyìng,duìyìng,sesuai; Mitra.,sesuai; Mitra,normalization
+hsk6-0482,HSK6,多元化,duōyuánhuà,duōyuánhuà,diversifikasi; diversifikasi,diversifikasi,normalization
+hsk6-0483,HSK6,哆嗦,duōsuo,duōsuo,gemetar; untuk menggigil; untuk quiver.,gemetar; untuk menggigil; untuk quiver,normalization
+hsk6-0485,HSK6,额外,éwài,éwài,tambahan; ditambahkan; tambahan,tambahan; ditambahkan,normalization
+hsk6-0487,HSK6,恶化,èhuà,èhuà,memburuk; memburuk,memburuk,normalization
+hsk6-0488,HSK6,遏制,èzhì,èzhì,tetap dalam batas; berisi; menahan; menahan,tetap dalam batas; berisi; menahan,normalization
+hsk6-0491,HSK6,二氧化碳,èryǎnghuàtàn,èryǎnghuàtàn,karbon dioksida; CO2.,karbon dioksida; CO2,normalization
+hsk6-0494,HSK6,发呆,fādāi,fādāi,menatap kosong; lingl off.,menatap kosong; lingl off,normalization
+hsk6-0503,HSK6,法人,fǎrén,fǎrén,"Entitas Hukum (I.E., sebuah perusahaan)","Entitas Hukum (yaitu, sebuah perusahaan)",normalization
+hsk6-0504,HSK6,番,fān,fān,(MW untuk tindakan atau perbuatan); luar negeri,(kata bantu bilangan untuk tindakan atau perbuatan); luar negeri,normalization
+hsk6-0505,HSK6,凡是,fánshì,fánshì,setiap; setiap; semua; tanpa pengecualian,setiap; semua; tanpa pengecualian,normalization
+hsk6-0508,HSK6,繁体字,fántǐzì,fántǐzì,karakter tradisional Cina.,karakter tradisional Cina,normalization
+hsk6-0509,HSK6,繁殖,fánzhí,fánzhí,menyebarkan; untuk berkembang biak; Reproduksi.,menyebarkan; untuk berkembang biak; Reproduksi,normalization
+hsk6-0515,HSK6,反面,fǎnmiàn,fǎnmiàn,sisi sebaliknya dari sth; sisi berlawanan dari suatu topik,sisi sebaliknya; sisi negatif; aspek yang berlawanan,curated_high_confidence
+hsk6-0519,HSK6,反之,fǎnzhī,fǎnzhī,sedangkan...; di samping itu ...; sebaliknya ...,sedangkan; di samping itu; sebaliknya,normalization
+hsk6-0526,HSK6,方针,fāngzhēn,fāngzhēn,kebijakan; Pedoman.,kebijakan; Pedoman,normalization
+hsk6-0540,HSK6,诽谤,fěibàng,fěibàng,fitnah; fitnah,fitnah,normalization
+hsk6-0542,HSK6,废除,fèichú,fèichú,menghapuskan; membatalkan; membatalkan,menghapuskan; membatalkan,normalization
+hsk6-0546,HSK6,分辨,fēnbiàn,fēnbiàn,membedakan; membedakan; menyelesaikan,membedakan; menyelesaikan,normalization
+hsk6-0560,HSK6,分量,fènliàng,fènliàng,berat; berat; jumlah,berat; jumlah,normalization
+hsk6-0561,HSK6,愤怒,fènnù,fènnù,marah; marah; sangat marah; amarah; kemarahan; kemarahan; kemarahan,marah; sangat marah; amarah; kemarahan,normalization
+hsk6-0563,HSK6,丰盛,fēngshèng,fēngshèng,mewah; mewah,mewah,normalization
+hsk6-0578,HSK6,否决,fǒujué,fǒujué,memveto; menolak; menolak,memveto; menolak,normalization
+hsk6-0580,HSK6,夫人,fūrén,fūrén,wanita; Nyonya; Nyonya.; istri,wanita; Nyonya; istri,normalization
+hsk6-0581,HSK6,敷衍,fūyǎn,fūyǎn,untuk menguraikan (pada tema); untuk menguraikan (klasik); untuk melakukan sth. setengah hati atau hanya untuk pertunjukan; Hampir tidak cukup untuk bertahan; acuh tak acuh; apatis; untuk berhemat; untuk Bocch.,melakukan sekadarnya; asal-asalan; menanggapi dengan setengah hati,curated_high_confidence
+hsk6-0584,HSK6,俘虏,fúlǔ,fúlǔ,tawanan; tawanan,tawanan,normalization
+hsk6-0585,HSK6,符号,fúhào,fúhào,simbol; tanda; tanda,simbol; tanda,normalization
+hsk6-0588,HSK6,福利,fúlì,fúlì,manfaat material; kesejahteraan; kesejahteraan,manfaat material; kesejahteraan,normalization
+hsk6-0595,HSK6,腐烂,fǔlàn,fǔlàn,membusuk; menjadi gangren.,membusuk; menjadi gangren,normalization
+hsk6-0597,HSK6,腐朽,fǔxiǔ,fǔxiǔ,busuk; busuk; dekaden; merosot,busuk; dekaden; merosot,normalization
+hsk6-0599,HSK6,附和,fùhè,fùhè,ulangi perjanjian; Salin tindakan atau kata-kata SB.,ikut menyetujui; menimpali; mengikuti pendapat orang lain,curated_high_confidence
+hsk6-0600,HSK6,附件,fùjiàn,fùjiàn,Lampiran; lampiran,Lampiran,normalization
+hsk6-0604,HSK6,副,fù,fù,keburukan-; sekunder; bantu; wakil; asisten; Classifier untuk pasangan (I.E. Kacamata),wakil; sekunder; tambahan; kata bantu bilangan untuk set/pasangan tertentu,curated_high_confidence
+hsk6-0606,HSK6,富裕,fùyù,fùyù,kaya; Menjadi makmur; kaya,kaya; Menjadi makmur,normalization
+hsk6-0622,HSK6,港口,gǎngkǒu,gǎngkǒu,Pelabuhan; pelabuhan,Pelabuhan,normalization
+hsk6-0627,HSK6,高峰,gāofēng,gāofēng,puncak; puncak; puncak,puncak,normalization
+hsk6-0635,HSK6,鸽子,gēzi,gēzi,merpati; merpati,merpati,normalization
+hsk6-0638,HSK6,歌颂,gēsòng,gēsòng,menyanyikan pujian; memuji; memuji,menyanyikan pujian; memuji,normalization
+hsk6-0643,HSK6,隔离,gélí,gélí,menyekat; memisahkan; memisahkan,menyekat; memisahkan,normalization
+hsk6-0651,HSK6,更新,gēngxīn,gēngxīn,untuk mengganti yang lama dengan yang baru; untuk memperbaharui; untuk merenovasi; untuk meningkatkan; untuk memperbaharui; untuk regenerasi; untuk meremajakan,untuk mengganti yang lama dengan yang baru; untuk memperbaharui; untuk merenovasi; untuk meningkatkan; untuk regenerasi; untuk meremajakan,normalization
+hsk6-0655,HSK6,公安局,gōngānjú,gōngānjú,Biro Keamanan Publik.,Biro Keamanan Publik,normalization
+hsk6-0656,HSK6,公道,gōngdao,gōngdao,adil; adil,adil,normalization
+hsk6-0684,HSK6,辜负,gūfù,gūfù,mengecewakan; mengecewakan; gagal hidup,mengecewakan; gagal hidup,normalization
+hsk6-0687,HSK6,股东,gǔdōng,gǔdōng,pemegang saham; pemegang saham,pemegang saham,normalization
+hsk6-0691,HSK6,固然,gùrán,gùrán,memang; Memang benar itu; memang,memang; Memang benar itu,normalization
+hsk6-0697,HSK6,顾虑,gùlǜ,gùlǜ,kekhawatiran; kekhawatiran.,kekhawatiran,normalization
+hsk6-0699,HSK6,雇佣,gùyōng,gùyōng,mempekerjakan; mempekerjakan,mempekerjakan,normalization
+hsk6-0709,HSK6,罐,guàn,guàn,bisa; stoples; pot; kendi; kendi,bisa; stoples; pot; kendi,normalization
+hsk6-0715,HSK6,归根到底,guī gēn dào dǐ,guī gēn dào dǐ,(Mengatakan) Singkatnya ...,(Mengatakan) Singkatnya,normalization
+hsk6-0726,HSK6,国务院,guówùyuàn,guówùyuàn,Dewan Negara (RRC); Departemen Luar Negeri (AS),Dewan Negara RRT; Departemen Luar Negeri AS (menurut konteks),curated_high_confidence
+hsk6-0734,HSK6,过瘾,guòyǐn,guòyǐn,memuaskan keinginan; dapatkan tendangan dari sth; mengacaukan,memuaskan keinginan; merasa puas/ketagihan terpenuhi,curated_high_confidence
+hsk6-0736,HSK6,嗨,hāi,hāi,Hei / hai (kata pinjaman); Oh; Sayang;,Hei / hai (kata pinjaman); Oh; Sayang,normalization
+hsk6-0739,HSK6,含糊,hánhu,hánhu,tidak jelas; tidak jelas; tidak yakin,tidak jelas; tidak yakin,normalization
+hsk6-0751,HSK6,号召,hàozhào,hàozhào,memanggil; memanggil; untuk naik banding,memanggil; untuk naik banding,normalization
+hsk6-0761,HSK6,和气,héqi,héqi,ramah; sopan; ramah,ramah; sopan,normalization
+hsk6-0772,HSK6,宏伟,hóngwěi,hóngwěi,agung; memaksakan; Agung; agung,agung; memaksakan,normalization
+hsk6-0777,HSK6,后代,hòudài,hòudài,anak cucu; generasi selanjutnya; keturunan.,anak cucu; generasi selanjutnya; keturunan,normalization
+hsk6-0789,HSK6,花蕾,huālěi,huālěi,(kuncup bunga,kuncup bunga,curated_high_confidence
+hsk6-0791,HSK6,华侨,huáqiáo,huáqiáo,Cina di luar negeri.,Cina di luar negeri,normalization
+hsk6-0805,HSK6,荒谬,huāngmiù,huāngmiù,konyol; nonsensiik.,konyol; nonsensiik,normalization
+hsk6-0806,HSK6,荒唐,huāngtang,huāngtang,tidak masuk akal; tidak masuk akal; absurd; tanpa pengendalian diri,tidak masuk akal; absurd; tanpa pengendalian diri,normalization
+hsk6-0808,HSK6,皇后,huánghòu,huánghòu,Empress.,Empress,normalization
+hsk6-0809,HSK6,黄昏,huánghūn,huánghūn,senja; malam; senja,senja; malam,normalization
+hsk6-0815,HSK6,回避,huíbì,huíbì,menghindari; menghindari; menghindari,menghindari,normalization
+hsk6-0830,HSK6,活该,huógāi,huógāi,Sajikan sb. Baik; sepatutnya; sebaiknya,pantas menerima akibatnya; memang seharusnya,curated_high_confidence
+hsk6-0833,HSK6,火焰,huǒyàn,huǒyàn,api; api,api,normalization
+hsk6-0837,HSK6,饥饿,jī'è,jī'è,kelaparan; lapar; kelaparan,kelaparan; lapar,normalization
+hsk6-0841,HSK6,机密,jīmì,jīmì,rahasia; informasi rahasia),rahasia; informasi rahasia/terklasifikasi,curated_high_confidence
+hsk6-0855,HSK6,极限,jíxiàn,jíxiàn,membatasi; batas ekstrem.,membatasi; batas ekstrem,normalization
+hsk6-0863,HSK6,疾病,jíbìng,jíbìng,penyakit; penyakit; penyakit; penyakit,penyakit,normalization
+hsk6-0875,HSK6,季军,jìjūn,jìjūn,ketiga dalam perlombaan; peraih medali perunggu.,ketiga dalam perlombaan; peraih medali perunggu,normalization
+hsk6-0876,HSK6,迹象,jìxiàng,jìxiàng,tanda; indikasi; tanda,tanda; indikasi,normalization
+hsk6-0895,HSK6,艰难,jiānnán,jiānnán,sulit; sulit,sulit,normalization
+hsk6-0898,HSK6,监狱,jiānyù,jiānyù,penjara; penjara,penjara,normalization
+hsk6-0902,HSK6,检验,jiǎnyàn,jiǎnyàn,memeriksa; memeriksa; untuk mengetes,memeriksa; untuk mengetes,normalization
+hsk6-0905,HSK6,简陋,jiǎnlòu,jiǎnlòu,Sederhana dan kasar (I.E. Room atau Building),Sederhana dan kasar (yaitu Room atau Building),normalization
+hsk6-0912,HSK6,间谍,jiàndié,jiàndié,seorang mata-mata; agen intelijen.,seorang mata-mata; agen intelijen,normalization
+hsk6-0920,HSK6,鉴别,jiànbié,jiànbié,membedakan; membedakan,membedakan,normalization
+hsk6-0923,HSK6,将近,jiāngjìn,jiāngjìn,hampir; hampir; dekat dengan,hampir; dekat dengan,normalization
+hsk6-0938,HSK6,角落,jiǎoluò,jiǎoluò,sudut; sudut,sudut,normalization
+hsk6-0939,HSK6,侥幸,jiǎoxìng,jiǎoxìng,dengan keberuntungan; oleh Fluke.,dengan keberuntungan; oleh Fluke,normalization
+hsk6-0942,HSK6,较量,jiàoliàng,jiàoliàng,kompetisi; untuk memiliki kontes dengan sb.,beradu; bersaing; menguji kekuatan,curated_high_confidence
+hsk6-0949,HSK6,节奏,jiézòu,jiézòu,irama; irama; tempo,irama; tempo,normalization
+hsk6-0954,HSK6,截止,jiézhǐ,jiézhǐ,akhir; Menutup; berhenti; kedaluwarsa.,akhir; Menutup; berhenti; kedaluwarsa,normalization
+hsk6-0955,HSK6,截至,jiézhì,jiézhì,sampai; oleh (waktu yang ditentukan,sampai; hingga (batas waktu tertentu),curated_high_confidence
+hsk6-0959,HSK6,解雇,jiěgù,jiěgù,api; memberhentikan; memberhentikan,api; memberhentikan,normalization
+hsk6-0970,HSK6,锦上添花,jǐnshàngtiānhuā,jǐnshàngtiānhuā,". pada brokat, tambahkan bunga (idiom); untuk menghias STH sudah sempurna / menyepuh lily",menambah keindahan pada sesuatu yang sudah baik; menyempurnakan,curated_high_confidence
+hsk6-0978,HSK6,茎,jīng,jīng,tangkai; tangkai,tangkai,normalization
+hsk6-0989,HSK6,精确,jīngquè,jīngquè,tepat; tepat,tepat,normalization
+hsk6-0994,HSK6,井,jǐng,jǐng,Sebuah sumur.,Sebuah sumur,normalization
+hsk6-1006,HSK6,酒精,jiǔjīng,jiǔjīng,alkohol; etanol.,alkohol; etanol,normalization
+hsk6-1010,HSK6,就职,jiù zhí,jiù zhí,jaga kantor; Asumsikan POST.,mulai menjabat; menduduki jabatan,curated_high_confidence
+hsk6-1013,HSK6,居民,jūmín,jūmín,penduduk; penduduk,penduduk,normalization
+hsk6-1014,HSK6,居住,jūzhù,jūzhù,tinggal; tinggal; untuk hidup (di suatu tempat),tinggal; untuk hidup (di suatu tempat),normalization
+hsk6-1018,HSK6,局势,júshì,júshì,situasi; keadaan),situasi; keadaan,curated_high_confidence
+hsk6-1019,HSK6,局限,júxiàn,júxiàn,membatasi; membatasi; membatasi atau membatasi sth.,membatasi; keterbatasan; terkungkung pada ruang lingkup tertentu,curated_high_confidence
+hsk6-1029,HSK6,卷,juǎn,juǎn,untuk menggulung (naik); untuk menggugat; (MW untuk kaset),untuk menggulung (naik); untuk menggugat; (kata bantu bilangan untuk kaset),normalization
+hsk6-1031,HSK6,觉悟,juéwù,juéwù,kesadaran; kesadaran; (Buddha) Pencerahan,kesadaran; (Buddha) Pencerahan,normalization
+hsk6-1040,HSK6,开阔,kāikuò,kāikuò,lebar; ruang terbuka),luas; terbuka; memperluas wawasan,curated_high_confidence
+hsk6-1046,HSK6,开支,kāizhī,kāizhī,pengeluaran; membayar; pengeluaran,pengeluaran; membayar,normalization
+hsk6-1051,HSK6,砍伐,kǎnfá,kǎnfá,menebang; memangkas; HEW (sebagai pohon),menebang; memangkas,curated_high_confidence
+hsk6-1058,HSK6,考核,kǎohé,kǎohé,memeriksa; memeriksa,memeriksa,normalization
+hsk6-1061,HSK6,科目,kēmù,kēmù,(pelajaran sekolah,mata pelajaran; subjek,curated_high_confidence
+hsk6-1071,HSK6,课题,kètí,kètí,tugas; masalah; masalah; pertanyaan untuk diskusi,tugas; masalah; pertanyaan untuk diskusi,normalization
+hsk6-1072,HSK6,恳切,kěnqiè,kěnqiè,sungguh-sungguh; tulus; fajar berbicara.,sungguh-sungguh; tulus; fajar berbicara,normalization
+hsk6-1074,HSK6,坑,kēng,kēng,lubang; lubang; menipu,lubang; menipu,normalization
+hsk6-1075,HSK6,空洞,kōngdòng,kōngdòng,kosong; kosong; hampa; tanpa konten,kosong; hampa; tanpa konten,normalization
+hsk6-1087,HSK6,口头,kǒutóu,kǒutóu,lisan; lisan,lisan,normalization
+hsk6-1089,HSK6,扣,kòu,kòu,untuk mengencangkan; untuk tombol; tombol; gesper; simpul; menangkap; untuk menyita; untuk mengurangi (uang); diskon; untuk mengetuk; membalikkan; untuk menghancurkan atau melonjak (bola); untuk menutupi (dengan mangkuk dll); ara. Untuk menandai label pada SB,mengancingkan; mengikat; menahan/menyita; memotong jumlah; diskon; menekuk/menelungkupkan (menurut konteks),curated_high_confidence
+hsk6-1092,HSK6,哭泣,kūqì,kūqì,menangis; menangis; menangis,menangis,normalization
+hsk6-1094,HSK6,苦涩,kǔsè,kǔsè,pahit dan astringen; sedih; menderita; sedih,pahit dan astringen; sedih; menderita,normalization
+hsk6-1096,HSK6,跨,kuà,kuà,melangkah; melangkah; mengangkang; menyeberang,melangkah; mengangkang; menyeberang,normalization
+hsk6-1105,HSK6,矿产,kuàngchǎn,kuàngchǎn,mineral.,mineral,normalization
+hsk6-1106,HSK6,框架,kuàngjià,kuàngjià,bingkai; kerangka; kerangka,bingkai; kerangka,normalization
+hsk6-1107,HSK6,亏待,kuīdài,kuīdài,Perlakukan sb. tidak adil,memperlakukan dengan tidak adil; merugikan seseorang,curated_high_confidence
+hsk6-1108,HSK6,亏损,kuīsǔn,kuīsǔn,defisit; (kerugian keuangan,kerugian; defisit,curated_high_confidence
+hsk6-1126,HSK6,乐趣,lèqù,lèqù,sukacita; kesenangan; sukacita; seru,sukacita; kesenangan; seru,normalization
+hsk6-1130,HSK6,冷酷,lěngkù,lěngkù,suram; unfreeling; Callous.,suram; unfreeling; Callous,normalization
+hsk6-1134,HSK6,黎明,límíng,límíng,Fajar; fajar,Fajar,normalization
+hsk6-1145,HSK6,历代,lìdài,lìdài,dinasti berturut-turut; masa lalu Dinasties.,dinasti berturut-turut; masa lalu Dinasties,normalization
+hsk6-1148,HSK6,立方,lìfāng,lìfāng,kubus; (MW unit kubik ukuran),kubus; (kata bantu bilangan unit kubik ukuran),normalization
+hsk6-1149,HSK6,立交桥,lìjiāoqiáo,lìjiāoqiáo,jembatan penyeberangan; Satu jalan berlangsung di atas yang lain; persimpangan semanggi.,jembatan penyeberangan; Satu jalan berlangsung di atas yang lain; persimpangan semanggi,normalization
+hsk6-1150,HSK6,立体,lìtǐ,lìtǐ,padat; tiga dimensi.,padat; tiga dimensi,normalization
+hsk6-1154,HSK6,粒,lì,lì,gandum; butir; (MW untuk hal- hal seperti butir),gandum; butir; (kata bantu bilangan untuk hal- hal seperti butir),normalization
+hsk6-1156,HSK6,连锁,liánsuǒ,liánsuǒ,rantai (toko dll); untuk interlock.,rantai (toko dll); untuk interlock,normalization
+hsk6-1161,HSK6,联想,liánxiǎng,liánxiǎng,untuk mengaitkan (secara kognitif); untuk membuat koneksi asosiatif; asosiasi mental; prediksi kata dan fungsi otomatis-lengkap dari program pengeditan metode input; abbr. Untuk 联想 集团 Lenovo Group (Perusahaan Komputer Prc),"mengaitkan; asosiasi pikiran; Lenovo (nama perusahaan, menurut konteks)",curated_high_confidence
+hsk6-1166,HSK6,辽阔,liáokuò,liáokuò,luas; luas,luas,normalization
+hsk6-1171,HSK6,伶俐,línglì,línglì,cerdik; cerdas; cerdas,cerdik; cerdas,normalization
+hsk6-1177,HSK6,领会,lǐnghuì,lǐnghuì,memahami; memahami; mencengkeram,memahami; mencengkeram,normalization
+hsk6-1180,HSK6,领悟,lǐngwù,lǐngwù,memahami; mencengkeram; memahami,memahami; mencengkeram,normalization
+hsk6-1186,HSK6,留神,liú shén,liú shén,(Idiom) berhati-hatilah ...; Hati-hati dengan ...,(Idiom) berhati-hatilah; Hati-hati dengan,normalization
+hsk6-1189,HSK6,流氓,liúmáng,liúmáng,penipu; penjahat; penjahat,penipu; penjahat,normalization
+hsk6-1191,HSK6,聋哑,lóngyǎ,lóngyǎ,tuli dan bodoh; Tuli-Mute.,tuli dan bodoh; Tuli-Mute,normalization
+hsk6-1196,HSK6,炉灶,lúzào,lúzào,Rentang dapur; rentang memasak; kisaran stovetop.,Rentang dapur; rentang memasak; kisaran stovetop,normalization
+hsk6-1209,HSK6,麻痹,mábì,mábì,kelumpuhan; kelumpuhan; mati rasa,kelumpuhan; mati rasa,normalization
+hsk6-1212,HSK6,码头,mǎtou,mǎtou,dermaga; dermaga,dermaga,normalization
+hsk6-1214,HSK6,嘛,"ma, má","ma, má",(digunakan untuk membujuk seseorang untuk melakukan sesuatu); (partikel yang menunjukkan kejadian) | (Kolloqial) Apa?,partikel untuk menegaskan hal yang dianggap jelas; “apa?” dalam ragam lisan tertentu,curated_high_confidence
+hsk6-1215,HSK6,埋伏,máifu,máifu,penyergapan; berbaring di Ambush.,penyergapan; berbaring di Ambush,normalization
+hsk6-1218,HSK6,迈,mài,mài,melangkah; melangkah,melangkah,normalization
+hsk6-1220,HSK6,埋怨,mányuàn,mányuàn,mengeluh; menyalahkan; konotis sb atau sth adalah menyalahkan,mengeluh; menyalahkan; merasa kesal terhadap,curated_high_confidence
+hsk6-1224,HSK6,慢性,mànxìng,mànxìng,pelan dan sabar; penyakit kronis),kronis; berlangsung lambat,curated_high_confidence
+hsk6-1228,HSK6,茫然,mángrán,mángrán,tak terlihat; kurang pengetahuan; tidak memiliki pengetahuan tentang sth.,bingung; tidak tahu harus bagaimana; tidak memahami keadaan,curated_high_confidence
+hsk6-1232,HSK6,枚,méi,méi,"(MW untuk koin, cincin, medali)","(kata bantu bilangan untuk koin, cincin, medali)",normalization
+hsk6-1241,HSK6,弥漫,mímàn,mímàn,isi udara; menyerap; untuk Suffuse.,isi udara; menyerap; untuk Suffuse,normalization
+hsk6-1245,HSK6,谜语,míyǔ,míyǔ,teka-teki; teka-teki,teka-teki,normalization
+hsk6-1252,HSK6,勉强,miǎnqiǎng,miǎnqiǎng,dengan enggan; dengan enggan; paksa sb. untuk melakukan sth.,dengan terpaksa; pas-pasan; memaksakan; enggan,curated_high_confidence
+hsk6-1255,HSK6,描绘,miáohuì,miáohuì,menggambarkan; menggambarkan,menggambarkan,normalization
+hsk6-1279,HSK6,魔鬼,móguǐ,móguǐ,setan; setan; raksasa,setan; raksasa,normalization
+hsk6-1289,HSK6,目光,mùguāng,mùguāng,penglihatan; penglihatan; melihat,penglihatan; melihat,normalization
+hsk6-1295,HSK6,难得,nándé,nándé,sulit didapat; sulit didapat; langka,sulit didapat; langka,normalization
+hsk6-1301,HSK6,内在,nèizài,nèizài,hakiki; bawaan.,hakiki; bawaan,normalization
+hsk6-1302,HSK6,能量,néngliàng,néngliàng,energi; kemampuan.,energi; kemampuan,normalization
+hsk6-1311,HSK6,宁肯,nìngkěn,nìngkěn,lebih memilih ...; ini akan lebih baik,lebih memilih; ini akan lebih baik,normalization
+hsk6-1337,HSK6,抛弃,pāoqì,pāoqì,membuang; mengabaikan; dump (sb),membuang; meninggalkan; mengabaikan,curated_high_confidence
+hsk6-1341,HSK6,配偶,pèi'ǒu,pèi'ǒu,pasangan; istri; pasangan,pasangan; istri,normalization
+hsk6-1350,HSK6,疲惫,píbèi,píbèi,dipukuli; lelah; lelah,dipukuli; lelah,normalization
+hsk6-1351,HSK6,疲倦,píjuàn,píjuàn,lelah; lelah,lelah,normalization
+hsk6-1352,HSK6,屁股,pìgu,pìgu,pantat; belakang; pantat,pantat; belakang,normalization
+hsk6-1362,HSK6,撇,piě,piě,stroke kiri-melengkung (丿); melemparkan; melemparkan,stroke kiri-melengkung (丿); melemparkan,normalization
+hsk6-1366,HSK6,贫困,pínkùn,pínkùn,miskin; miskin,miskin,normalization
+hsk6-1367,HSK6,频繁,pínfán,pínfán,sering; sering,sering,normalization
+hsk6-1369,HSK6,品尝,pǐncháng,pǐncháng,mencoba; Rasanya sedikit; untuk sampel.,mencoba; Rasanya sedikit; untuk sampel,normalization
+hsk6-1373,HSK6,平凡,píngfán,píngfán,biasa; biasa,biasa,normalization
+hsk6-1378,HSK6,平原,píngyuán,píngyuán,bidang; polos; Flatlands.,bidang; polos; Flatlands,normalization
+hsk6-1389,HSK6,魄力,pòlì,pòlì,resolusi yang berani; keberanian; keberanian,resolusi yang berani; keberanian,normalization
+hsk6-1391,HSK6,铺,"pù, pū","pù, pū",tempat tidur; Toko | untuk menyebar; untuk meletakkan,toko/tempat tidur; menyebarkan/membentangkan (tergantung pelafalan),curated_high_confidence
+hsk6-1400,HSK6,欺骗,qīpiàn,qīpiàn,menipu; untuk menipu; untuk dupe.,menipu; untuk menipu; untuk dupe,normalization
+hsk6-1432,HSK6,掐,qiā,qiā,memetik bunga); mencubit; mencengkeram,mencubit; memetik; mencengkeram,curated_high_confidence
+hsk6-1434,HSK6,恰当,qiàdàng,qiàdàng,sesuai; sesuai; layak,sesuai; layak,normalization
+hsk6-1441,HSK6,牵扯,qiānchě,qiānchě,melibatkan; melibatkan,melibatkan,normalization
+hsk6-1445,HSK6,前景,qiánjǐng,qiánjǐng,pandangan; prospek masa depan); latar depan,prospek; pandangan ke depan; latar depan,curated_high_confidence
+hsk6-1449,HSK6,潜移默化,qiányímòhuà,qiányímòhuà,"mengerahkan pengaruh halus pada karakter SB., Berpikir, dll.; mempengaruhi seimbang; untuk mempengaruhi secara diam-diam",memengaruhi secara perlahan dan tanpa disadari,curated_high_confidence
+hsk6-1466,HSK6,勤劳,qínláo,qínláo,kerja keras; rajin; rajin,kerja keras; rajin,normalization
+hsk6-1468,HSK6,倾向,qīngxiàng,qīngxiàng,kecenderungan; kecenderungan; kecenderungan,kecenderungan,normalization
+hsk6-1489,HSK6,区域,qūyù,qūyù,daerah; wilayah; daerah,daerah; wilayah,normalization
+hsk6-1499,HSK6,权威,quánwēi,quánwēi,otoritas; otoritatif.,otoritas; otoritatif,normalization
+hsk6-1503,HSK6,犬,quǎn,quǎn,Anjing (Kangxi Radikal 94),anjing,curated_high_confidence
+hsk6-1506,HSK6,缺陷,quēxiàn,quēxiàn,cacat; cacat; pengrusakan,cacat; pengrusakan,normalization
+hsk6-1509,HSK6,确立,quèlì,quèlì,untuk membangun; ke Institute.,untuk membangun; ke Institute,normalization
+hsk6-1515,HSK6,让步,ràng bù,ràng bù,menyerah; Menyerah; menghasilkan,menyerah; menghasilkan,normalization
+hsk6-1517,HSK6,扰乱,rǎoluàn,rǎoluàn,mengganggu; mengganggu; mengganggu,mengganggu,normalization
+hsk6-1524,HSK6,人家,rénjiā,rénjiā,orang lain; yang lain; mereka; SAYA; keluarga; rumah tangga,orang lain; keluarga/rumah tangga; “saya” dalam ragam lisan bernuansa tertentu,curated_high_confidence
+hsk6-1533,HSK6,认定,rèndìng,rèndìng,mempertahankan (sth itu benar); percaya kuat,menetapkan; meyakini dengan pasti; menganggap sebagai,curated_high_confidence
+hsk6-1538,HSK6,任重道远,rènzhòngdàoyuǎn,rènzhòngdàoyuǎn,. Beban berat dan jalan yang panjang; ara. untuk menanggung tanggung jawab berat melalui perjuangan panjang; tanggung jawab berat bahu.,Beban berat dan jalan yang panjang; ara. untuk menanggung tanggung jawab berat melalui perjuangan panjang; tanggung jawab berat bahu,normalization
+hsk6-1539,HSK6,仍旧,réngjiù,réngjiù,masih (tersisa); tetap sama); belum,tetap; masih seperti semula,curated_high_confidence
+hsk6-1546,HSK6,容器,róngqì,róngqì,wadah; wadah; kapal,wadah; kapal,normalization
+hsk6-1551,HSK6,柔和,róuhé,róuhé,lembut; lembut; ringan,lembut; ringan,normalization
+hsk6-1558,HSK6,散布,sànbù,sànbù,untuk menyebar; menyebarkan; untuk menyebar,untuk menyebar; menyebarkan,normalization
+hsk6-1561,HSK6,骚扰,sāorǎo,sāorǎo,mengganggu; mengganggu; menganiaya; menyebabkan keributan,mengganggu; menganiaya; menyebabkan keributan,normalization
+hsk6-1565,HSK6,筛选,shāixuǎn,shāixuǎn,untuk menyaring; untuk menyaring,untuk menyaring,normalization
+hsk6-1568,HSK6,擅长,shàncháng,shàncháng,mahir dalam; menjadi ahli dalam.,mahir dalam; menjadi ahli dalam,normalization
+hsk6-1570,HSK6,伤脑筋,shāng nǎojīn,shāng nǎojīn,sulit; Bothersome.,sulit; Bothersome,normalization
+hsk6-1580,HSK6,哨,shào,shào,sebuah siulan; Sentry Post.,sebuah siulan; Sentry Post,normalization
+hsk6-1598,HSK6,神圣,shénshèng,shénshèng,bersifat ketuhanan; suci; suci,bersifat ketuhanan; suci,normalization
+hsk6-1600,HSK6,神仙,shénxiān,shénxiān,"ara. orang yang ringan; Daoist Abadi; entitas supernatural; (dalam fiksi modern) peri, elf, leprechaun, dll.; makhluk supernatural, surgawi, abadi; Seseorang yang memiliki kekuatan Clairvoyance atau yang bebas dari kepedulian duniawi","ara. orang yang ringan; Daoist Abadi; entitas supernatural; (dalam fiksi modern) peri, elf, leprechaun, dll; makhluk supernatural, surgawi, abadi; Seseorang yang memiliki kekuatan Clairvoyance atau yang bebas dari kepedulian duniawi",normalization
+hsk6-1616,HSK6,生育,shēngyù,shēngyù,melahirkan; ke belakang; membawa anak-anak),melahirkan; reproduksi; membesarkan anak,curated_high_confidence
+hsk6-1617,HSK6,声明,shēngmíng,shēngmíng,penyataan; menyatakan; menyatakan,penyataan; menyatakan,normalization
+hsk6-1627,HSK6,尸体,shītǐ,shītǐ,mayat; mayat; bangkai,mayat; bangkai,normalization
+hsk6-1628,HSK6,失事,shī shì,shīshì,terlibat dalam kecelakaan; (mengalami kecelakaan,mengalami kecelakaan; mengalami insiden,"curated_high_confidence,pinyin_typo"
+hsk6-1635,HSK6,石油,shíyóu,shíyóu,minyak; Petroleum.,minyak; Petroleum,normalization
+hsk6-1636,HSK6,时常,shícháng,shícháng,berulang kali; sering; sering,berulang kali; sering,normalization
+hsk6-1652,HSK6,示意,shìyì,shìyì,untuk memberi sinyal; untuk mengisyaratkan; untuk isyarat; untuk bergerak; Untuk menunjukkan (ide untuk SB),memberi isyarat; mengisyaratkan; memberi tanda,curated_high_confidence
+hsk6-1658,HSK6,事件,shìjiàn,shìjiàn,peristiwa; kejadian; kejadian,peristiwa; kejadian,normalization
+hsk6-1663,HSK6,试图,shìtú,shìtú,untuk mencoba; untuk mencoba,untuk mencoba,normalization
+hsk6-1665,HSK6,视力,shìlì,shìlì,penglihatan; penglihatan,penglihatan,normalization
+hsk6-1667,HSK6,视线,shìxiàn,shìxiàn,pandangan; Lihat LINE.,garis pandang; pandangan,curated_high_confidence
+hsk6-1683,HSK6,受罪,shòuzuì,shòuzuì,mengalami kesulitan; mengalami kesulitan,mengalami kesulitan,normalization
+hsk6-1691,HSK6,疏远,shūyuǎn,shūyuǎn,menjauh; menjaga jarak; tidak dalam sentuhan dekat; estranged.,menjauh; menjaga jarak; tidak dalam sentuhan dekat; estranged,normalization
+hsk6-1692,HSK6,束,shù,shù,"untuk mengikat; untuk mengikat; menahan; (MW untuk tandan, bundel, bouquets, dll.)","untuk mengikat; menahan; (kata bantu bilangan untuk tandan, bundel, bouquets, dll.)",normalization
+hsk6-1693,HSK6,束缚,shùfù,shùfù,untuk mengikat; membatasi; untuk mengikat,untuk mengikat; membatasi,normalization
+hsk6-1721,HSK6,艘,sōu,sōu,(MW untuk perahu dan kapal),(kata bantu bilangan untuk perahu dan kapal),normalization
+hsk6-1729,HSK6,随即,suíjí,suíjí,segera setelah); segera setelah; langsung,segera setelah itu; langsung,curated_high_confidence
+hsk6-1735,HSK6,索性,suǒxìng,suǒxìng,Anda mungkin juga (melakukannya); secara sederhana; hanya; terus terang; terus terang; secara langsung,Anda mungkin juga (melakukannya); secara sederhana; hanya; terus terang; secara langsung,normalization
+hsk6-1742,HSK6,贪婪,tānlán,tānlán,tamak; tamak,tamak,normalization
+hsk6-1744,HSK6,摊,tān,tān,untuk menyebar; Stand vendor; stan; menggoreng; (MW untuk genangan air),membentangkan; lapak/kios; menghampar; kata bantu bilangan untuk genangan tertentu,curated_high_confidence
+hsk6-1765,HSK6,提示,tíshì,tíshì,untuk meminta; untuk menyajikan; untuk menunjukkan; untuk menarik perhatian pada sth; petunjuk; singkat; isyarat,mengingatkan; memberi petunjuk; menunjukkan; petunjuk,curated_high_confidence
+hsk6-1778,HSK6,天堂,tiāntáng,tiāntáng,surga; surga,surga,normalization
+hsk6-1780,HSK6,田径,tiánjìng,tiánjìng,Track and Field.,atletik; cabang lintasan dan lapangan,curated_high_confidence
+hsk6-1791,HSK6,调料,tiáoliào,tiáoliào,bumbu; bumbu,bumbu,normalization
+hsk6-1794,HSK6,跳跃,tiàoyuè,tiàoyuè,melompat; melompat; melompat; melewati,melompat; melewati,normalization
+hsk6-1798,HSK6,停滞,tíngzhì,tíngzhì,stagnasi; macet; macet,stagnasi; macet,normalization
+hsk6-1805,HSK6,同胞,tóngbāo,tóngbāo,rekan senegaranya; sesama countryman.,rekan senegaranya; sesama countryman,normalization
+hsk6-1811,HSK6,统统,tǒngtǒng,tǒngtǒng,sama sekali; sama sekali,sama sekali,normalization
+hsk6-1812,HSK6,统治,tǒngzhì,tǒngzhì,untuk memerintah (suatu negara); memerintah; Tata Kelola.,untuk memerintah (suatu negara); memerintah; Tata Kelola,normalization
+hsk6-1813,HSK6,投机,tóujī,tóujī,berspekulasi (di pasar keuangan); cocok; oportunistik.,berspekulasi (di pasar keuangan); cocok; oportunistik,normalization
+hsk6-1820,HSK6,突破,tūpò,tūpò,penerobosan; penerobosan,penerobosan,normalization
+hsk6-1832,HSK6,推论,tuīlùn,tuīlùn,menyimpulkan; deduksi; Corollary.,menyimpulkan; deduksi; Corollary,normalization
+hsk6-1836,HSK6,拖延,tuōyán,tuōyán,memperpanjang; penggambaran; menunda; macet; menunda,memperpanjang; penggambaran; menunda; macet,normalization
+hsk6-1843,HSK6,挖掘,wājué,wājué,menggali; menggali; Giarth.,menggali; Giarth,normalization
+hsk6-1846,HSK6,瓦解,wǎjiě,wǎjiě,runtuh; hancur; hancur,runtuh; hancur,normalization
+hsk6-1847,HSK6,歪曲,wāiqū,wāiqū,memutarbalikkan; untuk salah mengartikan; untuk memutar; bengkok; miring; miring,memutarbalikkan; untuk salah mengartikan; untuk memutar; bengkok; miring,normalization
+hsk6-1854,HSK6,完毕,wánbì,wánbì,menyelesaikan; akhir; menyelesaikan,menyelesaikan; akhir,normalization
+hsk6-1857,HSK6,顽固,wángù,wángù,keras kepala; keras kepala,keras kepala,normalization
+hsk6-1886,HSK6,喂,"wèi, wéi","wèi, wéi",Hai; untuk memberi makan | Halo (di telepon),"memberi makan; halo (telepon, tergantung pelafalan)",curated_high_confidence
+hsk6-1888,HSK6,慰问,wèiwèn,wèiwèn,untuk mengekspresikan simpati; penghiburan; memperpanjang salam; salut.,untuk mengekspresikan simpati; penghiburan; memperpanjang salam; salut,normalization
+hsk6-1897,HSK6,窝,wō,wō,sarang; sarang,sarang,normalization
+hsk6-1900,HSK6,诬陷,wūxiàn,wūxiàn,memikat; untuk membingkai; menanam bukti palsu terhadap SB.,memfitnah; menjebak dengan tuduhan/bukti palsu,curated_high_confidence
+hsk6-1902,HSK6,无偿,wúcháng,wúcháng,Gratis; gratis; tanpa biaya,Gratis; tanpa biaya,normalization
+hsk6-1927,HSK6,昔日,xīrì,xīrì,dahulu; Di Olden Days.,dahulu; Di Olden Days,normalization
+hsk6-1938,HSK6,细胞,xìbāo,xìbāo,sel biologi),sel (biologi),curated_high_confidence
+hsk6-1941,HSK6,峡谷,xiágǔ,xiágǔ,ngarai; jurang; jurang,ngarai; jurang,normalization
+hsk6-1942,HSK6,狭隘,xiá'ài,xiá'ài,sempit; ketat; berpikiran sempit); kurang pengalaman.,sempit; terbatas; berpikiran sempit,curated_high_confidence
+hsk6-1945,HSK6,下属,xiàshǔ,xiàshǔ,bawahan; bawahan,bawahan,normalization
+hsk6-1946,HSK6,先进,xiānjìn,xiānjìn,teknologi maju); untuk memajukan,maju; canggih; terdepan,curated_high_confidence
+hsk6-1957,HSK6,显著,xiǎnzhù,xiǎnzhù,penting; ditandai; luar biasa; luar biasa,penting; ditandai; luar biasa,normalization
+hsk6-1960,HSK6,现状,xiànzhuàng,xiànzhuàng,Situasi saat ini; status quo.,Situasi saat ini; status quo,normalization
+hsk6-1961,HSK6,线索,xiànsuǒ,xiànsuǒ,jejak; petunjuk; petunjuk; Thread (dari sebuah cerita),jejak; petunjuk; Thread (dari sebuah cerita),normalization
+hsk6-1980,HSK6,相声,xiàngsheng,xiàngsheng,dialog komik; crosstalk.,dialog komik; crosstalk,normalization
+hsk6-1981,HSK6,削,xuē,xuē,untuk pare / peel dengan pisau; untuk memotong; untuk memotong,untuk pare / peel dengan pisau; untuk memotong,normalization
+hsk6-1997,HSK6,携带,xiédài,xiédài,ambil dengan; Portable.,ambil dengan; Portable,normalization
+hsk6-2004,HSK6,心灵,xīnlíng,xīnlíng,jantung; jiwa; cerdas; cerdas,jantung; jiwa; cerdas,normalization
+hsk6-2007,HSK6,心血,xīnxuè,xīnxuè,hati dan darah; upaya yang melelahkan; Perawatan teliti.,hati dan darah; upaya yang melelahkan; Perawatan teliti,normalization
+hsk6-2009,HSK6,辛勤,xīnqín,xīnqín,kerja keras; rajin; rajin,kerja keras; rajin,normalization
+hsk6-2016,HSK6,薪水,xīnshuǐ,xīnshuǐ,gaji; gaji; membayar; gaji,gaji; membayar,normalization
+hsk6-2018,HSK6,信念,xìnniàn,xìnniàn,keyakinan; keyakinan; keyakinan,keyakinan,normalization
+hsk6-2024,HSK6,刑事,xíngshì,xíngshì,pidana; penal.,pidana; penal,normalization
+hsk6-2026,HSK6,形态,xíngtài,xíngtài,membentuk; membentuk; pola,membentuk; pola,normalization
+hsk6-2032,HSK6,凶恶,xiōng'è,xiōng'è,garang; ganas; Menacing.,garang; ganas; Menacing,normalization
+hsk6-2033,HSK6,凶手,xiōngshǒu,xiōngshǒu,pembunuh; pembunuh; penyerang,pembunuh; penyerang,normalization
+hsk6-2040,HSK6,修建,xiūjiàn,xiūjiàn,untuk membangun; untuk membangun; merenovasi,untuk membangun; merenovasi,normalization
+hsk6-2048,HSK6,虚伪,xūwěi,xūwěi,Salah; munafik; palsu; palsu,Salah; munafik; palsu,normalization
+hsk6-2050,HSK6,许可,xǔkě,xǔkě,mengizinkan; izin; izin,mengizinkan; izin,normalization
+hsk6-2087,HSK6,延期,yán qī,yán qī,menunda; memperpanjang; menunda,menunda; memperpanjang,normalization
+hsk6-2094,HSK6,严密,yánmì,yánmì,ketat; erat-rajutan; ketat,ketat; erat-rajutan,normalization
+hsk6-2096,HSK6,岩石,yánshí,yánshí,batu; batu,batu,normalization
+hsk6-2099,HSK6,掩盖,yǎngài,yǎngài,menutupi; menutupi; bersembunyi di belakang,menutupi; bersembunyi di belakang,normalization
+hsk6-2107,HSK6,演绎,yǎnyì,yǎnyì,deduksi; untuk menyimpulkan; untuk menyimpulkan,deduksi; untuk menyimpulkan,normalization
+hsk6-2109,HSK6,厌恶,yànwù,yànwù,benci; membenci; benci,benci; membenci,normalization
+hsk6-2110,HSK6,验收,yànshōu,yànshōu,periksa dan kemudian terima (I.E. menerima barang,memeriksa dan menerima hasil/barang setelah verifikasi,curated_high_confidence
+hsk6-2116,HSK6,摇滚,yáogǔn,yáogǔn,Rock and Roll.,musik rock; rock and roll,curated_high_confidence
+hsk6-2117,HSK6,遥控,yáokòng,yáokòng,Remote Control.,Remote Control,normalization
+hsk6-2120,HSK6,要命,yàomìng,yàomìng,menyebabkan kematian seseorang; sangat; sangat; menakutkan; gangguan,menyebabkan kematian seseorang; sangat; menakutkan; gangguan,normalization
+hsk6-2123,HSK6,野蛮,yěmán,yěmán,biadab; biadab; kejam; liar,biadab; kejam; liar,normalization
+hsk6-2126,HSK6,一度,yídù,yídù,untuk sementara waktu; pada satu waktu; satu kali; satu kali,untuk sementara waktu; pada satu waktu; satu kali,normalization
+hsk6-2134,HSK6,一向,yíxiàng,yíxiàng,sepanjang; sepanjang waktu; selalu; selalu,sepanjang; sepanjang waktu; selalu,normalization
+hsk6-2137,HSK6,依据,yījù,yījù,berdasarkan; dasar; dasar,berdasarkan; dasar,normalization
+hsk6-2138,HSK6,依靠,yīkào,yīkào,bergantung pada; bergantung pada,bergantung pada,normalization
+hsk6-2139,HSK6,依赖,yīlài,yīlài,bergantung pada; bergantung pada,bergantung pada,normalization
+hsk6-2140,HSK6,依托,yītuō,yītuō,bergantung pada; bergantung pada,bergantung pada,normalization
+hsk6-2143,HSK6,遗产,yíchǎn,yíchǎn,warisan; warisan,warisan,normalization
+hsk6-2151,HSK6,以至,yǐzhì,yǐzhì,ke; hingga; sedemikian rupa untuk ...,ke; hingga; sedemikian rupa untuk,normalization
+hsk6-2156,HSK6,意识,yìshi,yìshi,menyadari; kesadaran; kesadaran; nalar,menyadari; kesadaran; nalar,normalization
+hsk6-2157,HSK6,意图,yìtú,yìtú,maksud; maksud; bermaksud,maksud; bermaksud,normalization
+hsk6-2165,HSK6,音响,yīnxiǎng,yīnxiǎng,"(Elektronik) speaker; akustik; Sound Field (I.E., di kamar atau teater)",perangkat audio; pengeras suara; tata suara; akustik,curated_high_confidence
+hsk6-2168,HSK6,引用,yǐnyòng,yǐnyòng,mengutip; mengutip,mengutip,normalization
+hsk6-2177,HSK6,婴儿,yīng'ér,yīng'ér,Bayi Bayi.,Bayi Bayi,normalization
+hsk6-2181,HSK6,应邀,yìngyāo,yìngyāo,Di Undangan SB.,atas undangan; memenuhi undangan,curated_high_confidence
+hsk6-2182,HSK6,拥护,yōnghù,yōnghù,mendukung; mendukung,mendukung,normalization
+hsk6-2183,HSK6,拥有,yōngyǒu,yōngyǒu,memiliki; memiliki,memiliki,normalization
+hsk6-2189,HSK6,用户,yònghù,yònghù,pengguna; konsumen; pelanggan; pelanggan,pengguna; konsumen; pelanggan,normalization
+hsk6-2190,HSK6,优胜劣汰,yōushèngliètài,yōushèngliètài,Survival of the fittest,"yang unggul bertahan, yang lemah tersisih; seleksi berdasarkan daya saing",curated_high_confidence
+hsk6-2200,HSK6,诱惑,yòuhuò,yòuhuò,menggoda; godaan; menarik; memancing; menarik,menggoda; godaan; menarik; memancing,normalization
+hsk6-2201,HSK6,渔民,yúmín,yúmín,nelayan; Fisher Folk.,nelayan; Fisher Folk,normalization
+hsk6-2208,HSK6,玉,yù,yù,Jade (Kangxi Radikal 96),giok; jade,curated_high_confidence
+hsk6-2210,HSK6,预期,yùqī,yùqī,mengharapkan; mengharapkan; antisipasi.,mengharapkan; antisipasi,normalization
+hsk6-2212,HSK6,预先,yùxiān,yùxiān,sebelumnya; sebelumnya,sebelumnya,normalization
+hsk6-2222,HSK6,园林,yuánlín,yuánlín,taman; Taman; lanskap,taman; lanskap,normalization
+hsk6-2234,HSK6,运算,yùnsuàn,yùnsuàn,(operasi matematika,operasi/perhitungan matematika,curated_high_confidence
+hsk6-2247,HSK6,在意,zài yì,zài yì,peduli; pikiran; peduli,peduli; pikiran,normalization
+hsk6-2249,HSK6,暂且,zànqiě,zànqiě,untuk saat ini; untuk saat ini; untuk sementara,untuk saat ini; untuk sementara,normalization
+hsk6-2252,HSK6,遭受,zāoshòu,zāoshòu,menderita; menderita; dikenakan (sesuatu yang disayangkan),menderita; dikenakan (sesuatu yang disayangkan),normalization
+hsk6-2266,HSK6,诈骗,zhàpiàn,zhàpiàn,menipu; menipu; pemerasan,menipu; pemerasan,normalization
+hsk6-2269,HSK6,沾光,zhān guāng,zhān guāng,berjemur dalam cahaya; manfaat dari asosiasi dengan sth; memantulkan kemuliaan,mendapat manfaat karena hubungan dengan orang/hal lain,curated_high_confidence
+hsk6-2277,HSK6,占领,zhànlǐng,zhànlǐng,menempati (wilayah); menangkap; menangkap,menempati (wilayah); menangkap,normalization
+hsk6-2289,HSK6,沼泽,zhǎozé,zhǎozé,rawa; rawa; Glade; Wetlands.,rawa; Glade; Wetlands,normalization
+hsk6-2290,HSK6,照样,zhàoyàng,zhàoyàng,seperti sebelumnya; (sama seperti biasanya,tetap seperti biasa; sama seperti sebelumnya,curated_high_confidence
+hsk6-2305,HSK6,阵地,zhèndì,zhèndì,posisi; Battlefront.,posisi; Battlefront,normalization
+hsk6-2312,HSK6,镇静,zhènjìng,zhènjìng,tenang; dingin; tenang,tenang; dingin,normalization
+hsk6-2316,HSK6,争气,zhēng qì,zhēng qì,bekerja keras untuk sth; bertekad untuk tidak jatuh pendek,berusaha membuktikan kemampuan; berjuang agar tidak mengecewakan,curated_high_confidence
+hsk6-2330,HSK6,正宗,zhèngzōng,zhèngzōng,"otentik, ortodoks; sekolah tua.","otentik, ortodoks; sekolah tua",normalization
+hsk6-2333,HSK6,郑重,zhèngzhòng,zhèngzhòng,serius; serius,serius,normalization
+hsk6-2344,HSK6,枝,zhī,zhī,"cabang; ranting; (MW untuk tongkat, batang, pensil)","cabang; ranting; (kata bantu bilangan untuk tongkat, batang, pensil)",normalization
+hsk6-2359,HSK6,指定,zhǐdìng,zhǐdìng,menunjuk; menunjuk,menunjuk,normalization
+hsk6-2375,HSK6,致使,zhìshǐ,zhìshǐ,sebab; HASIL IN.,menyebabkan; mengakibatkan,curated_high_confidence
+hsk6-2382,HSK6,中央,zhōngyāng,zhōngyāng,pusat; Tengah; Tengah,pusat; Tengah,normalization
+hsk6-2386,HSK6,终究,zhōngjiū,zhōngjiū,pada akhirnya; Bagaimanapun dikatakan dan dilakukan; pada akhirnya,pada akhirnya; Bagaimanapun dikatakan dan dilakukan,normalization
+hsk6-2388,HSK6,终止,zhōngzhǐ,zhōngzhǐ,berhenti; berhenti; hentikan (legal),berhenti; hentikan (legal),normalization
+hsk6-2394,HSK6,种植,zhòngzhí,zhòngzhí,tanaman; tumbuh; tanaman,tanaman; tumbuh,normalization
+hsk6-2396,HSK6,舟,zhōu,zhōu,Perahu (Kangxi Radikal 137),perahu,curated_high_confidence
+hsk6-2399,HSK6,周密,zhōumì,zhōumì,teliti; hati-hati; teliti,teliti; hati-hati,normalization
+hsk6-2404,HSK6,粥,zhōu,zhōu,bubur; bubur; bubur,bubur,normalization
+hsk6-2405,HSK6,昼夜,zhòuyè,zhòuyè,siang dan malam; terus menerus tanpa stop.,siang dan malam; terus menerus tanpa stop,normalization
+hsk6-2407,HSK6,株,zhū,zhū,tangkai; akar; belalai; (MW untuk tanaman),tangkai; akar; belalai; (kata bantu bilangan untuk tanaman),normalization
+hsk6-2412,HSK6,主管,zhǔguǎn,zhǔguǎn,"orang yang bertanggung jawab atas (posisi, dll.); memimpin; Chief Operating Officer (COO)",penanggung jawab; memimpin/mengelola; supervisor,curated_high_confidence
+hsk6-2413,HSK6,主流,zhǔliú,zhǔliú,aliran utama (dari sungai); Poin penting.,aliran utama (dari sungai); Poin penting,normalization
+hsk6-2415,HSK6,主义,zhǔyì,zhǔyì,#NAME?,paham; ideologi; -isme,curated_high_confidence
+hsk6-2422,HSK6,注视,zhùshì,zhùshì,perhatikan dengan penuh perhatian; menatap; menatap,perhatikan dengan penuh perhatian; menatap,normalization
+hsk6-2437,HSK6,转折,zhuǎnzhé,zhuǎnzhé,titik balik; bergeser dalam tren acara; PLOT PILIH DALAM BUKU,titik balik; perubahan arah; alur berbalik (plot twist),curated_high_confidence
+hsk6-2447,HSK6,幢,zhuàng,zhuàng,"(MW untuk rumah, bangunan); tenda","(kata bantu bilangan untuk rumah, bangunan); tenda",normalization
+hsk6-2451,HSK6,准则,zhǔnzé,zhǔnzé,prinsip; standar atau norma; kriteria.,prinsip; standar atau norma; kriteria,normalization
+hsk6-2457,HSK6,姿态,zītài,zītài,sikap; sikap; pendirian,sikap; pendirian,normalization
+hsk6-2463,HSK6,滋味,zīwèi,zīwèi,rasa; rasa; cara seseorang merasa,rasa; cara seseorang merasa,normalization
+hsk6-2464,HSK6,子弹,zǐdàn,zǐdàn,peluru; peluru,peluru,normalization
+hsk6-2469,HSK6,自主,zìzhǔ,zìzhǔ,Mandiri; untuk bertindak untuk diri sendiri; Autonomous.,Mandiri; untuk bertindak untuk diri sendiri; Autonomous,normalization
+hsk6-2471,HSK6,宗旨,zōngzhǐ,zōngzhǐ,tujuan; objektif; tujuan; sasaran,tujuan; objektif; sasaran,normalization
+hsk6-2473,HSK6,踪迹,zōngjì,zōngjì,trek; jejak; tapak; jejak; sisa,trek; jejak; tapak; sisa,normalization
+hsk6-2477,HSK6,走廊,zǒuláng,zǒuláng,koridor; Hallway.,koridor; Hallway,normalization
+hsk6-2482,HSK6,足以,zúyǐ,zúyǐ,cukup untuk ...; begitu banyak sehingga; cukup,cukup untuk; begitu banyak sehingga; cukup,normalization
+hsk6-2483,HSK6,阻碍,zǔ'ài,zǔ'ài,menghalangi; menghalangi; menghalangi,menghalangi,normalization
+hsk6-2487,HSK6,祖国,zǔguó,zǔguó,tanah air; tanah air; tanah air,tanah air,normalization

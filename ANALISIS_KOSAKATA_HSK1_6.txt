@@ -1,0 +1,27 @@
+ANALISIS KOSAKATA HSK 1-6
+===============================
+
+Total entri: 5001
+Pembagian: HSK1=150, HSK2=151, HSK3=300, HSK4=600, HSK5=1300, HSK6=2500
+
+VALIDASI STRUKTUR
+- Pinyin kosong: 0
+- Terjemahan English kosong: 0
+- Terjemahan Indonesia kosong: 0
+- Contoh kalimat terisi pada tabel sumber: 0 dari 5001
+- Kolom contoh kalimat pada PDF tersedia sebagai header, tetapi seluruh baris hasil ekstraksi tabel kosong. Aplikasi tidak mengarang contoh dan menandainya sebagai tidak tersedia pada sumber.
+
+DUPLIKASI LINTAS LEVEL
+- Hanzi yang muncul di lebih dari satu level: 6
+- 喂: HSK1 no. 110 (wèi), HSK6 no. 1886 (wèi, wéi)
+- 长: HSK2 no. 9 (cháng, zhǎng), HSK3 no. 278 (cháng, zhǎng)
+- 得: HSK2 no. 19 (de), HSK4 no. 85 (de)
+- 等: HSK2 no. 20 (děng), HSK4 no. 87 (děng)
+- 过: HSK2 no. 35 (guò), HSK3 no. 90 (guò)
+- 还: HSK2 no. 36 (hái), HSK3 no. 101 (hái)
+
+CATATAN KUALITAS DATA
+- Terjemahan Indonesia dan English dipertahankan dari PDF sumber, termasuk beberapa frasa yang terdengar literal atau kurang alami.
+- Aplikasi hanya menormalkan spasi/baris agar tidak mengubah substansi sumber secara diam-diam.
+- Entri dipilah berdasarkan judul level dan rentang halaman: HSK1 halaman 1-4, HSK2 5-8, HSK3 9-15, HSK4 16-29, HSK5 30-62, HSK6 63-131.
+- File JSON dan CSV disediakan agar materi mudah diedit, diaudit, atau diimpor ke sistem lain.

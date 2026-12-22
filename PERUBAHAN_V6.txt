@@ -1,0 +1,29 @@
+PERUBAHAN V6 BERDASARKAN PERMINTAAN
+===================================
+
+1. BAGIAN KOSAKATA
+Sebelumnya:
+- Satu kartu kosakata besar ditampilkan satu per satu.
+
+Sekarang:
+- Hanzi ditampilkan dalam kotak-kotak berbaris seperti referensi gambar.
+- Desktop lebar: sampai 10 kolom.
+- HP: 4-5 kolom agar mudah disentuh.
+- 100 kata per halaman untuk menghindari render ribuan tombol sekaligus.
+- Ketuk Hanzi untuk membuka detail di panel belajar.
+- Pinyin, arti Indonesia, audio guru, status Sudah Kuasai/Belum Paham, sumber, dan panduan nada tetap tersedia.
+
+2. PEMBELAJARAN UJIAN
+- Latihan per bagian Menyimak/Membaca/Menulis tetap tersedia dengan feedback langsung bila mode Latihan dipilih.
+- Ditambahkan Simulasi Ujian Lengkap menggunakan soal paket yang ada di aplikasi.
+- Simulasi tidak membuat soal acak baru dan tidak mengganti isi soal.
+- Urutan mengikuti nomor soal paket asli.
+- Rekaman paket digunakan pada bagian Menyimak.
+- Kunci tidak ditampilkan selama simulasi.
+- Setelah selesai, peserta memperoleh hasil dan dapat meninjau jawaban.
+
+3. EFISIENSI HP
+- Data tetap lazy-loaded.
+- Kosakata hanya merender 100 item per halaman.
+- Audio preload tetap none.
+- Navigasi soal dan tombol aksi sudah disesuaikan untuk layar kecil.

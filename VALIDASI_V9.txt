@@ -1,0 +1,19 @@
+VALIDASI TSINGSHAN MANDARIN V9
+
+Kosakata: 5001 entri
+- HSK1: 150
+- HSK2: 151
+- HSK3: 300
+- HSK4: 600
+- HSK5: 1300
+- HSK6: 2500
+CSV detail: 5001 baris
+Paket ujian HSK3-5: 18
+Total soal: 1680
+Duplicate HTML ID: 0
+Search mode: Hanzi / Pinyin / Indonesia / Semua bidang
+Master V4: ID, urutan, level, nomor, Hanzi, sourcePage identik
+Service Worker: V9, network-first untuk HTML/navigasi dan file kode/data
+JavaScript: seluruh file lulus node --check
+
+STATUS: LULUS

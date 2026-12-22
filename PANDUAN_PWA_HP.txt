@@ -1,0 +1,40 @@
+PANDUAN INSTALL PWA & PENYIMPANAN DATA DI HP
+=============================================
+
+SEBELUM INSTALL
+1. Website harus dibuka melalui HTTPS. GitHub Pages sudah menggunakan HTTPS.
+2. Jangan menguji PWA hanya melalui file:// karena Service Worker tidak aktif pada mode tersebut.
+3. Setelah deploy versi baru, reload website sekali untuk mengambil Service Worker terbaru.
+
+ANDROID (CHROME/EDGE)
+1. Buka URL GitHub Pages.
+2. Tekan tombol "Install App" pada aplikasi.
+3. Jika prompt tidak muncul: menu browser (⋮) > Install app / Tambahkan ke layar utama.
+4. Buka aplikasi dari home screen.
+5. Pada dashboard tekan "Lindungi Data di HP".
+6. Pilih paket ujian lalu tekan "Unduh Paket Terpilih untuk Offline" jika paket tersebut perlu dipakai tanpa internet.
+
+IPHONE/IPAD (SAFARI)
+1. Buka URL GitHub Pages di Safari.
+2. Tekan Share / Bagikan.
+3. Pilih Add to Home Screen / Tambahkan ke Layar Utama.
+4. Tekan Add / Tambah.
+5. Jalankan aplikasi dari icon Tsingshan Mandarin di home screen.
+6. Tekan "Lindungi Data di HP" jika fitur tersedia pada versi Safari/iOS yang digunakan.
+
+DATA YANG TERSIMPAN LOKAL
+- Status penguasaan kosakata.
+- Bank kesalahan kosakata.
+- Progres latihan yang sedang berjalan.
+- Hasil latihan dan simulasi ujian.
+- Bank kesalahan ujian per paket.
+- Riwayat revisi yang masih aktif.
+
+OFFLINE
+- App shell dan data kosakata disimpan oleh Service Worker.
+- Paket ujian offline menyimpan data soal, gambar, dan audio paket terpilih.
+- PDF bersifat online-first dan tidak otomatis masuk paket offline.
+- Menghapus cache paket offline tidak menghapus progres/revisi.
+
+PERINGATAN
+Jangan memakai menu browser "Clear site data", "Clear storage", atau menghapus seluruh data aplikasi jika progres harus dipertahankan. Penyimpanan ini bersifat lokal dan belum memiliki sinkronisasi akun/cloud.

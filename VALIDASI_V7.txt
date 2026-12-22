@@ -1,0 +1,30 @@
+VALIDASI V7 PWA
+===============
+
+Validasi statis yang dilakukan:
+- manifest.webmanifest: JSON valid.
+- JavaScript: seluruh assets/js/*.js, service-worker.js, data/exam-catalog.js, dan 18 data/exams/*.js lulus node --check.
+- HTML: tidak ditemukan duplicate id.
+- Referensi src/href lokal pada index.html tersedia.
+- Seluruh entry app-shell Service Worker tersedia.
+- Icon PWA tersedia pada ukuran 192x192, 512x512, dan Apple 180x180.
+- Struktur HSK tetap: ujian HSK 3-5, tanpa ujian HSK 6; kosakata HSK 1-6 tetap tersedia.
+
+Catatan pengujian deployment:
+PWA install prompt, persistent-storage grant, dan behavior cache final tetap harus smoke-test pada URL HTTPS GitHub Pages karena keputusan instalasi/persistent storage bergantung pada browser dan OS pengguna.
+
+HASIL VALIDASI OTOMATIS TERAKHIR
+--------------------------------
+- catalog_version: 7.0.0-pwa-offline-storage
+- packages: 18 (HSK3=6, HSK4=6, HSK5=6)
+- total_questions: 1.680
+- exam_hsk6: false
+- vocabulary: 5.001
+- manifest_valid: true
+- duplicate_html_ids: []
+- missing_html_refs: []
+- missing_catalog_refs: []
+- missing_exam_assets: []
+- index_alias_identical: true
+- icon sizes: 192x192, 512x512, Apple 180x180
+- JavaScript syntax: LULUS

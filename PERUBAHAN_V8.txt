@@ -1,0 +1,30 @@
+TSINGSHAN MANDARIN V8 · GRAMMAR + VOCABULARY AUDIT
+====================================================
+
+KONTEN YANG DIKUNCI
+- Ujian HSK 3-5 tetap 18 paket / 1.680 soal.
+- Tidak ada soal ujian HSK 6.
+- Kosakata HSK 1-6 tetap 5.001 entri: HSK1 150, HSK2 151, HSK3 300, HSK4 600, HSK5 1.300, HSK6 2.500.
+- GitHub Actions menjalankan scripts/validate_content.py untuk menolak perubahan tidak sengaja pada file soal dan dataset kosakata.
+
+AUDIT KOSAKATA
+- Seluruh 5.001 entri melewati normalisasi struktur dan QA otomatis.
+- HSK1 (150 entri) dikurasi ulang penuh untuk arti Bahasa Indonesia yang lebih alami.
+- Kesalahan mesin/format berkeyakinan tinggi di HSK2-HSK6 diperbaiki.
+- 1.097 entri berubah dari sumber V7, termasuk deduplikasi gloss, penghapusan metadata Kangxi yang tidak relevan untuk arti, perbaikan tanda kurung/pipe, dan koreksi semantik yang jelas.
+- Typo pinyin yang jelas seperti 哪 nǎa -> nǎ diperbaiki.
+- Tidak ada entri kosakata yang dihapus atau ditambah.
+- Laporan perubahan: data/vocabulary-audit-report.csv
+
+GRAMMAR
+- Menu baru: 语法 · Grammar.
+- 46 pola grammar praktis HSK1-HSK5 dengan 92 contoh kalimat orisinal.
+- Pencarian, filter level, filter progres, tombol audio, dan status “Sudah Dipahami”.
+- Progres grammar disimpan pada localStorage + backup IndexedDB melalui TsingshanStorage.
+- Rujukan: Chinese Grammar Wiki/AllSet, Peking University Modern Chinese Construction Database, North China University of Technology untuk 的地得, dan CC-CEDICT untuk rujukan leksikal.
+- Contoh kalimat dibuat khusus untuk aplikasi dan tidak disalin dari sumber.
+
+PWA
+- Grammar JS/data ditambahkan ke shell cache PWA.
+- Service Worker version dinaikkan ke v8-grammar-vocab-audit.
+- Shortcut PWA baru: Belajar Grammar.

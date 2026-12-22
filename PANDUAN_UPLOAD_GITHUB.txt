@@ -1,0 +1,3 @@
+Tsingshan Mandarin diterbitkan dari cabang main pada Eco301096/EternalTshingshangroup.
+Perbarui salinan lokal dari GitHub sebelum mengedit. Ekstrak paket jika perlu, pertahankan susunan folder dan letakkan index.html di akar repositori. Gunakan Git atau GitHub Desktop agar rekaman besar ikut terkirim. Jangan memasukkan berkas ZIP atau cadangan ke situs.
+Lihat README.md dan PANDUAN_GITHUB_DAN_LOGIN.md untuk pemeriksaan dan langkah pemeliharaan.

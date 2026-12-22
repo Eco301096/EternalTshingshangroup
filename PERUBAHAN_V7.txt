@@ -1,0 +1,17 @@
+PERUBAHAN V7 - PWA, OFFLINE PACKAGE, PERSISTENT REVISION STORAGE
+===============================================================
+
+- Upgrade manifest PWA dengan id, scope, start_url, icon 192/512, apple-touch-icon, kategori, dan shortcut.
+- Tambah tombol Install App serta bantuan instalasi Android/iPhone.
+- Tambah halaman status PWA: instalasi, offline engine, jaringan, penggunaan storage.
+- Tambah assets/js/storage.js untuk dual persistence: localStorage + IndexedDB backup.
+- Tambah permintaan navigator.storage.persist() melalui tombol "Lindungi Data di HP".
+- Service Worker V7 mem-precache core app dan 5.001 kosakata.
+- Tambah download offline per paket HSK yang dipilih: data soal + gambar + audio.
+- Tambah dukungan HTTP Range 206 untuk MP3 yang sudah dicache.
+- Cache paket dapat dibersihkan tanpa menghapus data belajar.
+- Tambah Bank Kesalahan Ujian persisten per paket.
+- Kesalahan ujian memiliki wrongCount, lastWrongAt, lastUserAnswer, correctStreak, resolved.
+- Soal kesalahan dianggap terselesaikan setelah benar dua kali berturut-turut.
+- Tombol Hapus Hasil tidak menghapus Bank Kesalahan.
+- Progress/storage key V6 dipertahankan agar data versi sebelumnya tetap kompatibel.

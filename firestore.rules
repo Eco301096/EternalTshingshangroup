@@ -1,0 +1,20 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /learners/{uid}/progress/{part} {
+      function owner() {
+        return request.auth != null && request.auth.uid == uid
+          && request.auth.token.firebase.sign_in_provider == 'google.com'
+          && part.matches('vocab|grammar|radical|exam');
+      }
+      allow get: if owner();
+      allow create, update: if owner()
+        && request.resource.data.keys().hasOnly(['items', 'version', 'saved'])
+        && request.resource.data.version == 1
+        && request.resource.data.saved == request.time
+        && request.resource.data.items is string
+        && request.resource.data.items.size() <= 850000;
+      allow delete: if owner();
+    }
+  }
+}

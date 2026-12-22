@@ -1,0 +1,33 @@
+VALIDASI TSINGSHAN MANDARIN V6 GRID & SIMULASI
+==============================================
+
+STATUS STRUKTURAL: LULUS
+
+RINGKASAN DATA
+- Paket ujian: 18
+- Total butir ujian: 1.680
+- HSK 3: 6 paket / 480 butir
+- HSK 4: 6 paket / 600 butir
+- HSK 5: 6 paket / 600 butir
+- HSK 6 ujian: 0 paket
+- Kosakata HSK 1-6: 5.001 entri
+
+VALIDASI V6
+- Grid kosakata tersedia pada index.html.
+- Grid memakai pagination 100 kosakata per halaman.
+- Layout kosakata responsif sampai 4 kolom pada HP kecil dan sampai 10 kolom pada desktop lebar.
+- Detail Hanzi/pinyin/arti/audio/mastery tetap tersedia.
+- Menu Simulasi Ujian Lengkap tersedia.
+- Simulasi mengambil seluruh questions dari paket yang sedang dipilih.
+- Urutan nomor soal tetap mengikuti nomor paket.
+- Audio hanya muncul pada soal dengan section=listening.
+- Mode simulasi memakai mode exam sehingga feedback/kunci tidak bocor selama pengerjaan.
+- Hasil simulasi disimpan dengan breakdown listening/reading/writing.
+- Tidak ada duplicate id pada index.html.
+- Semua resource lokal yang dirujuk index.html tersedia.
+- Seluruh file JavaScript lulus node --check.
+- Katalog hanya berisi HSK3, HSK4, dan HSK5.
+- Data kosakata terverifikasi 5.001 entri.
+
+QA PERANGKAT
+- Lakukan pengujian akhir pada URL GitHub Pages dari Android dan iPhone untuk audio, SpeechSynthesis, service worker, dan perilaku sticky controls.

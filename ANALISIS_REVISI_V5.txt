@@ -1,0 +1,35 @@
+ANALISIS REVISI V5 - MOBILE & PERFORMANCE
+=========================================
+
+MASALAH V4 YANG DITEMUKAN
+1. index.html sekitar 2,17 MB karena seluruh data ujian dan 5.001 kosakata ditanam langsung ke HTML.
+2. File HTML utama diduplikasi sehingga menambah ukuran paket tanpa manfaat runtime.
+3. Navigasi mobile memakai tab horizontal panjang dan sulit dipahami pada layar kecil.
+4. Navigasi nomor soal dapat menampilkan puluhan sampai 100 tombol sekaligus sehingga mendorong konten soal jauh ke bawah.
+5. Feedback kuis kosakata menggunakan class CSS yang tidak sesuai sehingga dapat tidak tampil.
+6. Beberapa variabel CSS lama tidak terdefinisi (--line dan --yellow-500).
+7. Progress bar kosakata memakai elemen span yang tidak terkena rule progress-fill.
+8. Data seluruh paket ujian masuk memori sejak halaman pertama dibuka walaupun pengguna hanya mengerjakan satu paket.
+
+SOLUSI V5
+- Menghapus seluruh paket ujian HSK 6 dan aset ujian terkait.
+- Memisahkan metadata paket dan soal per paket.
+- Lazy-loading soal per paket dan data kosakata.
+- Memindahkan CSS/JavaScript keluar dari HTML agar dapat di-cache browser.
+- Menambahkan menu mobile, touch target >= 44-48 px, navigasi soal scrollable, dan sticky action bar.
+- Menambahkan shortcut alur belajar pada dashboard.
+- Mempertahankan localStorage lama untuk kompatibilitas progres.
+- Menambahkan manifest dan service worker untuk penggunaan melalui GitHub Pages.
+
+HASIL
+- Runtime awal sekitar 84 KB untuk HTML + CSS + JS inti + katalog, sebelum aset gambar/audio.
+- index.html turun menjadi sekitar 16 KB.
+- Paket proyek turun dari sekitar 125 MB menjadi sekitar 86 MB terutama karena penghapusan aset ujian HSK 6.
+- 18 paket HSK 3-5 tetap lengkap dengan total 1.680 butir.
+- 5.001 kosakata HSK 1-6 tetap dipertahankan.
+
+ADDENDUM V6
+===========
+- Vocabulary flashcard tunggal diubah menjadi grid browser responsif dengan pagination 100 item.
+- Ditambahkan full-package exam simulation menggunakan data soal paket yang sudah ada, tanpa feedback sebelum submit.
+- Result engine mendukung hasil simulasi terpisah dan breakdown per section.

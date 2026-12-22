@@ -1,0 +1,5 @@
+VALIDASI V10 — LULUS
+OK: OK: 18 paket HSK3-5 / 1680 soal; 5001 kosakata HSK1-6; 46 pola grammar.
+OK: Susun kalimat terdeteksi: 138 (HSK3=30, HSK4=60, HSK5=48).
+OK: Soal menulis yang tetap input/manual: input Hanzi=30, manual review=42.
+OK: HTML ID unik, semua media paket tersedia, manifest/PWA shell valid, CSS variable lengkap, seluruh JS lolos syntax check.

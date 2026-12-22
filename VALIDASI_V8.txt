@@ -1,0 +1,38 @@
+VALIDASI V8 · 2026-08-28
+========================
+
+CONTENT INTEGRITY
+OK · 18 paket ujian HSK 3-5
+OK · 1.680 soal ujian total
+OK · Tidak ada file paket ujian HSK 6
+OK · SHA-256 setiap file soal HSK 3-5 dikunci di data/content-lock.json
+OK · 5.001 kosakata HSK 1-6 dipertahankan
+OK · HSK1=150, HSK2=151, HSK3=300, HSK4=600, HSK5=1.300, HSK6=2.500
+OK · Dataset vocabulary runtime + JSON dikunci
+
+VOCABULARY AUDIT
+OK · 1.097 entri diperbaiki/ dinormalisasi dari baseline V7
+OK · HSK1 150 entri dikurasi ulang penuh
+OK · 0 tanda kurung tidak seimbang
+OK · 0 metadata Kangxi radical/radikal tertinggal di arti Indonesia
+OK · 0 separator pipe mentah tertinggal di arti Indonesia
+OK · typo pinyin berkeyakinan tinggi diperbaiki
+
+GRAMMAR
+OK · 46 pola grammar HSK1-HSK5
+OK · 92 contoh kalimat orisinal
+OK · pencarian/filter/progres/audio tersedia
+OK · progres grammar masuk localStorage + backup IndexedDB
+OK · sumber rujukan disertakan di aplikasi
+
+PWA / STATIC APP
+OK · service-worker.js syntax valid
+OK · manifest.webmanifest JSON valid
+OK · grammar-data.js dan grammar.js masuk shell cache
+OK · semua JavaScript lulus node --check
+OK · index.html tanpa duplicate id
+OK · mirror TSINGSHAN_MANDARIN_HSK1_6.html identik dengan index.html
+OK · HTTP smoke test: index, grammar JS/data, vocab data, service worker, manifest -> 200
+
+GitHub Action: .github/workflows/content-integrity.yml
+Validator: scripts/validate_content.py

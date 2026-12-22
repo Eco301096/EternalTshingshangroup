@@ -1,0 +1,14 @@
+TSINGSHAN MANDARIN V10 — PERUBAHAN UTAMA
+
+1. Hanya soal writing “susun kalimat” yang diubah menjadi tombol potongan Hanzi.
+2. 138 soal terdeteksi dan diverifikasi: HSK3=30, HSK4=60, HSK5=48.
+3. 30 soal ketik Hanzi dan 42 soal manual-review tetap menggunakan input tulisan.
+4. Isi 18 paket HSK3–5 / 1.680 soal tidak diubah.
+5. Kosakata HSK1–6 tetap 5.001 entri.
+6. Navigasi nomor soal HP dibuat horizontal agar tidak memenuhi layar.
+7. Layout sentence builder responsif untuk HP, tablet, laptop, dan desktop.
+8. Matching game dikunci setelah waktu habis.
+9. Shortcut panah kosakata tidak mengganggu kotak pencarian.
+10. CSS variable dan perlindungan horizontal overflow diperbaiki.
+11. Service Worker cache dinaikkan ke V10.
+12. Renderer sentence builder tidak dikunci ke HSK3–5; paket resmi tambahan dapat memakai renderer yang sama setelah dimasukkan ke data katalog.
