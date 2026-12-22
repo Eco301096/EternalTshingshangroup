@@ -1,0 +1,35 @@
+name: Content Integrity
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate locked HSK and vocabulary content
+        run: python scripts/validate_v10.py
+      - name: Check study material, matching game, exams and sync
+        run: |
+          node --check assets/js/exam.js
+          node --check assets/js/vocab.js
+          node --check assets/js/grammar.js
+          node --check assets/js/pwa.js
+          node --check assets/js/storage.js
+          node --check assets/js/auth.js
+          node scripts/test_grammar.js
+          node scripts/test_target.js
+          node scripts/test_sync.js
+          node scripts/test_profiles_and_matching.js
+          node scripts/audit_usage_coverage.js
+          node --check service-worker.js
