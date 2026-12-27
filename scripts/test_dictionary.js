@@ -34,6 +34,31 @@ assert.equal(index.search('',{level:'HSK7-9'}).length,5585);
 assert.ok(index.search('广场在城市的中心').some(w=>w.hanzi==='中心'));
 assert.deepEqual([...new Set(index.terms.get('与').uses.map(x=>x.bacaan))],['yǔ','yù','yú']);
 assert.equal(index.terms.get('担').sources.map(w=>w.pinyin).join(','),'dān,dàn');
+// A reading in the heading must have an example in the correct group.
+for (const w of index.list.filter(w=>!w.review&&w.pinyin.includes(','))) {
+ for(const p of w.pinyin.split(', '))assert.ok(w.uses.some(u=>u.bacaan===p),w.hanzi+' '+p);
+ for(const u of w.uses){
+  const spoken=u.pinyin.toLowerCase().replace(/\s/g,'');
+  if(w.hanzi==='发'&&u.hanzi.includes('头发')&&spoken.includes('tóufa'))continue;
+  assert.ok(spoken.includes(u.bacaan),u.hanzi+' '+u.pinyin+' '+u.bacaan);
+ }
+}
+const advanced=extra.advanced;
+for(const s of advanced) {
+ if(s.example){
+  const ex=s.example;
+  assert.ok(ex.hanzi.includes(s.hanzi)&&ex.indonesia.trim()&&ex.pinyin.trim(),s.id);
+ }
+ if(index.terms.get(s.hanzi).sources.filter(v=>v.level==='HSK7-9').length>1)assert.ok(s.example,s.id);
+}
+for(const [q,h] of [['kandang ternak','圈'],['她有正当的理由','正当'],['粉丝们在剧院门口','粉丝'],['薑','姜'],['鍾','钟'],['鐘','钟']]){
+ assert.ok(index.search(q,{level:'HSK7-9'}).some(w=>w.hanzi===h),q);
+}
+assert.equal(index.terms.get('俩').pinyin,'liǎ');
+assert.deepEqual(index.terms.get('担').uses.map(u=>u.bacaan),['dān','dàn']);
+assert.equal(index.terms.get('切').uses[0].bacaan,'qiē');
+assert.equal(index.terms.get('拧').uses[0].bacaan,'nǐng');
+assert.match(advanced[5261].indonesia,/sah/);
 assert.ok(index.terms.get('能力').related.length>=22);
 assert.ok(index.terms.get('爱护').indonesia.includes('melindungi'));
 assert.ok(!index.terms.get('爱护').indonesia.includes('merokok'));

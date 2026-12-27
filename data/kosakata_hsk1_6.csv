@@ -37,7 +37,7 @@ hsk1-0035,HSK1,35,汉语,Hànyǔ,bahasa Mandarin; bahasa Tionghoa,1,Kata benda,�
 hsk1-0036,HSK1,36,好,"hǎo, hào",baik atau bagus; selesai atau siap; gemar (hào),1,Kata sifat / Pelengkap hasil / Kata kerja,好
 hsk1-0037,HSK1,37,号,hào,nomor; tanggal,1,Kata benda / Kata bantu tanggal,號
 hsk1-0038,HSK1,38,喝,hē,minum,1,Kata kerja,喝
-hsk1-0039,HSK1,39,和,hé,dan; dengan,1,Kata sambung / Kata depan,和
+hsk1-0039,HSK1,39,和,hé,"dan, dengan, rukun atau harmonis",1,Kata sambung / Kata depan / Kata sifat,和
 hsk1-0040,HSK1,40,很,hěn,sangat,1,Kata keterangan,很
 hsk1-0041,HSK1,41,后面,hòumian,belakang; di belakang,1,Kata benda tempat,後面
 hsk1-0042,HSK1,42,回,huí,"kembali, membalas, kali sebagai satuan kejadian",1,Kata kerja / Kata penggolong,回
@@ -884,7 +884,7 @@ hsk4-0281,HSK4,281,理想,lǐxiǎng,cita-cita; ideal atau memuaskan,22,Kata bend
 hsk4-0282,HSK4,282,力气,lìqi,tenaga fisik,22,Kata benda,力氣
 hsk4-0283,HSK4,283,厉害,lìhai,hebat atau parah,22,Kata sifat,厲害
 hsk4-0284,HSK4,284,例如,lìrú,misalnya,22,Kata keterangan,例如
-hsk4-0285,HSK4,285,俩,liǎng,dua orang (ragam lisan),22,Kata bilangan,倆
+hsk4-0285,HSK4,285,俩,liǎ,"dua orang atau keduanya dalam percakapan, tanpa tambahan 个",22,Kata bilangan,倆
 hsk4-0286,HSK4,286,连,lián,"bahkan, menyambungkan, berturut-turut",22,Kata depan / Kata kerja / Kata keterangan,連
 hsk4-0287,HSK4,287,联系,liánxì,menghubungi; hubungan atau kaitan,22,Kata kerja / Kata benda,聯繫
 hsk4-0288,HSK4,288,凉快,liángkuai,sejuk,22,Kata sifat,涼快
@@ -977,7 +977,7 @@ hsk4-0374,HSK4,374,甚至,shènzhì,bahkan,24,Kata keterangan,甚至
 hsk4-0375,HSK4,375,生活,shēnghuó,kehidupan; hidup atau tinggal,24,Kata benda / Kata kerja,生活
 hsk4-0376,HSK4,376,生命,shēngmìng,nyawa atau kehidupan,24,Kata benda,生命
 hsk4-0377,HSK4,377,生意,shēngyi,usaha atau bisnis,24,Kata benda,生意
-hsk4-0378,HSK4,378,省,shěng,"provinsi, menghemat (shěng), merenungkan diri (xǐng)",24,Kata benda / Kata kerja,省
+hsk4-0378,HSK4,378,省,"shěng, xǐng","provinsi, menghemat (shěng), merenungkan diri (xǐng)",24,Kata benda / Kata kerja,省
 hsk4-0379,HSK4,379,剩,shèng,tersisa,24,Kata kerja,剩
 hsk4-0380,HSK4,380,失败,shībài,gagal; kegagalan,24,Kata kerja / Kata benda,失敗
 hsk4-0381,HSK4,381,失望,shīwàng,kecewa,24,Kata sifat,失望
@@ -1025,7 +1025,7 @@ hsk4-0422,HSK4,422,弹钢琴,tán gāngqín,bermain piano,25,Kata kerja,彈鋼�
 hsk4-0423,HSK4,423,汤,tāng,sup atau kuah,25,Kata benda,湯
 hsk4-0424,HSK4,424,糖,táng,gula atau permen,25,Kata benda,糖
 hsk4-0425,HSK4,425,躺,tǎng,berbaring,25,Kata kerja,躺
-hsk4-0426,HSK4,426,趟,"tàng, tāng",penggolong perjalanan,25,Kata penggolong,趟
+hsk4-0426,HSK4,426,趟,"tàng, tāng","penggolong perjalanan (tàng), mengarungi air dangkal (tāng)",25,Kata penggolong / Kata kerja,趟
 hsk4-0427,HSK4,427,讨论,tǎolùn,"berdiskusi, membahas, diskusi",25,Kata kerja / Penggunaan nominal,討論
 hsk4-0428,HSK4,428,讨厌,tǎoyàn,"tidak menyukai, membenci, menyebalkan",25,Kata kerja / Kata sifat,討厭
 hsk4-0429,HSK4,429,特点,tèdiǎn,ciri khas,25,Kata benda,特點
@@ -1162,7 +1162,7 @@ hsk4-0559,HSK4,559,正好,zhènghǎo,kebetulan atau pas,28,Kata keterangan,正�
 hsk4-0560,HSK4,560,正确,zhèngquè,benar atau tepat,28,Kata sifat,正確
 hsk4-0561,HSK4,561,正式,zhèngshì,resmi atau formal,28,Kata sifat,正式
 hsk4-0562,HSK4,562,证明,zhèngmíng,membuktikan; surat keterangan atau bukti,28,Kata kerja / Kata benda,證明
-hsk4-0563,HSK4,563,之,zhī,partikel penghubung dalam tulisan,28,Partikel,之
+hsk4-0563,HSK4,563,之,zhī,"penghubung dalam tulisan, kata ganti objek dalam bahasa klasik",28,Partikel / Kata ganti,之
 hsk4-0564,HSK4,564,支持,zhīchí,mendukung; dukungan,28,Kata kerja / Kata benda,支持
 hsk4-0565,HSK4,565,知识,zhīshi,pengetahuan,28,Kata benda,知識
 hsk4-0566,HSK4,566,直接,zhíjiē,langsung; langsung atau terus terang,28,Kata keterangan / Kata sifat,直接
@@ -1217,7 +1217,7 @@ hsk5-0014,HSK5,14,傍晚,bàngwǎn,menjelang malam; petang,30,Kata benda waktu /
 hsk5-0015,HSK5,15,包裹,bāoguǒ,membungkus; membalut; paket atau bungkusan,30,Kata kerja / Kata benda,包裹
 hsk5-0016,HSK5,16,包含,bāohán,mengandung; mencakup,30,Kata kerja,包含
 hsk5-0017,HSK5,17,包括,bāokuò,meliputi; mencakup; termasuk,30,Kata kerja,包括
-hsk5-0018,HSK5,18,薄,báo,"tipis (báo), lemah atau sedikit (bó)",30,Kata sifat,薄
+hsk5-0018,HSK5,18,薄,"báo, bó","tipis (báo), lemah atau sedikit (bó)",30,Kata sifat,薄
 hsk5-0019,HSK5,19,宝贝,bǎobèi,barang berharga; harta kesayangan; sayang (sapaan),30,Kata benda / Sapaan / Kata kerja,寶貝
 hsk5-0020,HSK5,20,宝贵,bǎoguì,berharga; bernilai tinggi,30,Kata sifat,寶貴
 hsk5-0021,HSK5,21,保持,bǎochí,menjaga; mempertahankan,30,Kata kerja,保持
@@ -1244,7 +1244,7 @@ hsk5-0041,HSK5,41,毕竟,bìjìng,bagaimanapun juga; pada akhirnya,31,Kata keter
 hsk5-0042,HSK5,42,避免,bìmiǎn,menghindari; mencegah,31,Kata kerja,避免
 hsk5-0043,HSK5,43,编辑,biānjí,menyunting; menyusun; editor atau penyunting,31,Kata kerja / Kata benda,編輯
 hsk5-0044,HSK5,44,鞭炮,biānpào,petasan; serangkaian panjang petasan kecil,31,Kata benda,鞭炮
-hsk5-0045,HSK5,45,便,"biàn, pián",lalu; maka atau langsung (biàn),31,Kata keterangan / Kata sifat,便
+hsk5-0045,HSK5,45,便,"biàn, pián","lalu, praktis (biàn), murah dalam 便宜 (pián)",31,Kata keterangan / Kata sifat / Unsur kata sifat,便
 hsk5-0046,HSK5,46,辩论,biànlùn,berdebat; perdebatan,31,Kata kerja / Kata benda,辯論
 hsk5-0047,HSK5,47,标点,biāodiǎn,tanda baca; membubuhkan tanda baca,31,Kata benda / Kata kerja,標點
 hsk5-0048,HSK5,48,标志,biāozhì,tanda; lambang; menandai,31,Kata benda / Kata kerja,標誌
@@ -1877,7 +1877,7 @@ hsk5-0674,HSK5,674,内科,nèikē,bagian penyakit dalam,46,Kata benda,內科
 hsk5-0675,HSK5,675,嫩,nèn,empuk,46,Kata sifat,嫩
 hsk5-0676,HSK5,676,能干,nénggàn,cakap,46,Kata sifat,能幹
 hsk5-0677,HSK5,677,能源,néngyuán,sumber energi,46,Kata benda,能源
-hsk5-0678,HSK5,678,嗯,ēn,ya tanda setuju,47,Kata seru,嗯
+hsk5-0678,HSK5,678,嗯,ǹg,ya tanda setuju,47,Kata seru,嗯
 hsk5-0679,HSK5,679,年代,niándài,masa atau era,47,Kata benda,年代
 hsk5-0680,HSK5,680,年纪,niánjì,umur,47,Kata benda,年紀
 hsk5-0681,HSK5,681,念,niàn,membaca lantang,47,Kata kerja,念
@@ -1905,7 +1905,7 @@ hsk5-0702,HSK5,702,批准,pīzhǔn,menyetujui secara resmi,47,Kata kerja,批准
 hsk5-0703,HSK5,703,披,pī,menyampirkan,47,Kata kerja,披
 hsk5-0704,HSK5,704,疲劳,píláo,lelah,47,Kata sifat / Kata benda,疲勞
 hsk5-0705,HSK5,705,匹,pǐ,ekor untuk kuda,47,Kata penggolong,匹
-hsk5-0706,HSK5,706,片,"piàn, piān",lembar tipis,47,Kata penggolong / Kata benda,片
+hsk5-0706,HSK5,706,片,"piàn, piān","lembar atau irisan (piàn), film dalam sebutan lisan 片儿 (piān)",47,Kata penggolong / Kata benda,片
 hsk5-0707,HSK5,707,片面,piànmiàn,sepihak,47,Kata sifat,片面
 hsk5-0708,HSK5,708,飘,piāo,melayang,47,Kata kerja,飄
 hsk5-0709,HSK5,709,拼音,pīnyīn,ejaan bunyi Mandarin,48,Kata benda,拼音
@@ -1932,7 +1932,7 @@ hsk5-0729,HSK5,729,启发,qǐfā,inspirasi,48,Kata benda / Kata kerja,啓發
 hsk5-0730,HSK5,730,气氛,qìfēn,suasana,48,Kata benda,氣氛
 hsk5-0731,HSK5,731,汽油,qìyóu,bensin,48,Kata benda,汽油
 hsk5-0732,HSK5,732,谦虚,qiānxū,rendah hati,48,Kata sifat,謙虛
-hsk5-0733,HSK5,733,签,qiān,menandatangani,48,Kata kerja / Kata benda,籤
+hsk5-0733,HSK5,733,签,qiān,"menandatangani, bilah undian, penanda",48,Kata kerja / Kata benda,籤
 hsk5-0734,HSK5,734,前途,qiántú,prospek masa depan,48,Kata benda,前途
 hsk5-0735,HSK5,735,浅,qiǎn,dangkal,48,Kata sifat,淺
 hsk5-0736,HSK5,736,欠,qiàn,berutang,48,Kata kerja,欠
@@ -1940,11 +1940,11 @@ hsk5-0737,HSK5,737,枪,qiāng,senjata api,48,Kata benda,槍
 hsk5-0738,HSK5,738,强调,qiángdiào,menekankan,48,Kata kerja,強調
 hsk5-0739,HSK5,739,强烈,qiángliè,kuat sekali,48,Kata sifat,強烈
 hsk5-0740,HSK5,740,墙,qiáng,dinding,48,Kata benda,牆
-hsk5-0741,HSK5,741,抢,"qiǎng, qiāng",merebut,48,Kata kerja,搶
+hsk5-0741,HSK5,741,抢,"qiǎng, qiāng","merebut, berlomba (qiǎng), membentur dalam ungkapan klasik (qiāng)",48,Kata kerja,搶
 hsk5-0742,HSK5,742,悄悄,qiāoqiāo,diam-diam,48,Kata keterangan,悄悄
 hsk5-0743,HSK5,743,瞧,qiáo,melihat,48,Kata kerja,瞧
 hsk5-0744,HSK5,744,巧妙,qiǎomiào,cerdik,48,Kata sifat,巧妙
-hsk5-0745,HSK5,745,切,"qiē, qiè",memotong,48,Kata kerja,切
+hsk5-0745,HSK5,745,切,"qiē, qiè","memotong (qiē), sungguh-sungguh atau harus dalam nasihat (qiè)",48,Kata kerja / Kata keterangan,切
 hsk5-0746,HSK5,746,亲爱,qīn'ài,"tersayang, umumnya diikuti 的",49,Kata sifat,親愛
 hsk5-0747,HSK5,747,亲切,qīnqiè,ramah dan akrab,49,Kata sifat,親切
 hsk5-0748,HSK5,748,亲自,qīnzì,secara langsung,49,Kata keterangan,親自
@@ -1964,7 +1964,7 @@ hsk5-0761,HSK5,761,趋势,qūshì,kecenderungan,49,Kata benda,趨勢
 hsk5-0762,HSK5,762,取消,qǔxiāo,membatalkan,49,Kata kerja,取消
 hsk5-0763,HSK5,763,娶,qǔ,memperistri,49,Kata kerja,娶
 hsk5-0764,HSK5,764,去世,qùshì,meninggal dunia,49,Kata kerja,去世
-hsk5-0765,HSK5,765,圈,quān,putaran,49,Kata penggolong / Kata benda / Kata kerja,圈
+hsk5-0765,HSK5,765,圈,"quān, juān, juàn","lingkaran, putaran, melingkari (quān), mengurung (juān), kandang (juàn)",49,Kata penggolong / Kata benda / Kata kerja,圈
 hsk5-0766,HSK5,766,权力,quánlì,kekuasaan atau wewenang untuk mengambil keputusan,49,Kata benda,權力
 hsk5-0767,HSK5,767,权利,quánlì,hak yang diakui atau dijamin bagi seseorang,49,Kata benda,權利
 hsk5-0768,HSK5,768,全面,quánmiàn,menyeluruh,49,Kata sifat,全面
@@ -2254,7 +2254,7 @@ hsk5-1051,HSK5,1051,效率,xiàolǜ,efisiensi,56,Kata benda,效率
 hsk5-1052,HSK5,1052,歇,xiē,"beristirahat, berhenti sejenak",56,Kata kerja,歇
 hsk5-1053,HSK5,1053,斜,xié,miring,56,Kata sifat,斜
 hsk5-1054,HSK5,1054,写作,xiězuò,"mengarang, kegiatan menulis",56,Kata kerja / Kata benda,寫作
-hsk5-1055,HSK5,1055,血,xuè,darah,56,Kata benda,血
+hsk5-1055,HSK5,1055,血,"xuè, xiě","darah (xuè dalam istilah dan tulisan, xiě juga digunakan secara lisan)",56,Kata benda,血
 hsk5-1056,HSK5,1056,心理,xīnlǐ,keadaan batin,56,Kata benda,心理
 hsk5-1057,HSK5,1057,心脏,xīnzàng,jantung,56,Kata benda,心臟
 hsk5-1058,HSK5,1058,欣赏,xīnshǎng,"menikmati keindahan, mengagumi",56,Kata kerja,欣賞
@@ -2500,7 +2500,7 @@ hsk5-1297,HSK5,1297,遵守,zūnshǒu,mematuhi,62,Kata kerja,遵守
 hsk5-1298,HSK5,1298,作品,zuòpǐn,karya,62,Kata benda,作品
 hsk5-1299,HSK5,1299,作为,zuòwéi,"sebagai, menjadikan sebagai, tindakan atau prestasi",62,Kata depan / Kata kerja / Kata benda,作爲
 hsk5-1300,HSK5,1300,作文,zuò wén,"karangan, menulis karangan",62,Kata benda / Kata kerja,作文
-hsk6-0001,HSK6,1,挨,āi,berdekatan atau bersebelahan (āi); mengalami pukulan atau hal buruk (ái),63,Kata kerja,挨
+hsk6-0001,HSK6,1,挨,"āi, ái",berdekatan atau bersebelahan (āi); mengalami pukulan atau hal buruk (ái),63,Kata kerja,挨
 hsk6-0002,HSK6,2,癌症,áizhèng,kanker,63,Kata benda,癌症
 hsk6-0003,HSK6,3,爱不释手,àibúshìshǒu,sangat menyukai sesuatu hingga enggan melepaskannya,63,Ungkapan,愛不釋手
 hsk6-0004,HSK6,4,爱戴,àidài,menyayangi dan menghormati seseorang yang berjasa atau dihormati,63,Kata kerja,愛戴
@@ -2518,7 +2518,7 @@ hsk6-0015,HSK6,15,熬,áo,memasak dengan api kecil dalam waktu lama; bertahan me
 hsk6-0016,HSK6,16,奥秘,àomì,rahasia atau prinsip mendalam; misteri,63,Kata benda,奧祕
 hsk6-0017,HSK6,17,巴不得,bābùdé,sangat berharap atau ingin sesuatu segera terjadi,63,Kata kerja,巴不得
 hsk6-0018,HSK6,18,巴结,bājie,mencari muka; mengambil hati seseorang demi keuntungan,63,Kata kerja,巴結
-hsk6-0019,HSK6,19,扒,bā,"mengupas atau menanggalkan (bā), mengais atau menyendok cepat (pá)",63,Kata kerja,扒
+hsk6-0019,HSK6,19,扒,"bā, pá","mengupas atau menanggalkan (bā), mengais atau menyendok cepat (pá)",63,Kata kerja,扒
 hsk6-0020,HSK6,20,疤,bā,bekas luka,63,Kata benda,疤
 hsk6-0021,HSK6,21,拔苗助长,bámiáozhùzhǎng,memaksakan percepatan sehingga justru merugikan perkembangan,63,Ungkapan,拔苗助長
 hsk6-0022,HSK6,22,把关,bǎ guān,memeriksa dan mengendalikan mutu pada tahap penting,63,Kata kerja,把關
@@ -2770,7 +2770,7 @@ hsk6-0267,HSK6,267,城堡,chéngbǎo,kastel,70,Kata benda,城堡
 hsk6-0268,HSK6,268,乘,chéng,"naik kendaraan, mengalikan, memanfaatkan kesempatan",70,Kata kerja,乘
 hsk6-0269,HSK6,269,盛,"chéng, shèng","menyendokkan atau memuat (chéng), lebat atau makmur (shèng)",70,Kata kerja / Kata sifat,盛
 hsk6-0270,HSK6,270,惩罚,chéngfá,"menghukum, hukuman atas pelanggaran",70,Kata kerja / Kata benda,懲罰
-hsk6-0271,HSK6,271,澄清,chéngqīng,"meluruskan kesalahpahaman atau memperjelas (chéngqīng), mengendapkan hingga jernih (dèngqīng)",70,Kata kerja,澄清
+hsk6-0271,HSK6,271,澄清,"chéngqīng, dèngqīng","meluruskan kesalahpahaman atau memperjelas (chéngqīng), mengendapkan hingga jernih (dèngqīng)",70,Kata kerja,澄清
 hsk6-0272,HSK6,272,橙,chéng,jeruk manis,70,Kata benda,橙
 hsk6-0273,HSK6,273,秤,chèng,timbangan,70,Kata benda,秤
 hsk6-0274,HSK6,274,吃苦,chī kǔ,menanggung kesusahan,70,Kata kerja,喫苦
@@ -2865,7 +2865,7 @@ hsk6-0362,HSK6,362,大臣,dàchén,menteri kerajaan,73,Kata benda,大臣
 hsk6-0363,HSK6,363,大伙儿,dàhuǒr,semua orang,73,Kata ganti,大夥兒
 hsk6-0364,HSK6,364,大肆,dàsì,secara berlebihan,73,Kata keterangan,大肆
 hsk6-0365,HSK6,365,大体,dàtǐ,secara umum,73,Kata keterangan,大體
-hsk6-0366,HSK6,366,大意,dàyì,"ceroboh (dàyi), garis besar atau inti (dàyì)",73,Kata sifat / Kata benda,大意
+hsk6-0366,HSK6,366,大意,"dàyì, dàyi","ceroboh (dàyi), garis besar atau inti (dàyì)",73,Kata sifat / Kata benda,大意
 hsk6-0367,HSK6,367,大致,dàzhì,kira-kira,73,Kata keterangan,大致
 hsk6-0368,HSK6,368,歹徒,dǎitú,penjahat,73,Kata benda,歹徒
 hsk6-0369,HSK6,369,代价,dàijià,"harga yang harus dibayar, konsekuensi atau pengorbanan",73,Kata benda,代價
@@ -3266,8 +3266,8 @@ hsk6-0763,HSK6,763,嘿,hēi,hei,83,Kata seru,嘿
 hsk6-0764,HSK6,764,痕迹,hénjì,jejak,83,Kata benda,痕跡
 hsk6-0765,HSK6,765,狠心,hěn xīn,tega,83,Kata sifat,狠心
 hsk6-0766,HSK6,766,恨不得,hèn bu de,ingin sekali,83,Kata kerja,恨不得
-hsk6-0767,HSK6,767,横,héng,"mendatar atau melintang (héng), kasar dan semena-mena (hèng)",83,Kata sifat / Kata kerja,橫
-hsk6-0768,HSK6,768,哼,hēng,"bersenandung, mendengus karena kesal",83,Kata kerja / Kata seru,哼
+hsk6-0767,HSK6,767,横,"héng, hèng","mendatar atau melintang (héng), kasar dan semena-mena (hèng)",83,Kata sifat / Kata kerja,橫
+hsk6-0768,HSK6,768,哼,"hēng, hng","bersenandung, mendengus karena kesal",83,Kata kerja / Kata seru,哼
 hsk6-0769,HSK6,769,轰动,hōngdòng,"menggemparkan, kehebohan",83,Kata kerja / Kata benda,轟動
 hsk6-0770,HSK6,770,烘,hōng,mengeringkan dengan panas,83,Kata kerja,烘
 hsk6-0771,HSK6,771,宏观,hóngguān,berskala makro,83,Kata sifat,宏觀
@@ -3310,7 +3310,7 @@ hsk6-0807,HSK6,807,皇帝,huángdì,kaisar,85,Kata benda,皇帝
 hsk6-0808,HSK6,808,皇后,huánghòu,permaisuri,85,Kata benda,皇后
 hsk6-0809,HSK6,809,黄昏,huánghūn,senja,85,Kata benda waktu,黃昏
 hsk6-0810,HSK6,810,恍然大悟,huǎngrándàwù,tiba-tiba memahami,85,Ungkapan,恍然大悟
-hsk6-0811,HSK6,811,晃,huàng,"bergoyang (huàng), menyilaukan atau melintas sekejap (huǎng)",85,Kata kerja,晃
+hsk6-0811,HSK6,811,晃,"huàng, huǎng","bergoyang (huàng), menyilaukan atau melintas sekejap (huǎng)",85,Kata kerja,晃
 hsk6-0812,HSK6,812,挥霍,huīhuò,menghambur-hamburkan,85,Kata kerja,揮霍
 hsk6-0813,HSK6,813,辉煌,huīhuáng,gemilang,85,Kata sifat,輝煌
 hsk6-0814,HSK6,814,回报,huíbào,"balasan atau imbalan, membalas kebaikan",85,Kata benda / Kata kerja,回報
@@ -3713,7 +3713,7 @@ hsk6-1210,HSK6,1210,麻木,mámù,mati rasa atau tidak peka,96,Kata sifat,麻木
 hsk6-1211,HSK6,1211,麻醉,mázuì,"membius, pembiusan atau anestesi",96,Kata kerja / Kata benda,麻醉
 hsk6-1212,HSK6,1212,码头,mǎtou,dermaga,96,Kata benda,碼頭
 hsk6-1213,HSK6,1213,蚂蚁,mǎyǐ,semut,96,Kata benda,螞蟻
-hsk6-1214,HSK6,1214,嘛,"ma, má",partikel penegas alasan yang dianggap jelas,96,Partikel,嘛
+hsk6-1214,HSK6,1214,嘛,"ma, má","penegas alasan yang dianggap jelas (ma), apa dalam 干嘛 (má)",96,Partikel / Kata ganti tanya,嘛
 hsk6-1215,HSK6,1215,埋伏,máifu,"bersembunyi untuk menyergap, penyergapan",96,Kata kerja / Kata benda,埋伏
 hsk6-1216,HSK6,1216,埋没,máimò,membuat potensi tidak dikenal atau tersia-sia,96,Kata kerja,埋沒
 hsk6-1217,HSK6,1217,埋葬,máizàng,menguburkan,96,Kata kerja,埋葬
@@ -3809,7 +3809,7 @@ hsk6-1306,HSK6,1306,捏,niē,mencubit atau membentuk dengan jari,99,Kata kerja,�
 hsk6-1307,HSK6,1307,凝固,nínggù,memadat atau membeku,99,Kata kerja,凝固
 hsk6-1308,HSK6,1308,凝聚,níngjù,menghimpun atau menyatukan,99,Kata kerja,凝聚
 hsk6-1309,HSK6,1309,凝视,níngshì,menatap lekat,99,Kata kerja,凝視
-hsk6-1310,HSK6,1310,拧,níng,memutar dengan tangan,99,Kata kerja,擰
+hsk6-1310,HSK6,1310,拧,"níng, nǐng, nìng","memeras dengan memilin (níng), memutar (nǐng), keras kepala (nìng)",99,Kata kerja / Kata sifat,擰
 hsk6-1311,HSK6,1311,宁肯,nìngkěn,lebih memilih,99,Kata keterangan,寧肯
 hsk6-1312,HSK6,1312,宁愿,nìngyuàn,lebih rela,99,Kata keterangan,寧願
 hsk6-1313,HSK6,1313,扭转,niǔzhuǎn,membalikkan keadaan,99,Kata kerja,扭轉
@@ -4678,7 +4678,7 @@ hsk6-2175,HSK6,2175,英明,yīngmíng,bijaksana dan berpandangan jauh,122,Kata s
 hsk6-2176,HSK6,2176,英勇,yīngyǒng,gagah berani,122,Kata sifat,英勇
 hsk6-2177,HSK6,2177,婴儿,yīng'ér,bayi,122,Kata benda,嬰兒
 hsk6-2178,HSK6,2178,迎面,yíng miàn,dari arah depan,122,Kata keterangan,迎面
-hsk6-2179,HSK6,2179,盈利,yínglì,memperoleh laba,122,Kata kerja / Kata benda,盈利
+hsk6-2179,HSK6,2179,盈利,yínglì,"memperoleh laba, keuntungan",122,Kata kerja / Kata benda,盈利
 hsk6-2180,HSK6,2180,应酬,yìngchou,kegiatan sosial untuk menjaga relasi,122,Kata benda / Kata kerja,應酬
 hsk6-2181,HSK6,2181,应邀,yìngyāo,menanggapi undangan,122,Kata kerja,應邀
 hsk6-2182,HSK6,2182,拥护,yōnghù,mendukung kebijakan atau seseorang,122,Kata kerja,擁護
@@ -4761,7 +4761,7 @@ hsk6-2258,HSK6,2258,责怪,zéguài,menyalahkan seseorang,124,Kata kerja,責怪
 hsk6-2259,HSK6,2259,贼,zéi,"pencuri, ragam lisan",124,Kata benda,賊
 hsk6-2260,HSK6,2260,增添,zēngtiān,menambah sesuatu yang memperkaya suasana,124,Kata kerja,增添
 hsk6-2261,HSK6,2261,赠送,zèngsòng,memberikan sebagai hadiah,124,Kata kerja,贈送
-hsk6-2262,HSK6,2262,扎,"zhā, zā",menusuk atau menancap,124,Kata kerja,扎
+hsk6-2262,HSK6,2262,扎,"zhā, zā","menusuk (zhā), mengikat (zā)",124,Kata kerja,扎
 hsk6-2263,HSK6,2263,扎实,zhāshi,kokoh atau mantap,124,Kata sifat,紮實
 hsk6-2264,HSK6,2264,渣,zhā,ampas atau sisa serpihan,124,Kata benda,渣
 hsk6-2265,HSK6,2265,眨,zhǎ,mengedipkan mata,124,Kata kerja,眨
@@ -4793,7 +4793,7 @@ hsk6-2290,HSK6,2290,照样,zhàoyàng,tetap seperti biasa,125,Kata keterangan,�
 hsk6-2291,HSK6,2291,照耀,zhàoyào,menyinari,125,Kata kerja,照耀
 hsk6-2292,HSK6,2292,折腾,zhēteng,merepotkan atau sibuk mengutak-atik,125,Kata kerja,折騰
 hsk6-2293,HSK6,2293,遮挡,zhēdǎng,menghalangi pandangan atau menahan sinar,125,Kata kerja,遮擋
-hsk6-2294,HSK6,2294,折,"zhé, shé",melipat atau mematahkan,125,Kata kerja / Kata penggolong,折
+hsk6-2294,HSK6,2294,折,"zhé, shé","melipat, mematahkan, satuan harga setelah diskon (zhé), patah (shé)",125,Kata kerja / Kata penggolong,折
 hsk6-2295,HSK6,2295,折磨,zhémó,menyiksa secara fisik atau batin,125,Kata kerja / Kata benda,折磨
 hsk6-2296,HSK6,2296,侦探,zhēntàn,detektif,125,Kata benda,偵探
 hsk6-2297,HSK6,2297,珍贵,zhēnguì,sangat berharga,125,Kata sifat,珍貴
@@ -4823,7 +4823,7 @@ hsk6-2320,HSK6,2320,征收,zhēngshōu,memungut pajak atau biaya secara resmi,12
 hsk6-2321,HSK6,2321,挣扎,zhēngzhá,berjuang melepaskan diri atau meronta,126,Kata kerja,掙扎
 hsk6-2322,HSK6,2322,蒸发,zhēngfā,"menguap, berubah dari cair menjadi gas",126,Kata kerja,蒸發
 hsk6-2323,HSK6,2323,整顿,zhěngdùn,menertibkan atau membenahi,126,Kata kerja,整頓
-hsk6-2324,HSK6,2324,正当,"zhèngdāng, zhèngdàng",ketika tepat pada saat tertentu (zhèngdāng),126,Kata depan / Kata sifat,正當
+hsk6-2324,HSK6,2324,正当,"zhèngdāng, zhèngdàng","tepat ketika (zhèngdāng), wajar atau sah (zhèngdàng)",126,Kata depan / Kata sifat,正當
 hsk6-2325,HSK6,2325,正负,zhèngfù,positif dan negatif,126,Kata benda,正負
 hsk6-2326,HSK6,2326,正规,zhèngguī,resmi dan sesuai standar,126,Kata sifat,正規
 hsk6-2327,HSK6,2327,正经,zhèngjing,serius atau sungguh-sungguh,126,Kata sifat,正經
@@ -4867,7 +4867,7 @@ hsk6-2364,HSK6,2364,指望,zhǐwàng,mengharapkan atau mengandalkan,127,Kata ker
 hsk6-2365,HSK6,2365,指责,zhǐzé,mengecam atau menyalahkan,127,Kata kerja,指責
 hsk6-2366,HSK6,2366,志气,zhìqì,tekad untuk mencapai sesuatu,127,Kata benda,志氣
 hsk6-2367,HSK6,2367,制裁,zhìcái,menjatuhkan sanksi,127,Kata kerja / Kata benda,制裁
-hsk6-2368,HSK6,2368,制服,zhìfú,seragam,127,Kata benda / Kata kerja,制服
+hsk6-2368,HSK6,2368,制服,zhìfú,"seragam, menaklukkan atau melumpuhkan",127,Kata benda / Kata kerja,制服
 hsk6-2369,HSK6,2369,制约,zhìyuē,membatasi atau menghambat,127,Kata kerja,制約
 hsk6-2370,HSK6,2370,制止,zhìzhǐ,menghentikan atau mencegah tindakan,127,Kata kerja,制止
 hsk6-2371,HSK6,2371,治安,zhì'ān,keamanan dan ketertiban umum,127,Kata benda,治安

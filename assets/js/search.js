@@ -31,9 +31,18 @@ function build(base,adv,chars){
    for(const k of ['pinyin','pos','indonesia'])w[k]=[...new Set(w.sources.map(x=>x[k]).filter(Boolean))].join(k==='pinyin'?', ':' / ');
   }
   const hz=w.hanzi,tr=w.traditional||hz;
+  // Keep readings and sentence pairs on their own source row. Only ungraded
+  // advanced-only cards use these sentences as their primary examples.
+  const extraUses=w.sources.filter(s=>s.example).map(s=>({...s.example,jenis:s.pos,makna:s.indonesia,bacaan:s.pinyin,sourceId:s.id}));
+  if(w.level==='HSK7-9')w.uses=extraUses;
+  const variants=[...new Set([hz,tr,...w.sources.map(s=>s.traditional).filter(Boolean),...(hz==='钟'?['鍾']:[])])];
   const sounds=[...new Set(w.sources.flatMap(x=>x.pinyin.split(/[,/，]/).map(clean)))];
   const pos=[...new Set(w.sources.flatMap(s=>(s.pos||'').split(' / ')).filter(Boolean).map(v=>posMap[v]||v))];
   for(const v of [...pos]){
+   if(v==='Frasa kerja')pos.push('Kata kerja');
+   if(v==='Frasa nominal')pos.push('Kata benda');
+   if(v==='Frasa sifat')pos.push('Kata sifat');
+   if(v==='Frasa keterangan')pos.push('Kata keterangan');
    const base=v.match(/^(Kata benda|Kata kerja|Kata sifat|Kata keterangan|Kata bilangan|Partikel)/)?.[0];
    if(base&&!pos.includes(base))pos.push(base);
    if(/^Keterangan /.test(v))pos.push('Kata keterangan');
@@ -44,19 +53,22 @@ function build(base,adv,chars){
   if(['一举两得','画蛇添足','半途而废','自相矛盾','掩耳盗铃','胸有成竹','因地制宜','心灵手巧','无济于事','揠苗助长','无可奈何','爱不释手','走投无路','异口同声','一心一意','光明正大'].includes(hz)){pos.push('Idiom');if(!w.pos)w.pos='Idiom'}
   const radical=[...new Set([...hz].flatMap(z=>[chars[z]?.radical,chars[z]?.kangxi]).filter(Boolean))];
   radical.forEach(r=>radicals.add(r));pos.forEach(r=>classes.add(r));
-  const senses=[...new Set([w.indonesia,...w.uses.map(x=>x.makna)].flatMap(s=>(s||'').toLowerCase().split(/[,;\/]/).map(s=>s.trim())).filter(Boolean))];
-  const row={w,hz,tr,pos,sounds,plain:sounds.map(norm),radical,senses,rank:family.indexOf(hz),examples:'',related:''};
-  for(const key of new Set([hz[0],tr[0]])){if(!prefix.has(key))prefix.set(key,[]);prefix.get(key).push(row)}
+  const senses=[...new Set([w.indonesia,...w.sources.map(x=>x.indonesia),...w.uses.map(x=>x.makna)].flatMap(s=>(s||'').toLowerCase().split(/[,;\/]/).map(s=>s.trim())).filter(Boolean))];
+  const row={w,hz,tr,variants,pos,sounds,plain:sounds.map(norm),radical,senses,rank:family.indexOf(hz),examples:[...w.uses,...w.related,...(w.review?[]:extraUses)].map(a=>a.hanzi+' '+a.indonesia.toLowerCase()).join('\n'),related:w.related.map(a=>a.kata).join(' ')};
+  for(const key of new Set(variants.map(s=>s[0]))){if(!prefix.has(key))prefix.set(key,[]);prefix.get(key).push(row)}
   return row;
  });
+ let hydrated=false;
  const hydrate=usage=>{
+  if(hydrated)return;
   for(const r of index){
    const entry=usage[r.hz];if(!entry)continue;
    Object.assign(r.w,entry);
    r.related=entry.related.map(a=>a.kata).join(' ');
-   r.examples=[...entry.uses,...entry.related].map(a=>a.hanzi+' '+a.indonesia.toLowerCase()).join('\n');
+   r.examples+='\n'+[...entry.uses,...entry.related].map(a=>a.hanzi+' '+a.indonesia.toLowerCase()).join('\n');
    r.senses.push(...entry.uses.map(u=>u.makna.toLowerCase()));
   }
+  hydrated=true;
  };
  function search(input,{level='',pos='',radical='',direction='zh-id'}={}){
   const q=input.trim().toLowerCase().normalize('NFC'),p=clean(toned(q)),a=norm(p),marked=/[1-5]/.test(q)||p!==norm(p),han=/\p{Script=Han}/u.test(q);
@@ -67,9 +79,9 @@ function build(base,adv,chars){
    let score=99;
    if(!q)score=0;
    else if(han){
-    if(r.hz===q||r.tr===q)score=0;
-    else if(r.hz.startsWith(q)||r.tr.startsWith(q))score=1;
-    else if(r.hz.includes(q)||r.tr.includes(q))score=2;
+    if(r.variants.includes(q))score=0;
+    else if(r.variants.some(v=>v.startsWith(q)))score=1;
+    else if(r.variants.some(v=>v.includes(q)))score=2;
     else if(r.related.includes(q))score=7;
     else if(r.examples.includes(q))score=8;
     else if(r.radical.includes(q))score=9;
@@ -103,7 +115,7 @@ function build(base,adv,chars){
  function segment(s){
   const out=new Set();
   for(let i=0;i<s.length&&out.size<60;i++){
-   const w=prefix.get(s[i])?.filter(r=>s.startsWith(r.hz,i)||s.startsWith(r.tr,i)).sort((a,b)=>b.hz.length-a.hz.length)[0]?.w;
+   const w=prefix.get(s[i])?.filter(r=>r.variants.some(v=>s.startsWith(v,i))).sort((a,b)=>b.hz.length-a.hz.length)[0]?.w;
    if(w)out.add(w);
   }
   return [...out];

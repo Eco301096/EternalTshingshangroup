@@ -4,7 +4,7 @@ Situs belajar Mandarin ini diterbitkan dari cabang `main` repositori `Eco301096/
 
 ## Kamus Mandarin–Indonesia
 
-Beranda mencari Hanzi sederhana atau tradisional, pinyin, terjemahan, atau contoh. Gunakan Belajar untuk menyaring tingkat dan membuka pelajaran bahasa Indonesia. Lihat STATUS_AUDIT_KOSAKATA.md untuk status setiap kelompok. Tema dan bahasa menu terpisah dari arah belajar. Pengguna tamu dapat mencoba materi umum. Catatan, folder, pengulangan pribadi, ekspor dan penghapusan akun tersedia melalui akun Google.
+Beranda mencari Hanzi sederhana atau tradisional, pinyin, terjemahan, atau contoh. Gunakan Belajar untuk menyaring tingkat dan membuka pelajaran bahasa Indonesia. Pilih Belajar untuk mengunduh CSV HSK 7–9. Lihat STATUS_AUDIT_KOSAKATA.md untuk status setiap kelompok. Tema dan bahasa menu terpisah dari arah belajar. Pengguna tamu dapat mencoba materi umum. Catatan, folder, pengulangan pribadi, ekspor dan penghapusan akun tersedia melalui akun Google.
 
 Tulisan tangan mencocokkan urutan serta arah goresan dengan 4.269 pola lokal. OCR memakai Tesseract di peramban dan memerlukan unduhan mesin serta model. Suara memerlukan dukungan peramban dan izin mikrofon. Perangkat dapat memakai pengenal suara daring. Pelafalan bergantung pada suara sistem. Lisensi komponen tercantum dalam assets/vendor/NOTICE.md.
 

@@ -106,8 +106,8 @@
       "HSK5": 1300,
       "HSK6": 2500
     },
-    "sha256": "57271a6e6087d9d3f6f7558eddecee44ee7e81a1fb5c37efcf5a1d2a7d9bd438",
-    "runtimeSha256": "3a28b6e88ac319dddfc78cc61d0ce1e7a533eb8d427bf16c3788e9c0e867ab5b"
+    "sha256": "5a72d49422975d0a17d67310d3dc2eaf99bf9e34df6454d7939e935ab53780f9",
+    "runtimeSha256": "18ada20696e78b542c997587870bfdd3d80a2d0f5ff466c4598a498fcf1cee17"
   },
   "grammar": {
     "file": "data/grammar-data.json",

@@ -90,11 +90,13 @@ function marked(s,v){
  if(i<0)f.append(s);else f.append(s.slice(0,i),E('mark','',v),s.slice(i+v.length));return f;
 }
 function result(w){
- const h=w.traditional.includes(q)&&!w.hanzi.includes(q)?w.traditional:w.hanzi;
- const label=E('strong','md-zi',marked(h,q)),meaning=E('span','md-def',w.indonesia||t('Makna perlu diperiksa','释义待核实'));
+ const h=w.hanzi==='钟'&&q==='鍾'?q:w.traditional.includes(q)&&!w.hanzi.includes(q)?w.traditional:w.hanzi;
+ const advanced=filters.level==='HSK7-9'?w.sources.filter(s=>s.level==='HSK7-9'):[];
+ const fieldText=k=>advanced.length?[...new Set(advanced.map(s=>s[k]))].join(k==='pinyin'?', ':' / '):w[k];
+ const label=E('strong','md-zi',marked(h,q)),meaning=E('span','md-def',fieldText('indonesia')||t('Makna perlu diperiksa','释义待核实'));
  const tags=w.levels.map(v=>v==='Tambahan'?t('Tambahan','补充词'):v.replace('HSK','HSK ')).join(' · ');
- const main=button([box('md-flex',rev()?meaning:label,E('span','md-py',w.pinyin),E('small','md-label',tags)),rev()?label:meaning,w.review&&E('small','md-review',t('Perlu ditinjau','待核对'))],()=>open(w),'md-hit');
- return box('md-result',main,controls(w));
+ const main=button([box('md-flex',rev()?meaning:label,E('span','md-py',fieldText('pinyin')),E('small','md-label',tags)),rev()?label:meaning,(w.review||advanced.length>0)&&E('small','md-review',t('Perlu ditinjau','待核对'))],()=>open(w),'md-hit');
+ return box('md-result',main,controls(advanced.length?{...w,pinyin:fieldText('pinyin'),indonesia:fieldText('indonesia')}:w));
 }
 function heading(id,zh){return E('h2','md-heading',t(id,zh))}
 function field(name,choices,value,change){
@@ -102,7 +104,7 @@ function field(name,choices,value,change){
  for(const [v,l] of choices){const o=E('option','',l);o.value=v;s.append(o)}
  s.value=value;s.onchange=()=>change(s.value);return s;
 }
-const posLabels={'Kata kerja':'动词','Kata sifat':'形容词','Kata keterangan':'副词','Kata benda':'名词','Kata ganti':'代词','Kata penggolong':'量词','Preposisi':'介词','Konjungsi':'连词','Partikel':'助词','Kata bilangan':'数词','Kata seru':'叹词','Idiom':'成语','Kata kerja bantu':'助动词'};
+const posLabels={'Kata kerja':'动词','Kata sifat':'形容词','Kata keterangan':'副词','Kata benda':'名词','Kata ganti':'代词','Kata penggolong':'量词','Preposisi':'介词','Konjungsi':'连词','Partikel':'助词','Kata bilangan':'数词','Kata seru':'叹词','Idiom':'成语','Kata kerja bantu':'助动词','Frasa kerja':'动词短语','Frasa nominal':'名词短语','Frasa sifat':'形容词短语','Frasa keterangan':'副词短语','Ungkapan':'惯用语'};
 function home(){
  const content=box('md-content'),search=E('input','md-input'),form=E('form','md-search'),filter=box('md-filters'),dropdown=box('md-suggest');
  let timer;
@@ -166,7 +168,9 @@ function learn(){
  const levels=Array.from({length:6},(_,i)=>'HSK'+(i+1));
  const count=k=>words().reduce((n,w)=>n+w.sources.filter(s=>s.level===k).length,0);
  const group=(a,b,arr)=>box('md-box',heading(a,b),box('md-grid',...arr.map(k=>button([E('strong','',k.replace('HSK','HSK ')),E('small','',count(k).toLocaleString(t('id-ID','zh-CN'))+t(' entri',' 条'))],()=>query('',k),'md-tile'))));
- host.replaceChildren(box('md-home',E('h1','',t('Belajar bahasa','语言学习')),group('Daftar awal · HSK 1–6','原词表 · HSK 1–6',levels),group('HSK 3.0 · Tingkat lanjut gabungan','HSK 3.0 · 高等合并词表',['HSK7-9']),E('p','md-info',t('Satu kata bisa tercatat di dua standar. Entri tingkat lanjut masih ditinjau. HSK mengelompokkan kosakata Mandarin.','同一个词可能归入不同标准。高等词表正在校对。HSK 等级仅对应中文词汇。')),box('md-box',heading('Materi dan latihan','课程与练习'),box('md-grid',...['indo','grammar','radical','vocab','flashcards','vocabQuiz','matching','vocabReview','training','cards','progress','dashboard'].map((k,i)=>button([['印','语','部','词','卡','问','配','习','玩','记','进','考'][i],E('strong','',t(['Bahasa Indonesia','Tata bahasa','Radikal','Kartu HSK 1–6','Kartu klasik','Kuis','Pencocokan','Revisi','Permainan','Kartu hafalan','Progres','Pusat ujian'][i],['印尼语','语法','部首','词表','经典单词卡','词汇测验','配对','复习','游戏','单词卡','进度','考试中心'][i]))],()=>go(k),'md-tile'))))));
+ const download=E('a','md-quiet',t('Unduh kosakata HSK 7–9 (CSV)','下载 HSK 7–9 词表 (CSV)'));
+ download.href='data/kosakata_hsk7_9.csv';download.download='kosakata_hsk7_9.csv';
+ host.replaceChildren(box('md-home',E('h1','',t('Belajar bahasa','语言学习')),group('Daftar awal · HSK 1–6','原词表 · HSK 1–6',levels),group('HSK 3.0 · Tingkat lanjut gabungan','HSK 3.0 · 高等合并词表',['HSK7-9']),download,E('p','md-info',t('Satu kata bisa tercatat di dua standar. Entri tingkat lanjut masih ditinjau. HSK mengelompokkan kosakata Mandarin.','同一个词可能归入不同标准。高等词表正在校对。HSK 等级仅对应中文词汇。')),box('md-box',heading('Materi dan latihan','课程与练习'),box('md-grid',...['indo','grammar','radical','vocab','flashcards','vocabQuiz','matching','vocabReview','training','cards','progress','dashboard'].map((k,i)=>button([['印','语','部','词','卡','问','配','习','玩','记','进','考'][i],E('strong','',t(['Bahasa Indonesia','Tata bahasa','Radikal','Kartu HSK 1–6','Kartu klasik','Kuis','Pencocokan','Revisi','Permainan','Kartu hafalan','Progres','Pusat ujian'][i],['印尼语','语法','部首','词表','经典单词卡','词汇测验','配对','复习','游戏','单词卡','进度','考试中心'][i]))],()=>go(k),'md-tile'))))));
 }
 function settings(){
  const toggle=(a,b,k,choices)=>E('label','md-opt',t(a,b),field(t(a,b),choices,pref[k],v=>apply({[k]:v})));

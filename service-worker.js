@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='v29-kamus-hsk79';
+const VERSION='v30-kamus-bacaan';
 const SHELL_CACHE=`tsingshan-shell-${VERSION}`;
 const RUNTIME_CACHE=`tsingshan-runtime-${VERSION}`;
 const PACKAGE_CACHE=`tsingshan-packages-${VERSION}`;
@@ -7,7 +7,7 @@ const SHELL=[
   './','./index.html','./manifest.webmanifest',
   './assets/css/app.css',
   './assets/js/storage.js','./assets/js/sync.js','./config/firebase-config.js','./assets/js/auth.js','./assets/js/teacher.js','./assets/js/exam.js','./assets/js/pwa.js','./assets/js/vocab.js','./assets/js/grammar.js','./assets/js/radical.js',
-  './data/exam-catalog.js','./data/vocabulary-data.js','./assets/js/input.js','./assets/css/input.css','./assets/js/search.js','./assets/js/mandarin.js','./assets/js/detail.js','./assets/js/training.js','./assets/js/indonesia.js','./assets/js/personal.js','./assets/vendor/hanzi-writer.min.js','./assets/css/detail.css','./assets/css/training.css','./assets/css/mandarin.css','./assets/css/personal.css','./data/advanced.json','./data/characters.json','./data/strokes.json','./data/vocabulary-usage-complete.js','./data/grammar-data.js','./data/grammar-pdf-points.js','./data/grammar-audit.js','./data/radical-data.js','./data/kosakata_hsk1_6_lengkap_v9.csv',
+  './data/exam-catalog.js','./data/vocabulary-data.js','./assets/js/input.js','./assets/css/input.css','./assets/js/search.js','./assets/js/mandarin.js','./assets/js/detail.js','./assets/js/training.js','./assets/js/indonesia.js','./assets/js/personal.js','./assets/vendor/hanzi-writer.min.js','./assets/css/detail.css','./assets/css/training.css','./assets/css/mandarin.css','./assets/css/personal.css','./data/advanced.json','./data/characters.json','./data/strokes.json','./data/vocabulary-usage-complete.js','./data/grammar-data.js','./data/grammar-pdf-points.js','./data/grammar-audit.js','./data/radical-data.js','./data/kosakata_hsk1_6_lengkap_v9.csv','./data/kosakata_hsk7_9.csv',
   './assets/icons/icon-192.png','./assets/icons/icon-512.png','./assets/icons/apple-touch-icon.png',
   './assets/tsingshang-logo.png'
 ];

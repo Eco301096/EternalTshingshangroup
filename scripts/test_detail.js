@@ -77,6 +77,12 @@ for(const pair of ['和 与','能力 技能','了解 理解','适合 合适','�
 detail.render(host,words[1],'grammar');assert.match(host.textContent,/苹果与香蕉都很甜/);
 chinese=true;detail.render(host,center,'grammar');
 assert.match(host.textContent,/印尼语词根与词缀/);
+const ref=require('../data/advanced.json').advanced[5261];
+const exampleWord={...make(ref.hanzi,'zhèngdāng, zhèngdàng','tepat ketika, sah'),sources:[ref],levels:['HSK6','HSK7-9']};
+for(const tab of ['word','examples']){
+  detail.render(host,exampleWord,tab);
+  assert.match(host.textContent,/alasan yang sah/);
+}
 const sparse={id:'a',hanzi:'示例',pinyin:'shìlì',level:'HSK7-9',review:true};
 for(const tab of ['word','hanzi','grammar','examples','collocations','graph','compare']){
   detail.render(host,sparse,tab);assert.match(host.textContent,/待核对|校对/);

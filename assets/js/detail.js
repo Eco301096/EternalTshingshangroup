@@ -72,7 +72,8 @@ function page(nodes,step=5,cls='dt-grid'){
 function speechClass(raw){
   const s=text(raw);
   if(!s)return '';
-  const words=[[/benda waktu|keterangan waktu/i,'时间词'],[/benda tempat|benda arah/i,'处所词'],[/benda|nominal/i,'名词'],[/kerja bantu|modal/i,'能愿动词'],[/frasa kerja/i,'动词短语'],[/kerja/i,'动词'],[/sifat/i,'形容词'],[/keterangan/i,'副词'],[/ganti|tanya|tunjuk/i,'代词'],[/depan|preposisi/i,'介词'],[/sambung|konjungsi/i,'连词'],[/bantu bilangan|penggolong|satuan/i,'量词'],[/partikel/i,'助词'],[/bilangan/i,'数词'],[/idiom/i,'成语'],[/seru/i,'叹词'],[/sapaan/i,'称谓语'],[/pelengkap/i,'补语'],[/ungkapan/i,'惯用语']];
+  if(s.includes(' / ')&&chinese())return [...new Set(s.split(' / ').map(speechClass))].join(' / ');
+  const words=[[/frasa nominal/i,'名词短语'],[/frasa sifat/i,'形容词短语'],[/frasa keterangan/i,'副词短语'],[/benda waktu|keterangan waktu/i,'时间词'],[/benda tempat|benda arah/i,'处所词'],[/benda|nominal/i,'名词'],[/kerja bantu|modal/i,'能愿动词'],[/frasa kerja/i,'动词短语'],[/kerja/i,'动词'],[/sifat/i,'形容词'],[/keterangan/i,'副词'],[/ganti|tanya|tunjuk/i,'代词'],[/depan|preposisi/i,'介词'],[/sambung|konjungsi/i,'连词'],[/bantu bilangan|penggolong|satuan/i,'量词'],[/partikel/i,'助词'],[/bilangan/i,'数词'],[/idiom/i,'成语'],[/seru/i,'叹词'],[/sapaan/i,'称谓语'],[/pelengkap/i,'补语'],[/ungkapan/i,'惯用语']];
   const mapped=words.find(([re])=>re.test(s));
   if(mapped)return t(s,mapped[1]);
   return s;
@@ -181,8 +182,8 @@ function wordView(w,change){
   }
   const refs=(w.sources||[]).filter(s=>s.level==='HSK7-9');
   if(refs.length){
-    const ref=box(title(t('HSK 7–9 · Daftar sumber','HSK 7–9 · 词表记录')));
-    for(const s of refs)ref.append(div('dt-sense',row(tag(s.pinyin),s.pos&&tag(speechClass(s.pos)),muted('#'+s.number+' · '+t('hlm. ','页 ')+s.sourcePage)),s.indonesia?el('strong','',s.indonesia):muted(t('Arti pada daftar awal perlu dicocokkan dengan makna tingkat lanjut.','旧版释义与高等词义仍需核对。'))));
+    const ref=box(title(t('HSK 7–9 · Daftar sumber','HSK 7–9 · 词表记录')),muted(t('Arti dan kelas pada daftar lanjutan masih dalam peninjauan.','高等词表的释义与词性仍在校对。')));
+    for(const s of refs)ref.append(div('dt-sense',row(tag(s.pinyin),s.pos&&tag(speechClass(s.pos)),muted('#'+s.number+' · '+t('hlm. ','页 ')+s.sourcePage)),s.indonesia?el('strong','',s.indonesia):muted(t('Arti pada daftar awal perlu dicocokkan dengan makna tingkat lanjut.','旧版释义与高等词义仍需核对。')),s.example&&!uses.some(u=>u.sourceId===s.id)&&sample(s.example,w.hanzi)));
     list.append(ref);
   }
   if(!uses.length)list.append(box(muted(t('Contoh dan kelas kata per makna masih perlu diperiksa.','分义例句与词性待核对。'))));
@@ -201,7 +202,9 @@ function wordView(w,change){
 function examplesView(w,phrasesOnly=false) {
   const list=stack();
   const entries=relations(w).filter(r=>!phrasesOnly||/^(compound|phrase|collocation)$/.test(relationKind(r)));
-  const all=phrasesOnly?entries:[...meanings(w),...entries];
+  const uses=meanings(w);
+  const extra=(w.sources||[]).filter(s=>s.example&&!uses.some(u=>u.sourceId===s.id)).map(s=>({...s.example,jenis:s.pos,makna:s.indonesia}));
+  const all=phrasesOnly?entries:[...uses,...extra,...entries];
   const examples=all.filter(x=>x.hanzi&&x.indonesia);
   if(phrasesOnly&&entries.length)list.append(blocks(entries.map(r=>({kind:relationKind(r),word:relatedEntry(w,r,relationKind(r)),source:r})),w.hanzi));
   if(examples.length){
