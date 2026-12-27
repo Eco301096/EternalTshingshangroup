@@ -15,8 +15,8 @@ for key, fix in fixes.items():
     row = rows[key]
     assert row['hanzi'] == fix['hanzi'], key
     row['indonesia'] = fix['indonesia']
-    if 'english' in fix:
-        row['english'] = fix['english']
+    if 'pinyin' in fix:
+        row['pinyin'] = fix['pinyin']
 source.setdefault('integrity', {})['reviewedCorrectionOverlay'] = 'vocabulary-corrections.json'
 payload = json.dumps(source, ensure_ascii=False, separators=(',', ':'))
 outputs = {
@@ -38,6 +38,7 @@ for filename in ('kosakata_hsk1_6.csv', 'kosakata_hsk1_6_lengkap_v9.csv'):
         assert record['hanzi'] == fix['hanzi']
         field = 'indonesia' if 'indonesia' in record else 'arti_indonesia'
         row[header.index(field)] = fix['indonesia']
+        if 'pinyin' in fix: row[header.index('pinyin')] = fix['pinyin']
         if 'english' in header and 'english' in fix:
             row[header.index('english')] = fix['english']
         if 'status_koreksi' in header:

@@ -1,24 +1,73 @@
 (function(){
 'use strict';
-
 const config=window.TSINGSHAN_FIREBASE_CONFIG||{};
-const status=()=>document.getElementById('authStatus');
-const userLabel=()=>document.getElementById('authUser');
-const login=()=>document.getElementById('googleLoginBtn');
-const logout=()=>document.getElementById('googleLogoutBtn');
-const showStatus=text=>{if(status())status().textContent=text};
+const S=window.TsingshanStorage;
+const el=id=>document.getElementById(id);
+const login=()=>el('googleLoginBtn'),logout=()=>el('googleLogoutBtn');
+const t=(id,zh)=>window.MD?.t?.(id,zh)||id;
+const showStatus=text=>{if(el('authStatus'))el('authStatus').textContent=text};
 const readyConfig=['apiKey','authDomain','projectId','appId'].every(key=>typeof config[key]==='string'&&config[key].trim());
-
+let active=null,deleting=false;
+function current(){
+  const u=active?.auth.currentUser;
+  return !deleting&&u?.uid&&S.scope==='user_'+u.uid&&active.uid===u.uid?u:null;
+}
+function signIn(){
+  if(!login()?.onclick||login().disabled){window.MD?.go('account');return false}
+  login().click();
+  return true;
+}
+async function deleteAccount(){
+ const user=current();
+ if(!user||!active.sdk||navigator.onLine===false)return {ok:false,reason:'offline'};
+ const {auth,sdk,app,provider,authSdk}=active;
+ const uid=user.uid;
+ let removed=false,stopped=false;
+ try{
+   // Always require reauthentication. A wrong account must fail before writes.
+   const result=await authSdk.reauthenticateWithPopup(user,provider);
+   if(result.user.uid!==uid||current()?.uid!==uid)return {ok:false,reason:'auth'};
+   deleting=true;
+   await window.TsingshanSync.flush();
+   if(auth.currentUser?.uid!==uid)throw Error('identity');
+   window.TsingshanSync.stop();stopped=true;
+   const db=sdk.getFirestore(app),batch=sdk.writeBatch(db);
+   for(const part of ['vocab','grammar','radical','exam']){
+    batch.delete(sdk.doc(db,'learners',uid,'progress',part));
+   }
+   await batch.commit();
+   removed=true;
+   // Apply deletion only to this verified user. Keep other accounts and the
+   // guest profile unchanged. Remove both snapshots and edit timestamps.
+   const keys=[...S.TRACKED_KEYS,'personal_device',window.TsingshanSync.PERSONAL_KEY,...['exam','vocab','grammar','radical'].map(k=>'progress_v1_'+k)];
+   for(const key of keys)await S.removeItem(key);
+   localStorage.removeItem('md:history:'+S.scope);
+   if(auth.currentUser?.uid!==uid)throw Error('identity');
+   await authSdk.deleteUser(user);
+   try{sessionStorage.removeItem('tsingshan_continue_v1')}catch{}
+   S.switchScope(null);
+   active=null;
+   location.reload();
+   return {ok:true};
+ }catch(e){
+   deleting=false;
+   if(stopped&&!removed&&current()?.uid===uid){
+    window.TsingshanSync.start(app,auth,sdk,user).catch(()=>window.Personal?.syncStatus('error'));
+   }
+   return {ok:false,reason:removed?'partial':e?.code?.startsWith('auth/')?'auth':'network'};
+ }
+}
+window.TsingshanAuth={current,signIn,deleteAccount};
 async function init(){
   if(!readyConfig){
-    showStatus('Login Google belum diaktifkan oleh pengelola. Anda tetap dapat belajar sebagai tamu.');
+    showStatus(t('Login Google belum diaktifkan. Belajar sebagai tamu tetap tersedia.','Google 登录尚未开启，可以继续以访客身份学习。'));
     return;
   }
   if(location.protocol!=='https:'&&!['localhost','127.0.0.1'].includes(location.hostname)){
-    showStatus('Login Google memerlukan situs HTTPS atau server lokal. Aplikasi tetap dapat digunakan sebagai tamu.');
+    showStatus(t('Login Google memerlukan HTTPS. Belajar sebagai tamu tetap tersedia.','Google 登录需要 HTTPS，可以继续以访客身份学习。'));
     return;
   }
-  showStatus('Menyiapkan login Google…');
+  showStatus(t('Menyiapkan login Google…','正在准备 Google 登录…'));
   try{
     const [firebase,authSdk]=await Promise.all([
       import('https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js'),
@@ -31,8 +80,10 @@ async function init(){
       login().disabled=true;
       try{await authSdk.signInWithPopup(auth,provider)}
       catch(err){
-        console.error('[login]',err);
-        showStatus(err?.code==='auth/popup-closed-by-user'?'Jendela login ditutup. Silakan coba lagi.':'Login gagal. Periksa koneksi, izin pop-up, dan konfigurasi login.');
+        const msg=err?.code==='auth/popup-closed-by-user'?t('Jendela login ditutup.','已关闭登录窗口。'):t('Login gagal. Periksa koneksi dan izinkan jendela masuk Google.','登录失败。请检查网络并允许 Google 登录窗口。');
+        showStatus(msg);
+        window.MD?.toast(msg);
+        window.Personal?.cancelLogin?.();
         login().disabled=false;
       }
     };
@@ -41,10 +92,8 @@ async function init(){
       logout().disabled=true;
       const uid=auth.currentUser?.uid;
       try{
-        // Let edits in the debounce window finish first. An unavailable network
-        // must not prevent a user on a shared device from signing out.
         let timeout;
-        showStatus('Menyimpan progres sebelum keluar…');
+        showStatus(t('Menyimpan progres sebelum keluar…','正在保存进度，随后退出…'));
         try{
           await Promise.race([
             window.TsingshanSync?.flush(),
@@ -52,35 +101,45 @@ async function init(){
           ]);
         }finally{clearTimeout(timeout)}
         if(auth.currentUser?.uid!==uid)return;
+        window.Personal?.cancelLogin?.();
         await authSdk.signOut(auth);
       }
-      catch(err){console.error('[logout]',err);showStatus('Tidak dapat keluar. Silakan coba lagi.');logout().disabled=false}
+      catch{showStatus(t('Tidak dapat keluar. Silakan coba lagi.','退出失败，请重试。'));logout().disabled=false}
     };
     authSdk.onAuthStateChanged(auth,async user=>{
+      if(deleting)return;
       const ticket=++revision;
+      active=null;
       window.TsingshanSync?.stop();
-      userLabel().textContent='';
+      el('authUser').textContent='';
       try{
-        await window.TsingshanStorage.ready;
+        await S.ready;
         if(ticket!==revision||auth.currentUser?.uid!==user?.uid)return;
-        if(window.TsingshanStorage.switchScope(user?.uid||null)){location.reload();return}
+        if(S.switchScope(user?.uid||null)){location.reload();return}
         login().disabled=false;
         login().classList.toggle('hidden',Boolean(user));
         logout().classList.toggle('hidden',!user);
         logout().disabled=false;
-        userLabel().textContent=user?(user.displayName||user.email||'Akun Google'):'';
-        showStatus(user?'Anda sudah masuk.':'Anda menggunakan profil tamu.');
+        el('authUser').textContent=user?(user.displayName||user.email||t('Akun Google','Google 账号')):'';
+        showStatus(user?t('Anda sudah masuk.','已登录。'):t('Anda menggunakan profil tamu.','您正在使用访客模式。'));
+        if(user){
+          await S.syncKey(window.TsingshanSync.PERSONAL_KEY);
+          if(ticket!==revision||auth.currentUser?.uid!==user.uid)return;
+          active={uid:user.uid,auth,app,authSdk,provider};
+        }
+        window.Personal?.authChanged?.();
         if(user){
           try{
             const sdk=await import('https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js');
-            if(ticket===revision&&auth.currentUser?.uid===user.uid)await window.TsingshanSync.start(app,auth,sdk,user);
-          }catch{if(ticket===revision)showStatus('Anda sudah masuk. Sinkronisasi belum tersedia. Muat ulang saat terhubung internet.')}
+            if(ticket!==revision||current()?.uid!==user.uid)return;
+            active.sdk=sdk;
+            await window.TsingshanSync.start(app,auth,sdk,user);
+          }catch{if(ticket===revision){window.Personal?.syncStatus('error');showStatus(t('Anda sudah masuk. Sinkronisasi belum tersedia. Muat ulang saat terhubung internet.','已登录。同步暂不可用，请联网后刷新。'))}}
         }
-      }catch(err){console.error('[profil]',err);showStatus('Profil tidak dapat disimpan di perangkat. Periksa pengaturan penyimpanan browser.')}
-    },err=>{console.error('[login]',err);showStatus('Status login tidak dapat diperiksa. Coba kembali saat terhubung internet.')});
-  }catch(err){
-    console.error('[login]',err);
-    showStatus('Layanan login belum dapat dimuat. Periksa koneksi internet dan konfigurasi Firebase.');
+      }catch{showStatus(t('Periksa ruang dan izin penyimpanan peramban.','请检查浏览器存储空间和权限。'))}
+    },()=>showStatus(t('Status login tidak dapat diperiksa. Sambungkan kembali ke internet.','无法检查登录状态。请重新联网。')));
+  }catch{
+    showStatus(t('Layanan login belum dapat dimuat. Periksa koneksi internet.','登录服务未加载，请检查网络。'));
   }
 }
 document.addEventListener('DOMContentLoaded',init);

@@ -117,7 +117,7 @@ function renderVocabPopover(w){
   $('#vocabPopoverLevel').textContent=w.level.replace('HSK','HSK ');
   $('#vocabPopoverCounter').textContent=`${(fi+1).toLocaleString('id-ID')} / ${flashList.length.toLocaleString('id-ID')}`;
   $('#vocabPopoverHanzi').textContent=w.hanzi;$('#vocabPopoverPinyin').textContent=w.pinyin;
-  $('#vocabPopoverEnglish').textContent=w.english||'—';$('#vocabPopoverIndonesia').textContent=w.indonesia||'—';
+  $('#vocabPopoverEnglish').textContent=w.pos||'—';if($('#mdSee'))$('#mdSee').onclick=()=>window.MD?.open(window.MD.byId(w.id));$('#vocabPopoverIndonesia').textContent=w.indonesia||'—';
   renderUsage(w);
   $('#toneCoach').textContent=toneGuide(w.pinyin);
   popover.hidden=false;layer.hidden=false;popover.scrollTop=0;requestAnimationFrame(positionVocabPopover);
@@ -186,7 +186,7 @@ function renderFlashcard(){
   $('#fcScore').textContent=`Dikuasai ${game.mastered} · Ulangi ${game.review}`;
   $('#fcProgress').style.width=`${(game.index+1)/game.items.length*100}%`;
   $('#fcFrontLabel').textContent=isHanzi?'汉字 · Hanzi':'印尼语 · Indonesia';$('#fcFront').textContent=isHanzi?w.hanzi:(w.indonesia||'—');
-  $('#fcBackHanzi').textContent=w.hanzi;$('#fcBackPinyin').textContent=w.pinyin;$('#fcBackEnglish').textContent=`English · ${w.english||'—'}`;$('#fcBackIndonesia').textContent=`Indonesia · ${w.indonesia||'—'}`;
+  $('#fcBackHanzi').textContent=w.hanzi;$('#fcBackPinyin').textContent=w.pinyin;$('#fcBackEnglish').textContent=w.pos||'—';$('#fcBackIndonesia').textContent=`Indonesia · ${w.indonesia||'—'}`;
   const card=$('#fcCard');card.classList.toggle('is-flipped',game.flipped);card.setAttribute('aria-pressed',String(game.flipped));
   $('#fcInstruction').textContent=game.flipped?'Nilai hafalan Anda, atau lanjut ke kartu berikutnya.':'Tekan kartu untuk membalik dan melihat jawabannya.';
   $('#fcFlip').textContent=game.flipped?'↻ Lihat pertanyaan':'↻ Balik Kartu';$('#fcPrev').disabled=game.index===0;$('#fcNext').disabled=game.index===game.items.length-1;

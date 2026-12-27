@@ -27,6 +27,10 @@ jobs:
           node --check assets/js/pwa.js
           node --check assets/js/storage.js
           node --check assets/js/auth.js
+          node scripts/test_dictionary.js
+          node scripts/test_detail.js
+          node scripts/test_training.js
+          node scripts/test_personal.js
           node scripts/test_grammar.js
           node scripts/test_target.js
           node scripts/test_sync.js

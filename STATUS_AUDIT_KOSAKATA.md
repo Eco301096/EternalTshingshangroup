@@ -1,17 +1,28 @@
-# Cakupan kosakata HSK 1–6
+# Cakupan kamus Tsingshan Mandarin
 
-| Tingkat | Entri | Contoh penggunaan | Kolokasi | Contoh sinonim | Contoh antonim |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| HSK 1 | 150 | 150 | 150 | 7 | 22 |
-| HSK 2 | 151 | 151 | 151 | 54 | 34 |
-| HSK 3 | 300 | 300 | 300 | 89 | 54 |
-| HSK 4 | 600 | 600 | 600 | 179 | 120 |
-| HSK 5 | 1.300 | 1.300 | 1.300 | 334 | 204 |
-| HSK 6 | 2.500 | 2.500 | 2.500 | 749 | 357 |
-| **Total** | **5.001** | **5.001** | **5.001** | **1.412** | **791** |
+| Daftar awal | Entri | Dengan contoh | Dengan kolokasi | Contoh sinonim | Contoh antonim |
+|---|---:|---:|---:|---:|---:|
+| HSK 1 | 150 | 150 | 150 | 69 | 28 |
+| HSK 2 | 151 | 151 | 151 | 90 | 47 |
+| HSK 3 | 300 | 300 | 300 | 172 | 88 |
+| HSK 4 | 600 | 600 | 600 | 397 | 193 |
+| HSK 5 | 1.300 | 1.300 | 1.300 | 577 | 349 |
+| HSK 6 | 2.500 | 2.500 | 2.500 | 1.212 | 644 |
+| Total | 5.001 | 5.001 | 5.001 | 2.517 | 1.349 |
 
-Daftar mempertahankan urutan dan identitas entri pada master V4. Sebagian entri memiliki Hanzi yang sama sehingga totalnya 4.995 bentuk unik. Berkas data/contoh-penggunaan.csv memuat 12.992 baris contoh, termasuk kolokasi dan hubungan kata.
+Pengujian struktur mencakup seluruh 5.001 entri. Dibandingkan dengan versi a075ab3, 583 arti utama dan 29 entri pinyin berubah, termasuk perluasan makna. Revisi makna, contoh, kelas atau relasi menyentuh 2.270 bentuk Hanzi. Angka ini tidak menghitung kesalahan terjemahan murni. Ada 6.353 contoh penggunaan dan 9.187 contoh hubungan untuk 4.995 bentuk unik. CSV contoh mencakup 15.574 baris karena beberapa kata muncul di dua level.
 
-Pemeriksaan otomatis mencocokkan Hanzi, kolom wajib dan keberadaan contoh. Ketepatan semua makna, pelafalan, kelas kata, hubungan kata, dan terjemahan masih memerlukan tinjauan bahasa. Beberapa kata tidak memiliki lawan atau padanan langsung. Kolom kosong pada tinjauan tidak membuktikan bahwa padanan tersebut tidak ada.
+Lihat data/antrian-audit-kosakata.csv untuk cakupan setiap baris. Bidang yang terisi belum menjamin bahwa semua makna, nada, terjemahan, ragam, relasi dan kelas telah diverifikasi. Masih ada 2.484 entri tanpa contoh sinonim dan 3.652 tanpa contoh antonim. Tidak semua kata memiliki pasangan yang sesuai. Contoh per makna dan definisi Mandarin belum lengkap.
 
-Gunakan data/antrian-audit-kosakata.csv untuk meninjau setiap entri. Setelah mengoreksi materi, jalankan `node scripts/export_examples.js` dan `node scripts/generate_vocabulary_review_queue.js` untuk memperbarui kedua daftar. Excel V9 adalah arsip.
+## Daftar lanjutan
+
+Daftar pengguna hsk-7-9-vocabulary-list.pdf, 80 halaman, menggabungkan tingkat 7–9 dalam standar HSK 3.0. Daftar awal 1–6 tetap mengikuti pengelompokan berkas V4. Kamus menyimpan nomor, tingkat, bacaan dan halaman dari setiap baris. Mode HSK 7–9 mencakup 5.600 entri dalam 5.585 bentuk, termasuk 15 bentuk berulang. Sebanyak 1.688 bentuk juga ada di daftar awal. Penggabungan mempertahankan ID lama dan tidak menghapus riwayat.
+
+Kamus mencakup 8.921 bentuk unik setelah penambahan 32 entri pelengkap, tiga di antaranya juga ada di kelompok lanjut. Terjemahan pertama dan kelas kata tersedia untuk semua baris lanjutan. Sebagian arti bersumber dari padanan daftar awal dan perlu dicocokkan lagi dengan penggunaan tingkat lanjut. Semua 5.600 baris lanjutan masih berstatus perlu tinjauan bahasa. Hasil yang hanya ada di daftar lanjutan berjumlah 3.894. Kartu hafalan menandainya sebagai arti sementara. Soal otomatis mengabaikan entri itu. Soal pada kata lintas tingkat menggunakan materi yang sudah ada di daftar awal atau materi pelengkap.
+
+## Perubahan dan sumber
+
+- Data aktif untuk kartu lama berasal dari data/vocabulary-data.js dan data/vocabulary-usage-complete.js. Berkas tambahan lama disimpan sebagai arsip. data/advanced.json menyimpan data lanjutan serta pelengkap. assets/js/search.js menyatukan referensi dengan ID lama. Kamus tidak menyalin basis data Hanzii.
+- Pinyin ditinjau dengan bantuan pypinyin, bentuk tradisional dengan OpenCC. Konversi otomatis masih dapat keliru pada bentuk bermakna ganda. Koreksi mencakup 任性 menjadi rènxìng dan 削 pada contoh mengupas apel menjadi xiāo.
+- data/characters.json memuat data karakter turunan dari Unihan dan data dekomposisi Make Me a Hanzi. data/strokes.json berisi pasangan koordinat awal dan akhir goresan untuk pencocokan tulisan tangan. Rincian lisensi ada pada assets/vendor/NOTICE.md.
+- Sumber dipertahankan secara terpisah dari informasi pengguna. Pastikan hak publikasi komersial dokumen sumber sebelum distribusi komersial.

@@ -4,7 +4,7 @@
 const fs=require('fs'),path=require('path');
 const root=path.resolve(__dirname,'..');
 global.window={};
-for(const name of ['vocabulary-data','vocabulary-usage','vocabulary-usage-hsk1','vocabulary-usage-hsk2-reviewed','vocabulary-usage-hsk3-reviewed','vocabulary-usage-hsk3-batch2','vocabulary-usage-hsk4-batch1','vocabulary-usage-hsk5-batch1','vocabulary-usage-hsk6-batch1','vocabulary-usage-hsk3-batch3','vocabulary-usage-hsk4-batch2','vocabulary-usage-hsk6-batch2','vocabulary-usage-hsk5-batch2','vocabulary-usage-hsk3-batch4','vocabulary-usage-hsk4-batch3','vocabulary-usage-hsk6-batch3','vocabulary-usage-hsk5-batch3','vocabulary-usage-hsk3-batch5','vocabulary-usage-hsk4-batch4','vocabulary-usage-hsk5-batch4','vocabulary-usage-complete'])require(path.join(root,'data',name+'.js'));
+for(const name of ['vocabulary-data','vocabulary-usage-complete'])require(path.join(root,'data',name+'.js'));
 const words=window.TSINGSHAN_VOCAB_DATA.vocabulary,usage=window.TSINGSHAN_VOCAB_USAGE;
 const q=value=>'"'+String(value??'').replace(/"/g,'""')+'"';
 const rows=[['id','tingkat','hanzi','pinyin','arti_indonesia_saat_ini','contoh_penggunaan_ada','kelas_kata_tercatat','contoh_sinonim_ada','contoh_antonim_ada','contoh_kolokasi_ada','status_kelengkapan_makna_dan_kelas','catatan']];

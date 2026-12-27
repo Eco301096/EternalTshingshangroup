@@ -13,6 +13,50 @@ const decode=raw=>JSON.parse(raw||'{}');
 const read=key=>decode(S.peekLocal(key));
 const ledger=name=>'progress_v1_'+name;
 let session=null;
+const PERSONAL_KEY='learning_personal_v1';
+const t=(id,zh)=>window.MD?.t?.(id,zh)||id;
+function notify(state){window.Personal?.syncStatus?.(state)}
+function personalPath(key){
+ return /^personal\/(?:profile|(?:n|s|f|l|d|x):[a-zA-Z0-9_.:-]{1,180})$/.test(key);
+}
+function personalCells(map){
+ const cells=Object.create(null);
+ for(const [id,item] of Object.entries(map)){
+   if(personalPath('personal/'+id)&&record(item))cells['personal/'+id]=item;
+ }
+ return cells;
+}
+// Personal records share the vocabulary transaction and the deployed owner
+// rule. Keep them out of the legacy vocabulary UI's in-memory snapshot.
+function savePersonal(map,uid){
+ if(!uid||S.scope!=='user_'+uid||!window.Personal?.isLoggedIn())throw Error('Profil tidak aktif');
+ const before=read(PERSONAL_KEY),key=pairs[1].key;
+ const next=applyChanges(cells('vocab',read(key)),personalCells(before),personalCells(map),Date.now());
+ const encoded=serialize(next);
+ if(new TextEncoder().encode(encoded).length>840000)throw Error('Quota');
+ const old=S.peekLocal(ledger('vocab'));
+ S.setLocal(ledger('vocab'),encoded);
+ try{S.setLocal(PERSONAL_KEY,serialize(map))}
+ catch(e){
+  if(old!==null)S.setLocal(ledger('vocab'),old);
+  else S.removeItem(ledger('vocab'));
+  throw e;
+ }
+ S.backupKey(PERSONAL_KEY);
+ notify('waiting');session?.mark('vocab');
+}
+function receivePersonal(joined){
+ const map={};
+ for(const [key,[,item]] of Object.entries(joined)){
+  if(personalPath(key)&&record(item))map[key.slice(9)]=item;
+ }
+ const previous=read(PERSONAL_KEY);
+ if(!equal(previous,map)){
+  S.restoreLocal(PERSONAL_KEY,serialize(map));S.backupKey(PERSONAL_KEY);
+  window.Personal?.refresh?.();
+ }
+}
+
 
 // Only completed results and study progress travel between devices. An exam
 // currently being answered and the selected display filters stay on this device.
@@ -92,7 +136,10 @@ function rebase(key,view,requested,current){
 function cells(name,initial){
  const raw=S.peekLocal(ledger(name));
  // Legacy progress has no edit times. Real edits and deletions take priority.
- return raw===null?applyChanges({}, {},split(name,initial),1):decode(raw);
+ if(raw!==null)return decode(raw);
+ const initialValues=split(name,initial);
+ if(name==='vocab')Object.assign(initialValues,personalCells(read(PERSONAL_KEY)));
+ return applyChanges({}, {},initialValues,1);
 }
 function changed(key,before,after){
  const pair=pairs.find(p=>p.key===key);
@@ -106,6 +153,13 @@ function changed(key,before,after){
   const updates=applyChanges(cells(pair.name,prev),left,right,Date.now());
   S.setLocal(ledger(pair.name),serialize(updates));
   session?.mark(pair.name);
+  if(pair.name==='exam'){
+   for(const [path,result] of Object.entries(right)){
+    if(path.includes('/results/')&&result.finishedAt&&result.finishedAt!==left[path]?.finishedAt){
+      window.Personal?.recordExam?.(path.split('/')[0],path.split('/')[2],result);
+    }
+   }
+  }
  }catch(e){
   console.warn('[progres] Catatan perubahan tidak dapat disimpan.',e.name);
   session?.warn();
@@ -119,7 +173,7 @@ function start(app,auth,sdk,user){
  const db=sdk.getFirestore(app),valid=()=>!stopped&&auth.currentUser?.uid===user.uid&&S.scope==='user_'+user.uid;
  const status=document.getElementById('syncStatus'),button=document.getElementById('syncBtn'),box=document.getElementById('syncBox'),reload=document.getElementById('syncReload');
  box.classList.remove('hidden');
- let running=null,stale=false,timer,stopped=false,storageError=false;
+ let running=null,stale=false,timer,stopped=false,storageError=false,connected=false;
  const dirty=new Set(names);
  async function syncPart({name,key}){
    const ref=sdk.doc(db,'learners',user.uid,'progress',name);
@@ -144,14 +198,15 @@ function start(app,auth,sdk,user){
     S.restoreLocal(key,serialize(next));S.backupKey(key);stale=true;
    }
    S.setLocal(ledger(name),serialize(joined));
+   if(name==='vocab')receivePersonal(joined);
  }
  async function drain(){
   if(!valid())return false;
   if(navigator.onLine===false){
-   status.textContent='Offline. Perubahan tersimpan di perangkat dan akan dicoba kembali saat terhubung.';
+   notify('waiting');status.textContent=t('Luring. Perubahan tersimpan di perangkat dan akan dicoba kembali saat terhubung.','当前离线。更改已保存在本机，联网后会重试。');
    return false;
   }
-  button.disabled=true;status.textContent='Menyinkronkan progres…';
+  button.disabled=true;notify('saving');status.textContent=t('Menyinkronkan progres…','正在同步进度…');
   const failed=new Set();
   try{
    while(valid()&&dirty.size){
@@ -165,10 +220,12 @@ function start(app,auth,sdk,user){
    if(stale)reload.classList.remove('hidden');
    if(storageError){warn();return false}
    if(failed.size){
-    status.textContent='Sinkronisasi tertunda. Progres tetap tersimpan di perangkat ini. Periksa koneksi, lalu coba lagi.';
+    notify('error');status.textContent=t('Sinkronisasi tertunda. Progres tersimpan di perangkat ini. Periksa koneksi, lalu coba lagi.','同步未完成。进度已保存在本机，请检查网络后重试。');
     return false;
    }
-   status.textContent=stale?'Progres dari perangkat lain sudah tersimpan. Muat ulang untuk melihat perubahan.':'Terakhir disinkronkan pukul '+new Date().toLocaleTimeString('id-ID')+'.';
+   notify('saved');
+   status.textContent=stale?t('Progres dari perangkat lain sudah tersimpan. Muat ulang untuk melihat perubahan.','其他设备上的进度已保存，刷新后查看。'):t('Terakhir disinkronkan pukul ','上次同步 ')+new Date().toLocaleTimeString();
+   if(!connected){connected=true;window.Personal?.connected?.(true)}
    return true;
   }finally{if(valid())button.disabled=false}
  }
@@ -181,10 +238,10 @@ function start(app,auth,sdk,user){
  function mark(name){
   if(!valid())return;
   dirty.add(name);
-  status.textContent='Perubahan tersimpan di perangkat. Menunggu sinkronisasi…';
+  notify('waiting');status.textContent=t('Perubahan tersimpan di perangkat. Menunggu sinkronisasi…','更改已保存到本机，等待同步…');
   clearTimeout(timer);timer=setTimeout(run,3500);
  }
- function warn(){storageError=true;status.textContent='Catatan sinkronisasi gagal disimpan. Periksa ruang penyimpanan perangkat.'}
+ function warn(){storageError=true;notify('error');status.textContent=t('Catatan sinkronisasi gagal disimpan. Periksa ruang penyimpanan perangkat.','无法保存同步记录，请检查本机存储空间。')}
  function end(){
   stopped=true;clearTimeout(timer);window.removeEventListener('online',refresh);
   button.onclick=reload.onclick=null;box.classList.add('hidden');
@@ -194,5 +251,5 @@ function start(app,auth,sdk,user){
  window.addEventListener('online',refresh);
  return run();
 }
-window.TsingshanSync={start,stop,flush,changed,rebase,merge,split,combine,applyChanges};
+window.TsingshanSync={PERSONAL_KEY,savePersonal,start,stop,flush,changed,rebase,merge,split,combine,applyChanges};
 })();

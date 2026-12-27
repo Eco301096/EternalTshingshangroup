@@ -110,7 +110,7 @@ for icon in manifest.get('icons',[]):
     if not (ROOT/icon.get('src','')).is_file(): fail(f'Icon manifest hilang: {icon.get("src")}')
 sw=(ROOT/'service-worker.js').read_text(encoding='utf-8')
 if not re.search(r"const VERSION\s*=\s*['\"]v\d+[-\w]*['\"]",sw): fail('Versi Service Worker tidak ditemukan')
-for required in ('./data/vocabulary-data.js','./data/vocabulary-usage.js','./data/grammar-audit.js'):
+for required in ('./data/vocabulary-data.js','./data/vocabulary-usage-complete.js','./data/grammar-audit.js'):
     if required not in sw: fail(f'Data pembelajaran tidak tercantum dalam shell cache: {required}')
 for rel in re.findall(r"'\./([^']+)'", sw):
     if rel and not (ROOT/rel).exists(): fail(f'Service Worker shell ref hilang: {rel}')
