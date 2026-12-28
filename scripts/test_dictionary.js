@@ -9,7 +9,9 @@ const base=TSINGSHAN_VOCAB_DATA.vocabulary,extra=require('../data/advanced.json'
 const index=VocabIndex.build(base,extra,chars);
 index.hydrate(TSINGSHAN_VOCAB_USAGE);
 assert.equal(base.length,5001);
+assert.doesNotMatch(JSON.stringify([base,extra,TSINGSHAN_VOCAB_USAGE]),/https?:\/\//i);
 assert.equal(extra.advanced.length,5600);
+assert.equal(new Set(extra.advanced.map(w=>w.example.hanzi)).size,5600);
 assert.equal(index.ids.size,base.length+extra.advanced.length+extra.additional.length);
 assert.equal(index.list.length,8921);
 for(const [i,w] of extra.advanced.entries()){
@@ -68,3 +70,24 @@ assert.equal(fs.readdirSync('pdf').filter(s=>/^HSK6.*jawaban\.pdf$/i.test(s)).le
 assert.ok(!/HSK6-H6\d+-(audio\.mp3|soal\.pdf)/.test(fs.readFileSync('arsip-hsk6.html','utf8')));
 assert.equal(fs.readFileSync('index.html','utf8'),fs.readFileSync('TSINGSHAN_MANDARIN_HSK1_6.html','utf8'));
 console.log('PASS',index.list.length,'headwords, all source rows, pronunciation, search, filters, examples and archive');
+// All advanced entries must keep their own translated sentence and pronunciation.
+const canonical=s=>s.normalize('NFC').toLowerCase().replace(/[\s.'’-]/g,'');
+for(const w of extra.advanced){
+ const x=w.example;
+ assert.ok(x?.hanzi.includes(w.hanzi)&&x.indonesia.trim()&&x.pinyin.trim(),w.id);
+ assert.ok(canonical(x.pinyin).includes(canonical(w.pinyin)),w.id+' '+x.pinyin);
+ assert.ok(!/[~|]|https?:|undefined/.test(x.hanzi+x.pinyin+x.indonesia),w.id);
+ const entry=index.ids.get(w.id);
+ assert.ok(entry.uses.length,w.id);
+ for(const rel of w.related||[]){
+  assert.ok(rel.kata&&rel.kata!==w.hanzi&&rel.catatan&&rel.jenis&&rel.kataPinyin,w.id);
+  assert.ok(rel.hanzi.includes(rel.kata)&&rel.pinyin&&rel.indonesia,w.id);
+  assert.ok(canonical(rel.pinyin).includes(canonical(rel.kataPinyin)),w.id+' '+rel.kata);
+  assert.ok(entry.related.some(r=>r.hanzi===rel.hanzi),w.id);
+ }
+}
+assert.equal(index.search('树枝随风摆动',{level:'HSK7-9'})[0].hanzi,'摆动');
+assert.ok(index.terms.get('旺季').related.some(x=>x.kata==='淡季'&&x.jenis.includes('Antonim')));
+assert.ok(index.terms.get('成年').indonesia.includes('dewasa'));
+assert.ok(index.terms.get('地道').sources.some(x=>x.level==='HSK7-9'&&x.example.hanzi.includes('一条地道')));
+console.log('PASS all 5600 advanced rows and their contextual relations');

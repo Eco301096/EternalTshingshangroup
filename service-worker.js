@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='v30-kamus-bacaan';
+const VERSION='v31-kamus-contoh-3839';
 const SHELL_CACHE=`tsingshan-shell-${VERSION}`;
 const RUNTIME_CACHE=`tsingshan-runtime-${VERSION}`;
 const PACKAGE_CACHE=`tsingshan-packages-${VERSION}`;

@@ -183,14 +183,22 @@ function wordView(w,change){
   const refs=(w.sources||[]).filter(s=>s.level==='HSK7-9');
   if(refs.length){
     const ref=box(title(t('HSK 7–9 · Daftar sumber','HSK 7–9 · 词表记录')),muted(t('Arti dan kelas pada daftar lanjutan masih dalam peninjauan.','高等词表的释义与词性仍在校对。')));
-    for(const s of refs)ref.append(div('dt-sense',row(tag(s.pinyin),s.pos&&tag(speechClass(s.pos)),muted('#'+s.number+' · '+t('hlm. ','页 ')+s.sourcePage)),s.indonesia?el('strong','',s.indonesia):muted(t('Arti pada daftar awal perlu dicocokkan dengan makna tingkat lanjut.','旧版释义与高等词义仍需核对。')),s.example&&!uses.some(u=>u.sourceId===s.id)&&sample(s.example,w.hanzi)));
+    for(const s of refs)ref.append(div('dt-sense',row(tag(s.pinyin),s.pos&&tag(speechClass(s.pos)),muted('#'+s.number+' · '+t('hlm. ','页 ')+s.sourcePage)),s.indonesia?el('strong','',s.indonesia):muted(t('Arti pada daftar awal perlu dicocokkan dengan makna tingkat lanjut.','旧版释义与高等词义仍需核对。')),s.example&&!uses.some(u=>u.sourceId===s.id||u.hanzi===s.example.hanzi)&&sample(s.example,w.hanzi)));
     list.append(ref);
   }
   if(!uses.length)list.append(box(muted(t('Contoh dan kelas kata per makna masih perlu diperiksa.','分义例句与词性待核对。'))));
   const items=neighbors(w,false);
   const sets=items.filter(x=>/^(syn|ant|semantic|negative)$/.test(x.kind));
   const preview=box(title(t('Hubungan kata','词语关联')),muted(t('Bandingkan makna dalam kalimat sebelum menukar dua kata.','近义词不一定能互换，请结合例句辨析。')));
-  if(sets.length)preview.append(blocks(sets,'',3));
+  if(sets.length){
+    preview.append(blocks(sets,'',3));
+    const examples=sets.filter(n=>['syn','ant'].includes(n.kind)&&n.source?.hanzi&&n.source?.indonesia);
+    if(examples.length){
+      const more=el('details','dt-relations',el('summary','',t('Contoh sinonim dan antonim','近反义词例句')+' ('+examples.length+')'));
+      more.append(page(examples.map(({kind,source:r})=>()=>div('dt-sense',row(tag(kindLabel(kind)),wordText(r.kata)),muted(r.catatan),sample(r,r.kata))),3,'dt-stack'));
+      preview.append(more);
+    }
+  }
   const warning=relationNotice(w);if(warning)preview.append(warning);
   preview.append(row(btn(t('Lihat graf','查看图谱'),()=>change('graph'),'dt-primary'),btn(t('Bandingkan','词语辨析'),()=>change('compare'))));
   const phrases=items.filter(x=>/^(compound|phrase|collocation)$/.test(x.kind));
@@ -203,7 +211,7 @@ function examplesView(w,phrasesOnly=false) {
   const list=stack();
   const entries=relations(w).filter(r=>!phrasesOnly||/^(compound|phrase|collocation)$/.test(relationKind(r)));
   const uses=meanings(w);
-  const extra=(w.sources||[]).filter(s=>s.example&&!uses.some(u=>u.sourceId===s.id)).map(s=>({...s.example,jenis:s.pos,makna:s.indonesia}));
+  const extra=(w.sources||[]).filter(s=>s.example&&!uses.some(u=>u.sourceId===s.id||u.hanzi===s.example.hanzi)).map(s=>({...s.example,jenis:s.pos,makna:s.indonesia}));
   const all=phrasesOnly?entries:[...uses,...extra,...entries];
   const examples=all.filter(x=>x.hanzi&&x.indonesia);
   if(phrasesOnly&&entries.length)list.append(blocks(entries.map(r=>({kind:relationKind(r),word:relatedEntry(w,r,relationKind(r)),source:r})),w.hanzi));

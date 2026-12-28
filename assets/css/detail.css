@@ -127,3 +127,8 @@
   .dt-graph .dt-bar{gap:6px}
 }
 @media(max-width:355px){.dt-grid{grid-template-columns:1fr}}
+
+.dt-relations {margin-block:1rem; min-width:0}
+.dt-relations summary {font-weight:700; cursor:pointer; padding:.8rem; border:1px solid currentColor; border-radius:.75rem}
+.dt-relations[open] summary {margin-bottom:.8rem}
+.dt-relations summary:focus-visible {outline:3px solid currentColor; outline-offset:3px}

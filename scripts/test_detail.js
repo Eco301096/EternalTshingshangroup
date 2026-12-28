@@ -108,3 +108,17 @@ for(const useChinese of [false,true]){
   }
 }
 console.log('PASS Indonesian morphology, eight exercises, dialogues and ID audio dispatch in both menus.');
+
+chinese=false;
+const advancedRows=require('../data/advanced.json').advanced;
+const peakRow=advancedRows.find(r=>r.hanzi==='旺季');
+const peakWord={...peakRow,levels:['HSK7-9'],sources:[peakRow],uses:[{...peakRow.example,jenis:peakRow.pos,makna:peakRow.indonesia,sourceId:peakRow.id}]};
+detail.render(host,peakWord,'word');
+assert.match(host.textContent,/Contoh sinonim dan antonim/);
+assert.match(host.textContent,/Menginap di hotel lebih murah saat musim sepi/);
+detail.render(host,peakWord,'examples');
+assert.ok(host.textContent.includes(peakRow.example.indonesia));
+const sharedRow=advancedRows.find(r=>r.hanzi==='地道'&&r.pinyin==='dìdào');
+detail.render(host,{...sharedRow,level:'HSK6',uses:[{...sharedRow.example,jenis:sharedRow.pos,makna:sharedRow.indonesia}],sources:[sharedRow]},'examples');
+assert.equal(host.textContent.split(sharedRow.example.indonesia).length,2);
+console.log('PASS contextual example display and cross-level duplicate filtering');

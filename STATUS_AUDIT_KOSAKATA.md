@@ -1,24 +1,31 @@
-# Cakupan kamus Tsingshan Mandarin
+# Audit kosakata Tsingshan Mandarin · HSK 1–9
 
-| Daftar awal | Entri | Dengan contoh | Dengan kolokasi | Contoh sinonim | Contoh antonim |
+Setiap entri kini mempunyai setidaknya satu kalimat Mandarin dengan pinyin dan terjemahan Indonesia. Satu kata dapat muncul di beberapa tingkat atau mempunyai beberapa bacaan. Hitungan di bawah mengikuti baris daftar asli. Kolom sinonim dan antonim menunjukkan berapa entri yang memiliki sedikitnya satu contoh untuk jenis hubungan itu pada kartu kata yang sama.
+
+| Tingkat | Entri | Ada contoh | Ada sinonim | Ada antonim | Ada keduanya |
 |---|---:|---:|---:|---:|---:|
-| HSK 1 | 150 | 150 | 150 | 69 | 28 |
-| HSK 2 | 151 | 151 | 151 | 90 | 47 |
-| HSK 3 | 300 | 300 | 300 | 172 | 88 |
-| HSK 4 | 600 | 600 | 600 | 397 | 193 |
-| HSK 5 | 1.300 | 1.300 | 1.300 | 577 | 349 |
-| HSK 6 | 2.500 | 2.500 | 2.500 | 1.212 | 644 |
-| Total | 5.001 | 5.001 | 5.001 | 2.517 | 1.349 |
+| HSK 1 | 150 | 150 | 111 | 34 | 27 |
+| HSK 2 | 151 | 151 | 128 | 53 | 53 |
+| HSK 3 | 300 | 300 | 231 | 97 | 96 |
+| HSK 4 | 600 | 600 | 479 | 196 | 189 |
+| HSK 5 | 1.300 | 1.300 | 705 | 357 | 226 |
+| HSK 6 | 2.500 | 2.500 | 1.286 | 654 | 439 |
+| HSK 7–9 | 5.600 | 5.600 | 3.238 | 1.498 | 950 |
+| **Total** | **10.601** | **10.601** | **6.178** | **2.889** | **1.980** |
 
-Pengujian struktur mencakup seluruh 5.001 entri. Dibandingkan dengan versi a075ab3, 601 arti utama dan 43 entri pinyin berubah, termasuk perluasan makna. Revisi makna, contoh, kelas atau relasi menyentuh 2.290 bentuk Hanzi. Angka ini tidak menghitung kesalahan terjemahan murni. Ada 6.368 contoh penggunaan dan 9.189 contoh hubungan untuk 4.995 bentuk unik. CSV contoh mencakup 15.592 baris karena beberapa kata muncul di dua level.
+## Perubahan sejak b9a93e6
 
-Lihat data/antrian-audit-kosakata.csv untuk cakupan setiap baris. Bidang yang terisi belum menjamin bahwa semua makna, nada, terjemahan, ragam, relasi dan kelas telah diverifikasi. Masih ada 2.484 entri tanpa contoh sinonim dan 3.652 tanpa contoh antonim. Tidak semua kata memiliki pasangan yang sesuai. Contoh per makna dan definisi Mandarin belum lengkap.
+Dari 3.839 entri yang sebelumnya belum memiliki contoh, 3.839 kini memiliki kalimat lengkap. Sebanyak 2.343 memiliki contoh sinonim, 1.032 memiliki contoh antonim, dan 639 masuk kedua kelompok. Pada 1.103 entri, belum ada pasangan yang dicantumkan. Misalnya, 半径 (jari-jari) tidak berlawanan dengan 直径 (diameter). Keduanya berkaitan, tetapi memasangkannya sebagai antonim bisa menyesatkan.
 
-## Daftar lanjutan
+Di seluruh daftar HSK ada 3.888 tambahan hubungan kata beserta contoh dan terjemahan, terdiri dari 2.804 sinonim dan 1.084 antonim. Satu hubungan tambahan ada pada kata pelengkap 才能. Satu kalimat dapat dipakai kembali bila kata yang dicari menjadi padanan kata lain.
 
-Daftar pengguna hsk-7-9-vocabulary-list.pdf, 80 halaman, menggabungkan tingkat 7–9 dalam standar HSK 3.0. Daftar awal 1–6 tetap mengikuti pengelompokan berkas V4. Kamus menyimpan nomor, tingkat, bacaan dan halaman dari setiap baris. Mode HSK 7–9 mencakup 5.600 entri dalam 5.585 bentuk, termasuk 15 bentuk berulang. Sebanyak 1.688 bentuk juga ada di daftar awal. Penggabungan mempertahankan ID lama dan tidak menghapus riwayat.
+## Cara membaca hasil
 
-Kamus mencakup 8.921 bentuk unik setelah penambahan 32 entri pelengkap, tiga di antaranya juga ada di kelompok lanjut. Terjemahan pertama dan kelas kata tersedia untuk semua baris lanjutan. Sebagian arti bersumber dari padanan daftar awal dan perlu dicocokkan lagi dengan penggunaan tingkat lanjut. Semua 5.600 baris lanjutan masih berstatus perlu tinjauan bahasa. Hasil yang hanya ada di daftar lanjutan berjumlah 3.894. Sebanyak 105 baris memiliki contoh khusus tingkat lanjut, termasuk seluruh pasangan dengan Hanzi berulang. Setelah menyertakan contoh dari daftar awal dan pelengkap, 3.839 bentuk tingkat lanjut masih belum memiliki contoh kalimat. Berkas data/kosakata_hsk7_9.csv membedakan contoh khusus dan materi lintas tingkat. Kartu hafalan menandai 3.894 bentuk yang hanya ada di tingkat lanjut sebagai arti sementara. Soal otomatis mengabaikan entri itu. Soal pada kata lintas tingkat menggunakan materi yang sudah ada di daftar awal atau materi pelengkap.
+- Buka kartu kata dan bagian **Hubungan kata** untuk membandingkan contoh. Di menu **Belajar**, unduh **Contoh dan relasi HSK 1–9 (CSV)**. Berkas data/contoh-penggunaan.csv memiliki 25.083 baris materi. Daftar data/kosakata_hsk7_9.csv menampilkan contoh utama tiap nomor. Untuk kata lintas tingkat, contoh relasinya tetap tersimpan pada entri asal di berkas gabungan.
+- Daftar awal HSK 1–6 mengikuti berkas V4. Seluruh 5.001 entri mempunyai contoh penggunaan dan kolokasi. Ada 6.368 contoh penggunaan dan 9.661 contoh hubungan termasuk kolokasi pada 4.995 bentuk Hanzi. Rincian cakupan per nomor ada di data/antrian-audit-kosakata.csv.
+- Daftar hsk-7-9-vocabulary-list.pdf menggabungkan HSK 7–9. Nomor dan halaman 5.600 entri dipertahankan. Terdapat 5.585 bentuk Hanzi, termasuk 1.688 yang juga ada di daftar awal. Ada 3.945 contoh khusus tingkat lanjut dan 1.655 contoh dari kartu lintas tingkat. Seluruh 5.600 kalimat berbeda satu sama lain. Dengan 32 entri pelengkap, kamus memuat 8.921 bentuk Hanzi unik.
+- Pemeriksaan otomatis mencakup kelengkapan data, kata sasaran dalam kalimat, pinyin, terjemahan dan tampilan kartu. Peninjauan bahasa per makna, ragam dan kelas kata masih diperlukan. Pasangan kata berlaku sesuai konteks kalimatnya. Kata dengan beberapa makna belum tentu bisa saling menggantikan pada semua contoh. Kolom kosong menandakan belum ada pasangan yang disertakan. Sebagian kata memang tidak memiliki antonim langsung.
+- Status tinjauan bahasa tetap aktif untuk tingkat lanjut. Kartu yang hanya ada di daftar lanjutan tetap dikecualikan dari soal otomatis. Riwayat belajar dan nomor lama dipertahankan.
 
 ## Perubahan dan sumber
 
