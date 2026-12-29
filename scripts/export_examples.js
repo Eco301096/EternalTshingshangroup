@@ -22,7 +22,7 @@ for (const s of advanced) {
  const origin=s.exampleFrom==='existing'?'Contoh lintas tingkat':'Contoh khusus HSK 7–9';
  const x=s.example;
  if(!x?.hanzi?.includes(s.hanzi)||!x.indonesia?.trim()||!x.pinyin?.trim())throw Error('Contoh '+s.id);
- const relations=shared?.related||s.related||[];
+ const relations=[...(shared?.related||[]),...(s.related||[])];
  const list=type=>relations.filter(r=>r.jenis.startsWith(type)).map(r=>r.kata).join(' / ');
  const scope=shared?'Relasi pada lema lintas tingkat, cocokkan maknanya':'Relasi pada lema tingkat lanjut';
  const row=[s.id,'HSK 7–9',s.number,s.sourcePage,s.hanzi,s.traditional,s.pinyin,s.pos,s.indonesia,'Perlu tinjauan bahasa',origin,x.hanzi,x.pinyin,x.indonesia,list('Sinonim'),list('Antonim'),scope,relations.filter(r=>/^(Frasa|Kolokasi)/.test(r.jenis)).map(r=>r.kata).join(' / ')];

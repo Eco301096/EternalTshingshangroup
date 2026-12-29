@@ -22,6 +22,8 @@ function build(base,adv,chars){
   if(!w){
    w={...row,levels:[row.level],uses:row.uses||[],related:row.related||[],sources:[]};terms.set(w.hanzi,w);
   }else if(!w.levels.includes(row.level))w.levels.push(row.level);
+  // Preserve the examples for every reading without mutating the source array.
+  if(w.sources.length&&row.related?.length)w.related=[...w.related,...row.related];
   w.sources.push(row);ids.set(row.id,w);
  }
  const list=[...terms.values()],radicals=new Set(),classes=new Set(),prefix=new Map();

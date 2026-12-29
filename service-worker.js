@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='v32-kamus-frasa';
+const VERSION='v33-kamus-makna';
 const SHELL_CACHE=`tsingshan-shell-${VERSION}`;
 const RUNTIME_CACHE=`tsingshan-runtime-${VERSION}`;
 const PACKAGE_CACHE=`tsingshan-packages-${VERSION}`;

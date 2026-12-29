@@ -101,3 +101,14 @@ for(const [field,kind] of [['advancedSynonym','Sinonim'],['advancedAntonym','Ant
  assert.equal(cards.length,extra.stats[field]);
 }
 console.log('PASS phrase boundaries, example target and dictionary relationship counters');
+
+for(const row of [...base,...advanced]){
+ const word=index.ids.get(row.id);
+ assert.ok(word.uses.length&&word.related.some(r=>/^(Sinonim|Antonim|Kolokasi|Frasa)/.test(r.jenis)&&r.hanzi&&r.indonesia),row.id);
+}
+const fans=index.terms.get('粉丝');
+assert.ok(fans.related.some(r=>r.kata==='把粉丝泡软'));
+assert.ok(fans.related.some(r=>r.kata==='拥趸'));
+assert.ok(!advanced.find(w=>w.id==='hsk79-1168').related.some(r=>r.kata==='拥趸'));
+assert.ok(index.terms.get('潜能').related.some(r=>r.kata==='潜力'));
+console.log('PASS 10601 HSK source entries with examples and at least one contextual phrase or relationship');
