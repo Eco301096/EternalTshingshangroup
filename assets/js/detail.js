@@ -212,7 +212,10 @@ function examplesView(w,phrasesOnly=false) {
   const entries=relations(w).filter(r=>!phrasesOnly||/^(compound|phrase|collocation)$/.test(relationKind(r)));
   const uses=meanings(w);
   const extra=(w.sources||[]).filter(s=>s.example&&!uses.some(u=>u.sourceId===s.id||u.hanzi===s.example.hanzi)).map(s=>({...s.example,jenis:s.pos,makna:s.indonesia}));
-  const all=phrasesOnly?entries:[...uses,...extra,...entries];
+  // A short phrase may use the headword's sentence. Keep it on the phrase tab
+  // and present that sentence just once on the combined examples tab.
+  const primary=[...uses,...extra];
+  const all=phrasesOnly?entries:[...primary,...entries.filter(r=>relationKind(r)!=='phrase'||!primary.some(u=>u.hanzi===r.hanzi&&u.indonesia===r.indonesia))];
   const examples=all.filter(x=>x.hanzi&&x.indonesia);
   if(phrasesOnly&&entries.length)list.append(blocks(entries.map(r=>({kind:relationKind(r),word:relatedEntry(w,r,relationKind(r)),source:r})),w.hanzi));
   if(examples.length){

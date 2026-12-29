@@ -122,3 +122,12 @@ const sharedRow=advancedRows.find(r=>r.hanzi==='地道'&&r.pinyin==='dìdào');
 detail.render(host,{...sharedRow,level:'HSK6',uses:[{...sharedRow.example,jenis:sharedRow.pos,makna:sharedRow.indonesia}],sources:[sharedRow]},'examples');
 assert.equal(host.textContent.split(sharedRow.example.indonesia).length,2);
 console.log('PASS contextual example display and cross-level duplicate filtering');
+
+const radius=advancedRows.find(r=>r.hanzi==='半径');
+const radiusWord={...radius,sources:[radius],uses:[{...radius.example,jenis:radius.pos,makna:radius.indonesia,sourceId:radius.id}]};
+for(const tab of ['examples','collocations']){
+ detail.render(host,radiusWord,tab);
+ assert.equal(host.textContent.split(radius.example.indonesia).length,2);
+ if(tab==='collocations')assert.match(host.textContent,/jari-jari lingkaran/);
+}
+console.log('PASS examples and phrases shown once per tab');

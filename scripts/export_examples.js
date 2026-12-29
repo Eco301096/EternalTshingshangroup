@@ -16,7 +16,7 @@ for(const w of window.TSINGSHAN_VOCAB_DATA.vocabulary){
 }
 const {advanced,additional}=require('../data/advanced.json');
 const supplements=new Map(additional.map(w=>[w.hanzi,w]));
-const csv79=[['ID','Tingkat','Nomor','Halaman','Hanzi','Tradisional','Pinyin','Kelas kata','Arti Indonesia','Status bahasa','Asal contoh','Kalimat','Pinyin kalimat','Terjemahan Indonesia','Sinonim kontekstual','Antonim kontekstual','Cakupan relasi']];
+const csv79=[['ID','Tingkat','Nomor','Halaman','Hanzi','Tradisional','Pinyin','Kelas kata','Arti Indonesia','Status bahasa','Asal contoh','Kalimat','Pinyin kalimat','Terjemahan Indonesia','Sinonim kontekstual','Antonim kontekstual','Cakupan relasi','Frasa atau kolokasi']];
 for (const s of advanced) {
  const shared=window.TSINGSHAN_VOCAB_USAGE[s.hanzi]||supplements.get(s.hanzi);
  const origin=s.exampleFrom==='existing'?'Contoh lintas tingkat':'Contoh khusus HSK 7–9';
@@ -25,7 +25,7 @@ for (const s of advanced) {
  const relations=shared?.related||s.related||[];
  const list=type=>relations.filter(r=>r.jenis.startsWith(type)).map(r=>r.kata).join(' / ');
  const scope=shared?'Relasi pada lema lintas tingkat, cocokkan maknanya':'Relasi pada lema tingkat lanjut';
- const row=[s.id,'HSK 7–9',s.number,s.sourcePage,s.hanzi,s.traditional,s.pinyin,s.pos,s.indonesia,'Perlu tinjauan bahasa',origin,x.hanzi,x.pinyin,x.indonesia,list('Sinonim'),list('Antonim'),scope];
+ const row=[s.id,'HSK 7–9',s.number,s.sourcePage,s.hanzi,s.traditional,s.pinyin,s.pos,s.indonesia,'Perlu tinjauan bahasa',origin,x.hanzi,x.pinyin,x.indonesia,list('Sinonim'),list('Antonim'),scope,relations.filter(r=>/^(Frasa|Kolokasi)/.test(r.jenis)).map(r=>r.kata).join(' / ')];
  if(row.some(v=>/^[=+@-]|https?:\/\//.test(String(v))))throw Error('Periksa '+s.id);
  csv79.push(row);
  rows.push([s.id,'HSK 7–9',s.hanzi,s.pinyin,s.indonesia,s.pos,s.hanzi,origin,x.hanzi,x.pinyin,x.indonesia]);

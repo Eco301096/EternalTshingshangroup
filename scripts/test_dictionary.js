@@ -82,6 +82,7 @@ for(const w of extra.advanced){
  for(const rel of w.related||[]){
   assert.ok(rel.kata&&rel.kata!==w.hanzi&&rel.catatan&&rel.jenis&&rel.kataPinyin,w.id);
   assert.ok(rel.hanzi.includes(rel.kata)&&rel.pinyin&&rel.indonesia,w.id);
+  if(rel.jenis==='Frasa dalam konteks')assert.ok(rel.kata.includes(w.hanzi),w.id);
   assert.ok(canonical(rel.pinyin).includes(canonical(rel.kataPinyin)),w.id+' '+rel.kata);
   assert.ok(entry.related.some(r=>r.hanzi===rel.hanzi),w.id);
  }
@@ -91,3 +92,12 @@ assert.ok(index.terms.get('旺季').related.some(x=>x.kata==='淡季'&&x.jenis.i
 assert.ok(index.terms.get('成年').indonesia.includes('dewasa'));
 assert.ok(index.terms.get('地道').sources.some(x=>x.level==='HSK7-9'&&x.example.hanzi.includes('一条地道')));
 console.log('PASS all 5600 advanced rows and their contextual relations');
+
+const primaryWithPhrase=advanced.find(x=>x.hanzi==='半径');
+assert.ok(primaryWithPhrase.related.some(x=>x.kata==='圆的半径'&&x.jenis==='Frasa dalam konteks'));
+assert.ok(index.terms.get('旬').indonesia.includes('sepuluh tahun'));
+for(const [field,kind] of [['advancedSynonym','Sinonim'],['advancedAntonym','Antonim'],['advancedPhrases','Frasa dalam konteks']]){
+ const cards=advanced.filter(w=>index.ids.get(w.id).related.some(r=>r.jenis.startsWith(kind)));
+ assert.equal(cards.length,extra.stats[field]);
+}
+console.log('PASS phrase boundaries, example target and dictionary relationship counters');
