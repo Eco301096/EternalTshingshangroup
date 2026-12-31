@@ -1,33 +1,43 @@
-# Audit kosakata Tsingshan Mandarin · HSK 1–9
+# Audit bahasa Mandarin–Indonesia · HSK 1–9
 
-Setiap entri kini mempunyai setidaknya satu kalimat Mandarin dengan pinyin dan terjemahan Indonesia, disertai setidaknya satu sinonim, antonim, kolokasi atau frasa dalam konteks. Satu kata dapat muncul di beberapa tingkat atau mempunyai beberapa bacaan. Hitungan di bawah mengikuti baris daftar asli. Kolom sinonim dan antonim menunjukkan berapa entri yang memiliki sedikitnya satu contoh untuk jenis hubungan itu pada baris sumber atau pada kata yang sama di daftar awal. Untuk satu Hanzi dengan dua makna lanjutan, ekspor membedakan masing-masing nomor. Misalnya, 粉丝 pada contoh memasak berarti soun, sedangkan 粉丝 pada contoh di gedung teater berarti penggemar.
+Seluruh 10.601 entri memiliki contoh Mandarin, pinyin kalimat dan terjemahan Indonesia. Sejak versi 21198d5, **3.728 baris** mengalami perubahan pada kata utama, contoh atau hubungan kata. Nomor, urutan, Hanzi, level dan halaman sumber tetap sama.
 
-| Tingkat | Entri | Ada contoh | Ada sinonim | Ada antonim | Ada keduanya |
-|---|---:|---:|---:|---:|---:|
-| HSK 1 | 150 | 150 | 111 | 34 | 27 |
-| HSK 2 | 151 | 151 | 128 | 53 | 53 |
-| HSK 3 | 300 | 300 | 231 | 97 | 96 |
-| HSK 4 | 600 | 600 | 479 | 196 | 189 |
-| HSK 5 | 1.300 | 1.300 | 705 | 357 | 226 |
-| HSK 6 | 2.500 | 2.500 | 1.286 | 654 | 439 |
-| HSK 7–9 | 5.600 | 5.600 | 3.392 | 1.508 | 952 |
-| **Total** | **10.601** | **10.601** | **6.332** | **2.899** | **1.982** |
+| Tingkat | Entri | Berubah | Ada sinonim | Ada antonim | Ada keduanya | Hanya frasa atau kolokasi |
+|---|---:|---:|---:|---:|---:|---:|
+| HSK 1 | 150 | 63 | 112 | 34 | 28 | 32 |
+| HSK 2 | 151 | 55 | 130 | 53 | 53 | 21 |
+| HSK 3 | 300 | 117 | 244 | 97 | 96 | 55 |
+| HSK 4 | 600 | 252 | 515 | 199 | 192 | 78 |
+| HSK 5 | 1.300 | 615 | 886 | 363 | 281 | 332 |
+| HSK 6 | 2.500 | 1.035 | 1.497 | 688 | 463 | 778 |
+| HSK 7–9 | 5.600 | 1.591 | 3.589 | 1.549 | 1.003 | 1.465 |
+| Total | 10.601 | 3.728 | 6.973 | 2.983 | 2.116 | 2.761 |
 
-## Perubahan sejak b9a93e6
+Hitungan mengikuti nomor sumber. Kata yang sama bisa ada di lebih dari satu tingkat. Pasangan pada kartu yang dipakai bersama juga dihitung pada setiap barisnya. Untuk Hanzi yang punya dua entri khusus tingkat lanjut, setiap contoh dan hubungannya dinilai menurut nomor masing-masing.
 
-Dari 3.839 entri yang sebelumnya belum memiliki contoh, 3.839 kini memiliki kalimat lengkap. Sebanyak 2.479 memiliki contoh sinonim, 1.039 memiliki contoh antonim, dan 640 masuk kedua kelompok. Sebanyak 2.878 entri memiliki setidaknya satu pasangan. Untuk 961 entri lainnya, materi menampilkan frasa dalam konteks. Hubungan ini dipisahkan dari sinonim dan antonim. Misalnya, 半径 (jari-jari) tidak berlawanan dengan 直径 (diameter). Keduanya berkaitan, tetapi memasangkannya sebagai antonim bisa menyesatkan.
+## Perubahan sejak 21198d5
 
-Di seluruh daftar HSK ada 4.052 tambahan hubungan kata beserta contoh dan terjemahan, terdiri dari 2.958 sinonim dan 1.094 antonim. Satu hubungan tambahan ada pada kata pelengkap 才能. Satu kalimat dapat dipakai kembali bila kata yang dicari menjadi padanan kata lain.
+- Arti utama berubah pada 853 baris. Pinyin lema berubah pada 61 baris, termasuk pemisahan bacaan dan penulisan nama diri.
+- Ada perubahan kalimat Mandarin pada 81 baris, terjemahan contoh pada 725 baris, dan pinyin contoh pada 695 baris. Satu baris bisa mengalami beberapa perubahan.
+- Penyuntingan menghasilkan 532 penambahan contoh sinonim dan 95 contoh antonim, termasuk pengganti. Sebanyak 10 catatan pasangan lama dilepas atau diganti. Setiap pasangan baru dilengkapi catatan pemakaian dan terjemahan. Hitungan ini mengacu pada catatan sumber sebelum digunakan lintas tingkat.
+- Semua 3.839 baris yang dahulu tidak memiliki contoh tetap memiliki kalimat. Di kelompok ini, 2.499 baris memiliki sinonim, 1.049 memiliki antonim dan 954 memakai frasa atau kolokasi saja.
 
-Sebanyak 1.021 entri lanjutan memuat frasa dalam konteks, termasuk sebagian entri yang juga punya padanan. Sebagian frasa diambil dari contoh utama agar pembaca dapat melihat batas frasa dan artinya. Tab Kolokasi menampilkan frasa tersebut bersama kalimat utuh. Frasa atau potongan kalimat ini tidak semuanya merupakan kolokasi tetap.
+## Contoh yang dapat diperiksa
+
+| Kata | Contoh | Penjelasan |
+|---|---|---|
+| 结果 | 结果出来了。 / 这棵树开始结果了。 | Hasil sudah keluar (jiéguǒ). Pohon ini mulai berbuah (jiēguǒ). |
+| 东西 | 桌子上有很多东西。 / 这条路是东西走向。 | Barang dibaca dōngxi. Arah timur–barat dibaca dōngxī. |
+| 扭曲 | 别扭曲我的意思。 | 别 berarti jangan. 扭曲 dibaca niǔqū dan berarti memutarbalikkan maksud. |
+| 泄漏 | 管道发生了泄漏。 | Pipa bocor. Untuk informasi rahasia, gunakan 泄露. |
+| 缺口 | 碗边有个缺口。 | Ada bagian yang pecah di tepi mangkuk. |
 
 ## Cara membaca hasil
 
-- Buka kartu kata dan bagian **Hubungan kata** untuk membandingkan contoh. Di menu **Belajar**, unduh **Contoh dan relasi HSK 1–9 (CSV)**. Berkas data/contoh-penggunaan.csv memiliki 26.268 baris materi. Daftar data/kosakata_hsk7_9.csv menampilkan contoh utama tiap nomor. Untuk kata lintas tingkat, contoh relasinya tetap tersimpan pada entri asal di berkas gabungan.
-- Daftar awal HSK 1–6 mengikuti berkas V4. Seluruh 5.001 entri mempunyai contoh penggunaan dan kolokasi. Ada 6.368 contoh penggunaan dan 9.661 contoh hubungan termasuk kolokasi pada 4.995 bentuk Hanzi. Rincian cakupan per nomor ada di data/antrian-audit-kosakata.csv.
-- Daftar hsk-7-9-vocabulary-list.pdf menggabungkan HSK 7–9. Nomor dan halaman 5.600 entri dipertahankan. Terdapat 5.585 bentuk Hanzi, termasuk 1.688 yang juga ada di daftar awal. Ada 3.945 contoh khusus tingkat lanjut dan 1.655 contoh dari kartu lintas tingkat. Seluruh 5.600 kalimat berbeda satu sama lain. Dengan 32 entri pelengkap, kamus memuat 8.921 bentuk Hanzi unik.
-- Pemeriksaan otomatis mencakup kelengkapan data, kata sasaran dalam kalimat, pinyin, terjemahan dan tampilan kartu. Peninjauan bahasa per makna, ragam dan kelas kata masih diperlukan. Pasangan kata berlaku sesuai konteks kalimatnya. Kata dengan beberapa makna belum tentu bisa saling menggantikan pada semua contoh. Kolom kosong menandakan belum ada pasangan yang disertakan. Sebagian kata memang tidak memiliki antonim langsung.
-- Status tinjauan bahasa tetap aktif untuk tingkat lanjut. Kartu yang hanya ada di daftar lanjutan tetap dikecualikan dari soal otomatis. Riwayat belajar dan nomor lama dipertahankan.
+- Buka kartu kata untuk melihat contoh dan hubungan kata. Gunakan data/contoh-penggunaan.csv untuk memeriksa setiap contoh serta data/kosakata_hsk7_9.csv untuk daftar tingkat lanjut.
+- Pemeriksaan menyeluruh meliputi struktur, keberadaan kata, keterbacaan pinyin per suku kata, duplikasi dan kelengkapan pasangan contoh. Peninjauan bahasa berbantuan AI menggunakan konteks kalimat. Belum ada pengesahan independen dari pengajar untuk setiap makna atau ragam bahasa. Kolom kosong berarti belum ada padanan yang dicantumkan. Banyak istilah konkret tidak memiliki lawan kata langsung.
+- Pelafalan percakapan dapat berbeda dari bentuk kamus, misalnya 不去 dibaca bú qù, 个 pada 一个 dapat dibaca ringan, dan 发 dibaca ringan dalam 头发. Kata kerja terpisah 唱歌 dapat muncul sebagai 唱了一首歌.
+- Sumber HSK 7–9 menggabungkan ketiga tingkat. Status tinjauan tetap dipertahankan. Kartu khusus tingkat lanjut tetap di luar latihan otomatis. Seluruh 5.600 contoh utama tingkat lanjut berbeda satu sama lain. Bersama 32 entri tambahan, indeks memuat 8.921 bentuk Hanzi berbeda.
 
 ## Perubahan dan sumber
 
