@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='v34-audit-bahasa';
+const VERSION='v35-kelas-kata';
 const SHELL_CACHE=`tsingshan-shell-${VERSION}`;
 const RUNTIME_CACHE=`tsingshan-runtime-${VERSION}`;
 const PACKAGE_CACHE=`tsingshan-packages-${VERSION}`;

@@ -1,6 +1,6 @@
 # Audit bahasa Mandarin–Indonesia · HSK 1–9
 
-Seluruh 10.601 entri memiliki contoh Mandarin, pinyin kalimat dan terjemahan Indonesia. Sejak versi 21198d5, **3.728 baris** mengalami perubahan pada kata utama, contoh atau hubungan kata. Nomor, urutan, Hanzi, level dan halaman sumber tetap sama.
+Seluruh 10.601 entri memiliki contoh Mandarin, pinyin kalimat dan terjemahan Indonesia. Sejak versi 21198d5, **3.813 baris** mengalami perubahan pada kata utama, contoh atau hubungan kata. Nomor, urutan, Hanzi, level dan halaman sumber tetap sama.
 
 | Tingkat | Entri | Berubah | Ada sinonim | Ada antonim | Ada keduanya | Hanya frasa atau kolokasi |
 |---|---:|---:|---:|---:|---:|---:|
@@ -10,15 +10,16 @@ Seluruh 10.601 entri memiliki contoh Mandarin, pinyin kalimat dan terjemahan Ind
 | HSK 4 | 600 | 252 | 515 | 199 | 192 | 78 |
 | HSK 5 | 1.300 | 615 | 886 | 363 | 281 | 332 |
 | HSK 6 | 2.500 | 1.035 | 1.497 | 688 | 463 | 778 |
-| HSK 7–9 | 5.600 | 1.591 | 3.589 | 1.549 | 1.003 | 1.465 |
-| Total | 10.601 | 3.728 | 6.973 | 2.983 | 2.116 | 2.761 |
+| HSK 7–9 | 5.600 | 1.676 | 3.589 | 1.549 | 1.003 | 1.465 |
+| Total | 10.601 | 3.813 | 6.973 | 2.983 | 2.116 | 2.761 |
 
 Hitungan mengikuti nomor sumber. Kata yang sama bisa ada di lebih dari satu tingkat. Pasangan pada kartu yang dipakai bersama juga dihitung pada setiap barisnya. Untuk Hanzi yang punya dua entri khusus tingkat lanjut, setiap contoh dan hubungannya dinilai menurut nomor masing-masing.
 
 ## Perubahan sejak 21198d5
 
-- Arti utama berubah pada 853 baris. Pinyin lema berubah pada 61 baris, termasuk pemisahan bacaan dan penulisan nama diri.
-- Ada perubahan kalimat Mandarin pada 81 baris, terjemahan contoh pada 725 baris, dan pinyin contoh pada 695 baris. Satu baris bisa mengalami beberapa perubahan.
+- Kelas kata disesuaikan pada 127 baris. Misalnya, 汪洋 dalam 一片汪洋 adalah kata benda yang berarti lautan luas.
+- Arti utama berubah pada 856 baris. Pinyin lema berubah pada 61 baris, termasuk pemisahan bacaan dan penulisan nama diri.
+- Ada perubahan kalimat Mandarin pada 82 baris, terjemahan contoh pada 726 baris, dan pinyin contoh pada 696 baris. Satu baris bisa mengalami beberapa perubahan.
 - Penyuntingan menghasilkan 532 penambahan contoh sinonim dan 95 contoh antonim, termasuk pengganti. Sebanyak 10 catatan pasangan lama dilepas atau diganti. Setiap pasangan baru dilengkapi catatan pemakaian dan terjemahan. Hitungan ini mengacu pada catatan sumber sebelum digunakan lintas tingkat.
 - Semua 3.839 baris yang dahulu tidak memiliki contoh tetap memiliki kalimat. Di kelompok ini, 2.499 baris memiliki sinonim, 1.049 memiliki antonim dan 954 memakai frasa atau kolokasi saja.
 
