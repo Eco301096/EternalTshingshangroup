@@ -1,0 +1,27 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "tsingshan-mandarin-uji",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-17",
+  "workers_dev": false,
+  "preview_urls": false,
+  "send_metrics": false,
+  "observability": { "enabled": false },
+  "durable_objects": {
+    "bindings": [ { "name": "BUDGET", "class_name": "DayBudget" } ]
+  },
+  "migrations": [ { "tag": "v1", "new_sqlite_classes": ["DayBudget"] } ],
+  "vars": {
+    "ALLOWED_ORIGINS": "http://127.0.0.1:8788,http://localhost:8788",
+    "FIREBASE_PROJECT_ID": "",
+    "GEMINI_MODEL": "",
+    "AI_ENABLED": "false",
+    "UNBILLED_TEST_PROJECT": "false",
+    "ELIGIBILITY_CONFIRMED": "false",
+    "GUEST_DAILY": "10",
+    "USER_DAILY": "50",
+    "GLOBAL_DAILY": "0",
+    "INPUT_DAILY": "0",
+    "OUTPUT_DAILY": "0"
+  }
+}

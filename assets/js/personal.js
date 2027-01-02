@@ -200,9 +200,9 @@ function confirmDialog(label,text,action,verb=t('Hapus','删除')){
 function cancelLogin(){try{sessionStorage.removeItem(pendingKey)}catch{}}
 function requireLogin(options={}){
  if(isLoggedIn())return true;
- const d=ask(t('Simpan progres dengan akun Google','登录 Google 保存学习进度'));
- d.append(info(t('Masuk untuk menyimpan kosakata, membuat catatan dan mengulangnya di perangkat lain.','登录后即可保存生词、记录笔记并在其他设备上复习。')),
-   bar(btn(t('Nanti saja','稍后再说'),()=>{cancelLogin();closeDialog()}),btn(t('Masuk dengan Google','使用 Google 登录'),()=>{
+ const d=ask(window.TSINGSHAN_PREVIEW?t('Simpan di profil uji','保存到测试账号'):t('Simpan progres dengan akun Google','登录 Google 保存学习进度'));
+ d.append(info(window.TSINGSHAN_PREVIEW?t('Gunakan profil fiktif di Mac ini. Gunakan hanya data contoh.','只使用本机测试账号和模拟数据。'):t('Masuk untuk menyimpan kosakata, membuat catatan dan mengulangnya di perangkat lain.','登录后即可保存生词、记录笔记并在其他设备上复习。')),
+   bar(btn(t('Nanti saja','稍后再说'),()=>{cancelLogin();closeDialog()}),btn((window.TSINGSHAN_PREVIEW?t('Masuk akun simulasi','模拟登录'):t('Masuk dengan Google','使用 Google 登录')),()=>{
     const data={at:Date.now(),id:options.id,kind:options.kind,view:options.view,folder:options.folder,mode:options.mode,review:options.review,
       ids:(options.words||[]).map(w=>w.id).filter(validId)};
     try{sessionStorage.setItem(pendingKey,JSON.stringify(data))}catch{}
@@ -265,10 +265,17 @@ function deleteFolder(f){
   })){activeFolder='';selected.clear();repaint()}
  });
 }
-function editNote(w,old){
- const manual=!w||!!old?.custom,newId=w?.id||old?.id||'own-'+makeId();
+// Temporary lexical suggestions become private cards only after explicit confirmation.
+function saveReading(w,kind='note'){
+ if(!w||!w.hanzi||!requireLogin())return;
+ const existing=notes().find(n=>n.w?.hanzi===w.hanzi&&n.w.pinyin===w.pinyin&&n.w.indonesia===w.indonesia);
+ if(existing)return save(existing.w,kind);
+ editNote(w,null,true,kind);
+}
+function editNote(w,old,fromReading=false,kind='note'){
+ const manual=fromReading||!w||!!old?.custom,newId=w?.id||old?.id||'own-'+makeId();
  const d=ask(old?t('Ubah catatan','编辑笔记'):t('Tambah catatan','添加笔记'));
- const choices=folders(),target=activeFolder||'inbox';
+ const choices=folders(),target=fromReading?(kind==='favorite'||kind==='flash'?kind:'inbox'):(activeFolder||'inbox');
  const checks=choices.map(f=>{
   const label=create('label',null,'pn-option'),input=create('input');
   input.type='checkbox';input.checked=old?.folders?old.folders.includes(f.id):f.id===target;
@@ -292,7 +299,7 @@ function editNote(w,old){
    let id=newId,custom=null;
    if(manual){
     if(!head.read()||(!meaning.read()&&!text.read())){err.textContent=t('Isi judul dan catatan, atau Hanzi dan artinya.','请填写标题和笔记，或汉字和释义。');head.input.focus();return}
-    const same=notes().find(n=>n.id!==id&&n.w?.hanzi?.trim()===head.read()&&(!py.read()||n.w.pinyin===py.read()));
+    const same=notes().find(n=>n.id!==id&&n.w?.hanzi?.trim()===head.read()&&(!py.read()||n.w.pinyin===py.read())&&((!fromReading&&!old?.custom)||n.w.indonesia===meaning.read()));
     if(same){err.textContent=t('Kata ini sudah disimpan. Edit catatan yang ada untuk menambah folder.','该词已保存，请编辑现有笔记增加分类。');return}
     custom={hanzi:head.read(),pinyin:py.read(),indonesia:meaning.read()};
    }
@@ -567,6 +574,13 @@ function localizeAccount(){
   ['Progres selama menjadi tamu tetap ada di profil tamu.','访客期间的进度会保留在访客模式中。']
  ];
  (document.querySelectorAll?.('#accountView .status-note')||[]).forEach((n,i)=>{if(footnotes[i])n.textContent=t(...footnotes[i])});
+ if(window.TSINGSHAN_PREVIEW){
+  set('#accountView .page-heading h2','Akun simulasi','模拟账号');
+  set('#accountView .page-heading p','Hanya untuk pengujian di Mac ini. Data bisa hilang saat simulator ditutup.','仅限本机测试。关闭模拟器后数据可能丢失。');
+  set('#googleLoginBtn','Masuk akun simulasi','模拟登录');
+  set('#syncBox h3','Sinkronisasi uji','模拟同步');
+  set('#accountView .status-note','Data uji disinkronkan dengan simulator lokal.','测试数据仅与本机模拟器同步。');
+ }
  const label=document.getElementById('authStatus');
  if(label&&['Anda sudah masuk.','已登录。','Anda menggunakan profil tamu.','您正在使用访客模式。'].includes(label.textContent))
   label.textContent=isLoggedIn()?t('Anda sudah masuk.','已登录。'):t('Anda menggunakan profil tamu.','您正在使用访客模式。');
@@ -578,7 +592,8 @@ function settings(host){
  host.replaceChildren(settingsPanel);
  const privacy=create('details',null,'pn-card');
  privacy.open=!!expanded;
- privacy.append(create('summary',t('Privasi dan penyimpanan','隐私与存储')),
+ if(window.TSINGSHAN_PREVIEW)privacy.append(create('summary',t('Privasi dan penyimpanan','隐私与存储')),info(t('Profil fiktif terhubung ke simulator di Mac ini. Jangan masukkan data pribadi.','模拟账号只连接本机服务，请勿输入个人信息。')));
+ else privacy.append(create('summary',t('Privasi dan penyimpanan','隐私与存储')),
    info(t('Google memverifikasi identitas Anda melalui Firebase. Aplikasi memakai ID akun untuk memisahkan data, serta nama atau email untuk menampilkan profil. Kami tidak meminta sandi, kontak, isi email, atau berkas Google Drive.','通过 Firebase 使用 Google 验证身份。应用按账号 ID 隔离数据，使用姓名或邮箱显示个人资料。无需提供密码、联系人、邮件内容或 Google 云端硬盘文件。')),
    info(t('Catatan, preferensi dan hasil latihan disimpan di peramban ini. Setelah Anda masuk, data akun disinkronkan ke Cloud Firestore untuk digunakan di perangkat Anda. Sinkronisasi dapat tertunda saat luring.','笔记、偏好和学习记录保存在本浏览器。登录后，账号数据会同步到 Cloud Firestore，便于在您的不同设备上使用。离线时同步可能延迟。')),
    info(t('Di perangkat bersama, tunggu sinkronisasi selesai, keluar, lalu hapus data situs dari peramban. Salinan lokal dapat tetap ada setelah keluar.','共用设备上，请等待同步完成，退出后清除浏览器中的网站数据。退出后本机副本可能仍会保留。')));
@@ -593,8 +608,8 @@ function render(view,host){
  host.replaceChildren(panel);
  if(!isLoggedIn()){
   panel.append(box('pn-card',create('h2',view==='progress'?t('Progres belajar','个人学习中心'):t('Catatan saya','我的笔记')),
-   info(t('Masuk untuk menyimpan catatan pribadi dan melihat kembali progres dari perangkat lain.','登录后即可保存个人笔记并查看其他设备上的学习进度。')),
-   bar(btn(t('Masuk dengan Google','使用 Google 登录'),()=>requireLogin({view}),'pn-primary'),btn(t('Lanjutkan sebagai tamu','以访客身份继续'),()=>md().go('home')))));
+   info(window.TSINGSHAN_PREVIEW?t('Masuk dengan profil simulasi di Mac ini.','请使用本机测试账号。'):t('Masuk untuk menyimpan catatan pribadi dan melihat kembali progres dari perangkat lain.','登录后即可保存个人笔记并查看其他设备上的学习进度。')),
+   bar(btn((window.TSINGSHAN_PREVIEW?t('Masuk akun simulasi','模拟登录'):t('Masuk dengan Google','使用 Google 登录')),()=>requireLogin({view}),'pn-primary'),btn(t('Lanjutkan sebagai tamu','以访客身份继续'),()=>md().go('home')))));
   return;
  }
  panel.append(syncBanner());
@@ -632,5 +647,5 @@ function init(){
  if(syncedUser&&syncedUser===owner())connected(true);
  else refresh();
 }
-window.Personal={init,authChanged,refresh,connected,syncStatus,settings,cancelLogin,render,save,isLoggedIn,profile,preferences,requireLogin,folders,stats,statsMap,record,recordExam};
+window.Personal={init,authChanged,refresh,connected,syncStatus,settings,cancelLogin,render,save,saveReading,isLoggedIn,profile,preferences,requireLogin,folders,stats,statsMap,record,recordExam};
 })();

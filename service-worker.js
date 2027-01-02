@@ -1,12 +1,12 @@
 'use strict';
-const VERSION='v35-kelas-kata';
-const SHELL_CACHE=`tsingshan-shell-${VERSION}`;
-const RUNTIME_CACHE=`tsingshan-runtime-${VERSION}`;
-const PACKAGE_CACHE=`tsingshan-packages-${VERSION}`;
+const VERSION='v36-uji-terjemahan-2';
+const SHELL_CACHE=`tsingshan-uji-shell-${VERSION}`;
+const RUNTIME_CACHE=`tsingshan-uji-runtime-${VERSION}`;
+const PACKAGE_CACHE=`tsingshan-uji-packages-${VERSION}`;
 const SHELL=[
-  './','./index.html','./manifest.webmanifest',
-  './assets/css/app.css',
-  './assets/js/storage.js','./assets/js/sync.js','./config/firebase-config.js','./assets/js/auth.js','./assets/js/teacher.js','./assets/js/exam.js','./assets/js/pwa.js','./assets/js/vocab.js','./assets/js/grammar.js','./assets/js/radical.js',
+  './','./index.html','./TSINGSHAN_MANDARIN_HSK1_6.html','./manifest.webmanifest',
+  './assets/css/app.css','./assets/css/translator.css','./assets/js/translator-engine.js','./assets/js/translator-grammar.js','./assets/js/translator-analysis.js','./assets/js/translator.js',
+  './assets/js/storage.js','./assets/js/sync.js','./config/uji.js','./assets/js/auth.js','./assets/js/teacher.js','./assets/js/exam.js','./assets/js/pwa.js','./assets/js/vocab.js','./assets/js/grammar.js','./assets/js/radical.js',
   './data/exam-catalog.js','./data/vocabulary-data.js','./assets/js/input.js','./assets/css/input.css','./assets/js/search.js','./assets/js/mandarin.js','./assets/js/detail.js','./assets/js/training.js','./assets/js/indonesia.js','./assets/js/personal.js','./assets/vendor/hanzi-writer.min.js','./assets/css/detail.css','./assets/css/training.css','./assets/css/mandarin.css','./assets/css/personal.css','./data/advanced.json','./data/characters.json','./data/strokes.json','./data/vocabulary-usage-complete.js','./data/grammar-data.js','./data/grammar-pdf-points.js','./data/grammar-audit.js','./data/radical-data.js','./data/kosakata_hsk1_6_lengkap_v9.csv','./data/kosakata_hsk7_9.csv',
   './assets/icons/icon-192.png','./assets/icons/icon-512.png','./assets/icons/apple-touch-icon.png',
   './assets/tsingshang-logo.png'
@@ -17,7 +17,7 @@ self.addEventListener('install',event=>{
 });
 self.addEventListener('activate',event=>{
   const keep=new Set([SHELL_CACHE,RUNTIME_CACHE,PACKAGE_CACHE]);
-  event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('tsingshan-')&&!keep.has(k)).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));
+  event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('tsingshan-uji-')&&!keep.has(k)).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));
 });
 
 async function networkFirst(request,fallback){
@@ -64,7 +64,7 @@ async function rangeResponse(request){
 
 self.addEventListener('fetch',event=>{
   const request=event.request;if(request.method!=='GET')return;
-  const url=new URL(request.url);if(url.origin!==self.location.origin)return;
+  const url=new URL(request.url);if(url.origin!==self.location.origin||url.pathname.startsWith('/v1/')||url.pathname.startsWith('/local-ai/'))return;
   if(request.mode==='navigate'){
     event.respondWith(networkFirst(request,'./index.html'));return;
   }

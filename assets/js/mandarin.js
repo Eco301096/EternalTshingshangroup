@@ -11,6 +11,7 @@ const E=(tag,cls,...kids)=>{let n=document.createElement(tag);if(cls)n.className
 const box=(cls,...kids)=>E('div',cls,...kids);
 const button=(label,click,cls='md-btn',title='')=>{const b=E('button',cls,label);b.type='button';b.onclick=click;if(title){b.setAttribute('aria-label',title);b.title=title}return b};
 const paths={
+ translate:'M2 5h12M8 2v3m3 0c-1 6-4 9-9 11M5 8c1 3 3 5 6 7m0 6 5-13 5 13m-8-4h6',
  home:'M3 10 12 3l9 7v11h-6v-7H9v7H3z',
  learn:'M12 6C8 3 5 4 2 4v15q5-1 10 2 5-3 10-2V4q-5-1-10 2v15',
  dashboard:'M6 5H4v17h16V5h-2M9 3h6v4H9zM8 12h8m-8 5h5',
@@ -67,7 +68,7 @@ function apply(changes,explicit=true){
  if(explicit)P.preferences(pref);
  if(view){chrome();if(!('theme' in changes&&Object.keys(changes).length===1&&view!=='account'))draw()}
 }
-const navNames={home:['Beranda','首页'],learn:['Belajar','学习'],dashboard:['Ujian','考试'],notes:['Catatan','笔记'],account:['Profil','我的'],training:['Permainan','游戏'],cards:['Kartu hafalan','单词卡'],progress:['Progres','学习进度']};
+const navNames={home:['Beranda','首页'],translate:['Penerjemah','翻译'],learn:['Belajar','学习'],dashboard:['Ujian','考试'],notes:['Catatan','笔记'],account:['Profil','我的'],training:['Permainan','游戏'],cards:['Kartu hafalan','单词卡'],progress:['Progres','学习进度']};
 const exams=['dashboard','simulation','results','sources','listening','reading','writing','archive'];
 const active=()=>exams.includes(view)?'dashboard':view==='detail'?'home':['vocab','grammar','radical','vocabQuiz','flashcards','matching','vocabReview','indo'].includes(view)?'learn':view;
 const jump=name=>{if(name==='home')reset();go(name)};
@@ -76,7 +77,7 @@ function chrome(){
  document.body.dataset.screen=view;
  $('mdNav').replaceChildren(...Object.keys(navNames).map(k=>button([icon(k),t(...navNames[k])],()=>jump(k),'md-tab '+(active()===k?'md-on':''))));
  const u=P.profile(),auth=t('Masuk','登录');
- $('mdActions').replaceChildren(button(t('中文','ID'),()=>apply({lang:t('zh','id')}),'md-head'),action(pref.theme==='dark'?'sun':'moon',t('Ubah tema','切换主题'),()=>apply({theme:pref.theme==='dark'?'light':'dark'}),'md-head'),button([icon('account'),u?u.name.split(' ')[0].slice(0,12):auth],()=>go('account'),'md-login',u?.name||t('Masuk dengan Google','使用 Google 登录')));
+ $('mdActions').replaceChildren(button(t('中文','ID'),()=>apply({lang:t('zh','id')}),'md-head'),action(pref.theme==='dark'?'sun':'moon',t('Ubah tema','切换主题'),()=>apply({theme:pref.theme==='dark'?'light':'dark'}),'md-head'),button([icon('account'),u?u.name.split(' ')[0].slice(0,12):auth],()=>go('account'),'md-login',u?.name||(window.TSINGSHAN_PREVIEW?t('Masuk akun simulasi','模拟登录'):t('Masuk dengan Google','使用 Google 登录'))));
  $('mobileMenuBtn').querySelector('span').textContent=t('Menu','菜单');
  $('installAppBtn').textContent=t('Pasang','安装');
  $('menuTitle').textContent=t('Menu belajar','学习菜单');
@@ -160,7 +161,7 @@ function start(out){
  const w=words()[today%Math.max(1,Math.min(4995,words().length))];
  const daily=box('md-daily',box('md-flex md-between',E('span','md-kicker',t('Kata hari ini','每日一词')),E('span','md-small',w.level.replace('HSK','HSK '))),button([E('span','md-herozi',w.hanzi),E('span','',w.pinyin)],()=>open(w),'md-dailyword'),E('p','',w.indonesia),box('md-flex md-between',controls(w),button([t('Pelajari','查看详情'),icon('next')],()=>open(w),'md-quiet')));
  const quick=box('md-box md-quick',heading('Belajar cepat','快捷学习'),box('md-grid',...['learn','cards','training','notes'].map(k=>button([icon(k),k==='learn'?'HSK 1–9':t(...navNames[k])],()=>go(k),'md-tile'))));
- out.append(box('md-below',daily,quick));
+ out.append(button([icon('translate'),t('Terjemahkan teks atau periksa kalimat','翻译与语法检查'),icon('next')],()=>go('translate'),'tr-shortcut'),box('md-below',daily,quick));
  if(u)out.append(button(u.total+t(' tersimpan · ',' 个收藏 · ')+u.due+t(' perlu diulang hari ini →',' 个今日待复习 →'),()=>go('progress'),'md-btn'));
  out.append(box('md-flex md-explore',button(t('Graf kata','关系图谱')+' · 能力',()=>open(find('能力'),'graph'),'md-quiet'),button(t('Bandingkan','辨析')+' · 和 / 与',()=>open(find('与'),'compare'),'md-quiet'),button('Bahasa Indonesia · 印尼语',()=>go('indo'),'md-quiet')));
 }
@@ -178,7 +179,7 @@ function settings(){
  const toggle=(a,b,k,choices)=>E('label','md-opt',t(a,b),field(t(a,b),choices,pref[k],v=>apply({[k]:v})));
  $('mdPreferences').replaceChildren(box('md-box',heading('Pengaturan','设置'),box('md-flex',toggle('Bahasa menu','界面语言','lang',[['id','Indonesia'],['zh','简体中文']]),toggle('Arah belajar','学习方向','dir',[['zh-id','中文 → Indonesia'],['id-zh','Indonesia → 中文']]),toggle('Tema','主题','theme',[['light',t('Terang','浅色')],['dark',t('Gelap','深色')]])),button(t('Lanjutkan sebagai tamu','以访客身份继续'),()=>go('home'),'md-quiet')));
  if(P.isLoggedIn())$('mdPreferences').querySelector('button').remove();
- $('googleLoginBtn').textContent=t('Masuk dengan Google','使用 Google 登录');$('googleLogoutBtn').textContent=t('Keluar','退出登录');
+ $('googleLoginBtn').textContent=(window.TSINGSHAN_PREVIEW?t('Masuk akun simulasi','模拟登录'):t('Masuk dengan Google','使用 Google 登录'));$('googleLogoutBtn').textContent=t('Keluar','退出登录');
  P.settings($('mdPrivacy'));
 }
 function draw(){
@@ -188,6 +189,7 @@ function draw(){
  const render=()=>{
   if(id!==token||!host.classList.contains('active'))return;
   host.replaceChildren();
+  if(view==='translate')window.TsTranslator.render(host,index);
   if(view==='home')home();
   if(view==='learn')learn();
   if(view==='indo')window.Indo.render(host);
@@ -200,8 +202,8 @@ function draw(){
  else{host.replaceChildren(E('p','md-info',t('Memuat kamus…','正在加载词典…')));(view==='home'?loading:MD.ready).then(render).catch(failure)}
 }
 function route(name){
- token++;window.Training?.stop();view=name;chrome();
- if(['home','learn','training','cards','notes','progress','detail','indo'].includes(name)){
+ token++;if(view==='translate')window.TsTranslator.stop();window.Training?.stop();view=name;chrome();
+ if(['home','translate','learn','training','cards','notes','progress','detail','indo'].includes(name)){
   host.classList.add('active');draw();return true;
  }
  host.replaceChildren();if(name==='account')settings();return false;
@@ -220,10 +222,11 @@ MD.ready=loading.then(async()=>{
 });
 MD.ready.catch(()=>toast(t('Sebagian data kamus belum termuat. Coba muat ulang.','词典尚未完全加载，请刷新。')));
 $('mdBrand').onclick=()=>jump('home');
-window.addEventListener('personalpreferences',e=>apply(e.detail,false));
+window.addEventListener('personalpreferences',e=>{if(Object.entries(e.detail).some(([k,v])=>pref[k]!==v))apply(e.detail,false)});
 let scopeOnScreen='';window.addEventListener('personalchange',()=>{const now=P.profile()?.uid||'',switching=scopeOnScreen!==now;scopeOnScreen=now;if(view){chrome();if(switching&&['cards','training','notes','progress'].includes(view))draw();if(view==='home'&&$('mdSearch')&&!q)$('mdSearch')?.refresh?.();if(view==='account')settings()}});
 document.addEventListener('selectionchange',()=>{
  const s=String(window.getSelection()||'').trim(),b=$('mdSelection');b.hidden=true;
+ if(view==='translate')return;
  if(!s||s.length>32||!/\p{Script=Han}/u.test(s)||!index||!document.querySelector('main').contains(window.getSelection()?.anchorNode))return;
  const w=find(s);
  b.replaceChildren(button(t('Cari','搜索')+' '+s,()=>query(s),'md-pill'),w&&button(t('Catat','记笔记'),()=>P.save(w,'note'),'md-pill')||'');b.hidden=false;

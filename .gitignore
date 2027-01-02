@@ -5,3 +5,11 @@ __pycache__/
 .env.*
 *.pem
 *-service-account*.json
+
+node_modules/
+.preview/
+.firebase/
+*-debug.log*
+.dev.vars*
+.wrangler/
+__pycache__/

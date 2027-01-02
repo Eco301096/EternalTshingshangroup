@@ -12,6 +12,16 @@ function current(){
   const u=active?.auth.currentUser;
   return !deleting&&u?.uid&&S.scope==='user_'+u.uid&&active.uid===u.uid?u:null;
 }
+// Only the Auth emulator accepts this fictitious local identity. Never use OAuth here.
+function localCredential(sdk){
+ if(location.origin!=='http://127.0.0.1:8788'||!window.TSINGSHAN_PREVIEW?.loopback||config.projectId!=='demo-tsingshan-uji')throw Error('Di luar simulasi');
+ const key='uji-identitas-v1';
+ let sub=localStorage.getItem(key);
+ if(!/^uji-[a-f0-9-]{36}$/.test(sub||'')){
+  sub='uji-'+crypto.randomUUID();localStorage.setItem(key,sub);
+ }
+ return sdk.GoogleAuthProvider.credential(JSON.stringify({sub,email:sub+'@example.test',email_verified:true,name:'Peserta Uji'}));
+}
 function signIn(){
   if(!login()?.onclick||login().disabled){window.MD?.go('account');return false}
   login().click();
@@ -25,7 +35,9 @@ async function deleteAccount(){
  let removed=false,stopped=false;
  try{
    // Always require reauthentication. A wrong account must fail before writes.
-   const result=await authSdk.reauthenticateWithPopup(user,provider);
+   const result=window.TSINGSHAN_PREVIEW?.loopback?
+    await authSdk.reauthenticateWithCredential(user,localCredential(authSdk)):
+    await authSdk.reauthenticateWithPopup(user,provider);
    if(result.user.uid!==uid||current()?.uid!==uid)return {ok:false,reason:'auth'};
    deleting=true;
    await window.TsingshanSync.flush();
@@ -59,6 +71,11 @@ async function deleteAccount(){
 }
 window.TsingshanAuth={current,signIn,deleteAccount};
 async function init(){
+  const preview=window.TSINGSHAN_PREVIEW;
+  if(preview){
+    showStatus(t('Profil uji terpisah. Pakai identitas fiktif saja.','请仅使用模拟账号。'));
+    login().textContent=t('Masuk akun simulasi','模拟登录');
+  }
   if(!readyConfig){
     showStatus(t('Login Google belum diaktifkan. Belajar sebagai tamu tetap tersedia.','Google 登录尚未开启，可以继续以访客身份学习。'));
     return;
@@ -67,20 +84,29 @@ async function init(){
     showStatus(t('Login Google memerlukan HTTPS. Belajar sebagai tamu tetap tersedia.','Google 登录需要 HTTPS，可以继续以访客身份学习。'));
     return;
   }
-  showStatus(t('Menyiapkan login Google…','正在准备 Google 登录…'));
+  showStatus(preview?t('Menyiapkan simulasi lokal…','本机模拟登录准备中…'):t('Menyiapkan login Google…','正在准备 Google 登录…'));
   try{
-    const [firebase,authSdk]=await Promise.all([
+    const local=preview?.loopback?await import('/uji-sdk.mjs'):null;
+    const [firebase,authSdk]=local?[local,local]:await Promise.all([
       import('https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js'),
       import('https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js')
     ]);
     const app=firebase.getApps().length?firebase.getApp():firebase.initializeApp(config);
-    const auth=authSdk.getAuth(app),provider=new authSdk.GoogleAuthProvider();
+    const auth=local?local.initializeAuth(app,{persistence:local.browserLocalPersistence}):authSdk.getAuth(app),provider=new authSdk.GoogleAuthProvider();
+    if(local){
+      if(config.projectId!=='demo-tsingshan-uji')throw Error('Profil tidak sesuai');
+      authSdk.connectAuthEmulator(auth,'http://127.0.0.1:9099',{disableWarnings:true});
+      local.connectFirestoreEmulator(local.getFirestore(app),'127.0.0.1',8089);
+    }
     provider.setCustomParameters({prompt:'select_account'});
     login().onclick=async()=>{
       login().disabled=true;
-      try{await authSdk.signInWithPopup(auth,provider)}
+      try{
+        if(local)await local.signInWithCredential(auth,localCredential(local));
+        else await authSdk.signInWithPopup(auth,provider);
+      }
       catch(err){
-        const msg=err?.code==='auth/popup-closed-by-user'?t('Jendela login ditutup.','已关闭登录窗口。'):t('Login gagal. Periksa koneksi dan izinkan jendela masuk Google.','登录失败。请检查网络并允许 Google 登录窗口。');
+        const msg=local?t('Akun simulasi belum siap. Periksa layanan uji di Mac.','本机模拟登录尚未就绪。'):err?.code==='auth/popup-closed-by-user'?t('Jendela login ditutup.','已关闭登录窗口。'):t('Login gagal. Periksa koneksi dan izinkan jendela masuk Google.','登录失败。请检查网络并允许 Google 登录窗口。');
         showStatus(msg);
         window.MD?.toast(msg);
         window.Personal?.cancelLogin?.();
@@ -130,7 +156,7 @@ async function init(){
         window.Personal?.authChanged?.();
         if(user){
           try{
-            const sdk=await import('https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js');
+            const sdk=local||await import('https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js');
             if(ticket!==revision||current()?.uid!==user.uid)return;
             active.sdk=sdk;
             await window.TsingshanSync.start(app,auth,sdk,user);

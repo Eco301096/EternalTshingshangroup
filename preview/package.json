@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@firebase/rules-unit-testing": "^3.0.4",
+    "esbuild": "^0.28.2",
+    "firebase": "^10.14.1",
+    "firebase-tools": "^14.27.0"
+  },
+  "name": "tsingshan-pratinjau-lokal",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node start.cjs",
+    "test": "node rules.cjs && node browser.cjs",
+    "test:model": "node model-test.cjs"
+  }
+}
